@@ -1,0 +1,7 @@
+Data Disclaimer
+
+AI-Generated & Synthetic: All records, entries, and datasets populated in this database were generated using AI tools.
+
+Purely Fictional: No real-world personal, financial, or organizational data was used; any resemblance to actual people or entities is coincidental.
+
+Academic Purpose Only: This dataset was created strictly for educational demonstration, schema validation, and query testing for this DBMS project.
