@@ -1,0 +1,7 @@
+# MySQL Workbench local workspace files (optional)
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
