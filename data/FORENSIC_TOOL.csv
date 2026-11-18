@@ -1,0 +1,16 @@
+Tool_ID,Tool_Name
+1,Autopsy
+2,Burp Suite
+3,Cellebrite UFED
+4,Chainalysis Reactor
+5,EnCase
+6,FTK Imager
+7,Ghidra
+8,IDA Pro
+9,Magnet AXIOM
+10,Maltego
+11,Oxygen Forensic Detective
+12,Sleuth Kit
+13,Volatility
+14,Wireshark
+15,X-Ways Forensics

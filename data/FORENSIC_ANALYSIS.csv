@@ -1,0 +1,351 @@
+Analysis_ID,Evidence_ID,Examiner_ID,Findings,Analysis_Date
+1,7102,306,Browser history shows 39 visits to the phishing kit admin panel; saved credentials recovered.,2024-02-09
+2,7325,306,Recovered 46 deleted chats discussing victim payments and mule accounts.,2024-02-13
+3,7102,306,Found spreadsheets listing 6 victim phone numbers and payment status.,2024-02-29
+4,7321,156,Footage shows suspect withdrawing cash at ATM on 16 dates matching fraud timeline.,2024-03-22
+5,7121,207,Carved 60 deleted files including forged KYC documents.,2024-03-27
+6,7253,424,Recovered 48 deleted chats discussing victim payments and mule accounts.,2024-03-27
+7,7010,122,Recovered phishing page templates imitating 54 banks from a hidden folder.,2024-03-28
+8,7173,381,Cloud drive held 34 victim ID documents and a payment ledger.,2024-04-04
+9,7282,381,Footage shows suspect withdrawing cash at ATM on 55 dates matching fraud timeline.,2024-04-07
+10,7081,109,Router logs show 13 devices connected during the offence window; MAC addresses noted.,2024-04-12
+11,7344,381,Browser history shows 39 visits to the phishing kit admin panel; saved credentials recovered.,2024-04-12
+12,7061,387,Logs show 33 login attempts from VPN exit nodes before the breach.,2024-04-15
+13,7344,381,Found spreadsheets listing 42 victim phone numbers and payment status.,2024-04-15
+14,7140,381,Recovered 14 deleted chats discussing victim payments and mule accounts.,2024-04-20
+15,7037,409,Disk image shows ransomware binary and encryption logs for 32 files.,2024-04-21
+16,7081,229,Router logs show 24 devices connected during the offence window; MAC addresses noted.,2024-04-21
+17,7007,229,Logs show 29 login attempts from VPN exit nodes before the breach.,2024-04-23
+18,7169,165,Extracted encryption key fragments and 29 plaintext passwords from process memory.,2024-04-26
+19,7175,122,Memory shows active C2 connection to a foreign IP and 16 injected processes.,2024-04-27
+20,7192,239,Wallet addresses in notes link to 42 crypto transactions traced via exchange KYC.,2024-04-29
+21,7245,229,Found remote-access app installed and 29 OTP messages forwarded to an unknown number.,2024-05-10
+22,7136,163,Cloud drive held 42 victim ID documents and a payment ledger.,2024-05-11
+23,7053,128,Extracted 6 UPI transaction screenshots and contact list linked to the fraud group.,2024-05-15
+24,7143,147,Identified 52 spoofed sender domains used in the campaign.,2024-05-22
+25,7172,319,Memory shows active C2 connection to a foreign IP and 26 injected processes.,2024-05-22
+26,7235,156,Browser history shows 16 visits to the phishing kit admin panel; saved credentials recovered.,2024-05-22
+27,7061,387,Identified SQL injection pattern and 8 records exfiltrated in one session.,2024-05-23
+28,7201,356,Found malware dropper and 56 keylogger output files.,2024-05-30
+29,7175,122,Memory shows active C2 connection to a foreign IP and 19 injected processes.,2024-05-31
+30,7105,378,Recovered 57 deleted chats discussing victim payments and mule accounts.,2024-06-03
+31,7039,359,Recovered 23 deleted chats discussing victim payments and mule accounts.,2024-06-10
+32,7262,379,Cloud drive held 22 victim ID documents and a payment ledger.,2024-06-10
+33,7202,146,Logs show 37 login attempts from VPN exit nodes before the breach.,2024-06-18
+34,7308,384,IMSI matches tower dumps near victim's area on 50 occasions.,2024-06-18
+35,7066,306,Recovered 6 deleted chats discussing victim payments and mule accounts.,2024-06-19
+36,7032,156,Recovered 3 deleted chats discussing victim payments and mule accounts.,2024-06-20
+37,7237,126,Contains 7 stolen card dumps and a carding tutorial.,2024-06-25
+38,7342,107,Recovered 21 deleted chats discussing victim payments and mule accounts.,2024-06-26
+39,7237,126,Contains 40 stolen card dumps and a carding tutorial.,2024-06-27
+40,7294,134,Memory shows active C2 connection to a foreign IP and 29 injected processes.,2024-06-27
+41,7110,316,Browser history shows 21 visits to the phishing kit admin panel; saved credentials recovered.,2024-06-29
+42,7316,193,Found malware dropper and 57 keylogger output files.,2024-06-30
+43,7317,146,Logs show 53 login attempts from VPN exit nodes before the breach.,2024-06-30
+44,7337,146,Disk image shows ransomware binary and encryption logs for 28 files.,2024-07-01
+45,7264,319,Disk image shows ransomware binary and encryption logs for 15 files.,2024-07-06
+46,7235,156,Found spreadsheets listing 27 victim phone numbers and payment status.,2024-07-09
+47,7199,151,Extracted encryption key fragments and 56 plaintext passwords from process memory.,2024-07-16
+48,7021,358,Footage shows suspect withdrawing cash at ATM on 31 dates matching fraud timeline.,2024-07-19
+49,7004,174,Memory shows active C2 connection to a foreign IP and 16 injected processes.,2024-07-20
+50,7031,424,Found remote-access app installed and 32 OTP messages forwarded to an unknown number.,2024-07-23
+51,7062,207,Recovered phishing page templates imitating 26 banks from a hidden folder.,2024-07-29
+52,7092,379,Recovered 5 deleted chats discussing victim payments and mule accounts.,2024-08-02
+53,7025,443,Wallet addresses in notes link to 27 crypto transactions traced via exchange KYC.,2024-08-04
+54,7031,282,Extracted 56 UPI transaction screenshots and contact list linked to the fraud group.,2024-08-07
+55,7005,354,Extracted 29 UPI transaction screenshots and contact list linked to the fraud group.,2024-08-09
+56,7324,243,Logs show 44 login attempts from VPN exit nodes before the breach.,2024-08-09
+57,7225,147,Recovered 11 deleted chats discussing victim payments and mule accounts.,2024-08-11
+58,7017,409,Footage shows suspect withdrawing cash at ATM on 54 dates matching fraud timeline.,2024-08-17
+59,7266,340,Recovered 53 deleted chats discussing victim payments and mule accounts.,2024-08-17
+60,7225,252,Found remote-access app installed and 18 OTP messages forwarded to an unknown number.,2024-08-19
+61,7112,433,Logs show 34 login attempts from VPN exit nodes before the breach.,2024-08-27
+62,7176,433,Logs show 19 login attempts from VPN exit nodes before the breach.,2024-08-29
+63,7129,107,Header analysis traced 50 phishing emails to a bulk mailer service.,2024-08-31
+64,7112,433,Identified SQL injection pattern and 55 records exfiltrated in one session.,2024-09-04
+65,7122,271,SIM issued on forged documents; 29 numbers in call log match other cases.,2024-09-05
+66,7133,146,Recovered phishing page templates imitating 46 banks from a hidden folder.,2024-09-07
+67,7170,328,Memory shows active C2 connection to a foreign IP and 39 injected processes.,2024-09-07
+68,7147,381,Found malware dropper and 58 keylogger output files.,2024-09-10
+69,7124,401,Extracted encryption key fragments and 16 plaintext passwords from process memory.,2024-09-14
+70,7117,209,Found malware dropper and 34 keylogger output files.,2024-09-17
+71,7036,243,Extracted 18 UPI transaction screenshots and contact list linked to the fraud group.,2024-09-21
+72,7046,391,Browser history shows 57 visits to the phishing kit admin panel; saved credentials recovered.,2024-09-26
+73,7323,417,Wallet addresses in notes link to 13 crypto transactions traced via exchange KYC.,2024-10-03
+74,7273,198,Disk image shows ransomware binary and encryption logs for 37 files.,2024-10-04
+75,7082,142,Identified SQL injection pattern and 42 records exfiltrated in one session.,2024-10-06
+76,7080,282,SIM issued on forged documents; 52 numbers in call log match other cases.,2024-10-07
+77,7165,235,Identified SQL injection pattern and 34 records exfiltrated in one session.,2024-10-10
+78,7056,356,IMSI matches tower dumps near victim's area on 16 occasions.,2024-10-18
+79,7279,348,Found remote-access app installed and 17 OTP messages forwarded to an unknown number.,2024-10-21
+80,7243,148,Recovered 16 deleted chats discussing victim payments and mule accounts.,2024-10-23
+81,7190,348,Memory shows active C2 connection to a foreign IP and 27 injected processes.,2024-10-27
+82,7248,212,Identified SQL injection pattern and 44 records exfiltrated in one session.,2024-11-01
+83,7323,417,Wallet addresses in notes link to 36 crypto transactions traced via exchange KYC.,2024-11-02
+84,7323,417,Cloud drive held 24 victim ID documents and a payment ledger.,2024-11-03
+85,7248,308,Identified SQL injection pattern and 8 records exfiltrated in one session.,2024-11-08
+86,7148,401,Found spreadsheets listing 57 victim phone numbers and payment status.,2024-11-14
+87,7065,250,Recovered 14 deleted chats discussing victim payments and mule accounts.,2024-11-17
+88,7181,124,Header analysis traced 17 phishing emails to a bulk mailer service.,2024-11-26
+89,7238,391,Identified SQL injection pattern and 52 records exfiltrated in one session.,2024-11-26
+90,7336,379,Wallet addresses in notes link to 57 crypto transactions traced via exchange KYC.,2024-11-26
+91,7119,243,Extracted 29 UPI transaction screenshots and contact list linked to the fraud group.,2024-12-02
+92,7211,308,Carved 19 deleted files including forged KYC documents.,2024-12-02
+93,7301,308,Carved 46 deleted files including forged KYC documents.,2024-12-04
+94,7146,279,Contains 18 stolen card dumps and a carding tutorial.,2024-12-07
+95,7048,151,Found remote-access app installed and 18 OTP messages forwarded to an unknown number.,2024-12-15
+96,7336,198,Wallet addresses in notes link to 42 crypto transactions traced via exchange KYC.,2024-12-19
+97,7077,243,Header analysis traced 30 phishing emails to a bulk mailer service.,2024-12-20
+98,7058,409,Logs show 28 login attempts from VPN exit nodes before the breach.,2024-12-21
+99,7185,443,Contains 60 stolen card dumps and a carding tutorial.,2024-12-22
+100,7261,424,Contains 32 stolen card dumps and a carding tutorial.,2024-12-28
+101,7127,400,Recovered phishing page templates imitating 48 banks from a hidden folder.,2024-12-30
+102,7322,217,Cloud drive held 18 victim ID documents and a payment ledger.,2024-12-30
+103,7108,217,Found malware dropper and 28 keylogger output files.,2024-12-31
+104,7239,207,Identified SQL injection pattern and 42 records exfiltrated in one session.,2025-01-02
+105,7314,357,Router logs show 47 devices connected during the offence window; MAC addresses noted.,2025-01-02
+106,7234,400,SIM issued on forged documents; 58 numbers in call log match other cases.,2025-01-12
+107,7234,409,IMSI matches tower dumps near victim's area on 28 occasions.,2025-01-23
+108,7240,403,Identified SQL injection pattern and 39 records exfiltrated in one session.,2025-01-23
+109,7313,378,Cloud drive held 51 victim ID documents and a payment ledger.,2025-01-23
+110,7183,156,Logs show 9 login attempts from VPN exit nodes before the breach.,2025-01-25
+111,7247,443,Footage shows suspect withdrawing cash at ATM on 10 dates matching fraud timeline.,2025-01-31
+112,7283,149,Contains 2 stolen card dumps and a carding tutorial.,2025-02-03
+113,7090,378,Recovered 11 deleted chats discussing victim payments and mule accounts.,2025-02-08
+114,7024,340,Logs show 39 login attempts from VPN exit nodes before the breach.,2025-02-09
+115,7151,135,Contains 29 stolen card dumps and a carding tutorial.,2025-02-11
+116,7019,382,Found remote-access app installed and 15 OTP messages forwarded to an unknown number.,2025-02-13
+117,7055,417,Identified SQL injection pattern and 39 records exfiltrated in one session.,2025-02-14
+118,7274,335,SIM issued on forged documents; 60 numbers in call log match other cases.,2025-02-15
+119,7050,400,IMSI matches tower dumps near victim's area on 51 occasions.,2025-02-18
+120,7047,209,Found spreadsheets listing 53 victim phone numbers and payment status.,2025-02-27
+121,7153,291,Recovered 40 deleted chats discussing victim payments and mule accounts.,2025-02-28
+122,7186,401,Browser history shows 31 visits to the phishing kit admin panel; saved credentials recovered.,2025-03-01
+123,7278,146,Identified SQL injection pattern and 38 records exfiltrated in one session.,2025-03-06
+124,7033,148,Extracted 39 UPI transaction screenshots and contact list linked to the fraud group.,2025-03-15
+125,7047,209,Found spreadsheets listing 39 victim phone numbers and payment status.,2025-03-16
+126,7338,433,IMSI matches tower dumps near victim's area on 38 occasions.,2025-03-17
+127,7297,340,Carved 32 deleted files including forged KYC documents.,2025-03-18
+128,7001,357,Found remote-access app installed and 59 OTP messages forwarded to an unknown number.,2025-03-24
+129,7318,193,Disk image shows ransomware binary and encryption logs for 16 files.,2025-03-25
+130,7233,391,Recovered email drafts and 11 scanned PAN cards of unrelated individuals.,2025-03-27
+131,7003,235,Wallet addresses in notes link to 3 crypto transactions traced via exchange KYC.,2025-03-28
+132,7028,291,Extracted 30 UPI transaction screenshots and contact list linked to the fraud group.,2025-03-29
+133,7233,391,Disk image shows ransomware binary and encryption logs for 29 files.,2025-03-31
+134,7287,371,Identified SQL injection pattern and 40 records exfiltrated in one session.,2025-04-04
+135,7001,357,Found remote-access app installed and 51 OTP messages forwarded to an unknown number.,2025-04-09
+136,7194,243,Logs show 22 login attempts from VPN exit nodes before the breach.,2025-04-11
+137,7141,165,Found remote-access app installed and 19 OTP messages forwarded to an unknown number.,2025-04-14
+138,7138,384,Recovered 33 deleted chats discussing victim payments and mule accounts.,2025-04-15
+139,7001,358,Extracted 16 UPI transaction screenshots and contact list linked to the fraud group.,2025-04-18
+140,7161,191,Found remote-access app installed and 20 OTP messages forwarded to an unknown number.,2025-04-18
+141,7116,229,Identified SQL injection pattern and 42 records exfiltrated in one session.,2025-04-19
+142,7152,118,Found remote-access app installed and 45 OTP messages forwarded to an unknown number.,2025-04-19
+143,7281,378,Router logs show 11 devices connected during the offence window; MAC addresses noted.,2025-04-19
+144,7095,252,Browser history shows 24 visits to the phishing kit admin panel; saved credentials recovered.,2025-04-21
+145,7038,209,Logs show 48 login attempts from VPN exit nodes before the breach.,2025-04-22
+146,7281,378,Router logs show 50 devices connected during the offence window; MAC addresses noted.,2025-04-23
+147,7297,340,Disk image shows ransomware binary and encryption logs for 57 files.,2025-04-23
+148,7174,209,Cloud drive held 41 victim ID documents and a payment ledger.,2025-04-25
+149,7093,118,Identified 55 spoofed sender domains used in the campaign.,2025-05-01
+150,7272,403,Contains 25 stolen card dumps and a carding tutorial.,2025-05-02
+151,7284,122,Identified SQL injection pattern and 4 records exfiltrated in one session.,2025-05-02
+152,7334,118,Router logs show 38 devices connected during the offence window; MAC addresses noted.,2025-05-09
+153,7091,340,Found remote-access app installed and 5 OTP messages forwarded to an unknown number.,2025-05-14
+154,7260,378,Recovered 26 deleted chats discussing victim payments and mule accounts.,2025-05-20
+155,7135,128,Found remote-access app installed and 3 OTP messages forwarded to an unknown number.,2025-05-21
+156,7223,424,Recovered 6 deleted chats discussing victim payments and mule accounts.,2025-05-22
+157,7144,279,Extracted 33 UPI transaction screenshots and contact list linked to the fraud group.,2025-05-31
+158,7115,149,Carved 37 deleted files including forged KYC documents.,2025-06-02
+159,7291,146,Browser history shows 6 visits to the phishing kit admin panel; saved credentials recovered.,2025-06-02
+160,7154,439,Disk image shows ransomware binary and encryption logs for 6 files.,2025-06-06
+161,7159,252,Footage shows suspect withdrawing cash at ATM on 41 dates matching fraud timeline.,2025-06-12
+162,7012,252,Logs show 23 login attempts from VPN exit nodes before the breach.,2025-06-13
+163,7057,446,Wallet addresses in notes link to 16 crypto transactions traced via exchange KYC.,2025-06-15
+164,7069,148,Identified 3 spoofed sender domains used in the campaign.,2025-06-16
+165,7109,382,Extracted 17 UPI transaction screenshots and contact list linked to the fraud group.,2025-06-16
+166,7154,174,Recovered email drafts and 39 scanned PAN cards of unrelated individuals.,2025-06-18
+167,7027,146,Recovered 29 deleted chats discussing victim payments and mule accounts.,2025-06-24
+168,7057,446,Wallet addresses in notes link to 59 crypto transactions traced via exchange KYC.,2025-06-24
+169,7290,148,Wallet addresses in notes link to 46 crypto transactions traced via exchange KYC.,2025-06-24
+170,7167,118,Disk image shows ransomware binary and encryption logs for 50 files.,2025-06-28
+171,7130,373,Wallet addresses in notes link to 29 crypto transactions traced via exchange KYC.,2025-06-29
+172,7319,252,Carved 47 deleted files including forged KYC documents.,2025-06-30
+173,7042,378,Wallet addresses in notes link to 47 crypto transactions traced via exchange KYC.,2025-07-04
+174,7288,356,Cloud drive held 44 victim ID documents and a payment ledger.,2025-07-07
+175,7109,382,Found remote-access app installed and 49 OTP messages forwarded to an unknown number.,2025-07-08
+176,7232,356,Browser history shows 34 visits to the phishing kit admin panel; saved credentials recovered.,2025-07-16
+177,7012,252,Logs show 60 login attempts from VPN exit nodes before the breach.,2025-07-17
+178,7079,308,Found malware dropper and 50 keylogger output files.,2025-07-17
+179,7206,151,Identified 47 spoofed sender domains used in the campaign.,2025-07-20
+180,7015,193,Extracted encryption key fragments and 37 plaintext passwords from process memory.,2025-07-31
+181,7089,340,Logs show 12 login attempts from VPN exit nodes before the breach.,2025-07-31
+182,7086,312,Memory shows active C2 connection to a foreign IP and 17 injected processes.,2025-08-01
+183,7288,156,Cloud drive held 25 victim ID documents and a payment ledger.,2025-08-03
+184,7103,319,Found spreadsheets listing 44 victim phone numbers and payment status.,2025-08-10
+185,7089,340,Logs show 23 login attempts from VPN exit nodes before the breach.,2025-08-17
+186,7292,207,Found remote-access app installed and 59 OTP messages forwarded to an unknown number.,2025-08-27
+187,7309,378,Extracted 43 UPI transaction screenshots and contact list linked to the fraud group.,2025-08-30
+188,7006,174,Found malware dropper and 9 keylogger output files.,2025-09-02
+189,7346,359,Extracted 4 UPI transaction screenshots and contact list linked to the fraud group.,2025-09-05
+190,7008,107,Recovered email drafts and 48 scanned PAN cards of unrelated individuals.,2025-09-09
+191,7257,163,Browser history shows 8 visits to the phishing kit admin panel; saved credentials recovered.,2025-09-14
+192,7150,209,Extracted 36 UPI transaction screenshots and contact list linked to the fraud group.,2025-09-16
+193,7049,424,Recovered 58 deleted chats discussing victim payments and mule accounts.,2025-09-18
+194,7250,308,Recovered 21 deleted chats discussing victim payments and mule accounts.,2025-09-25
+195,7008,107,Disk image shows ransomware binary and encryption logs for 42 files.,2025-09-27
+196,7067,417,Browser history shows 14 visits to the phishing kit admin panel; saved credentials recovered.,2025-10-03
+197,7100,391,Identified 60 spoofed sender domains used in the campaign.,2025-10-08
+198,7070,440,Memory shows active C2 connection to a foreign IP and 19 injected processes.,2025-10-09
+199,7327,229,Header analysis traced 27 phishing emails to a bulk mailer service.,2025-10-10
+200,7160,146,Cloud drive held 30 victim ID documents and a payment ledger.,2025-10-18
+201,7171,319,Identified SQL injection pattern and 27 records exfiltrated in one session.,2025-10-20
+202,7214,151,Found spreadsheets listing 16 victim phone numbers and payment status.,2025-10-27
+203,7286,279,Identified 39 spoofed sender domains used in the campaign.,2025-10-27
+204,7302,417,Recovered 8 deleted chats discussing victim payments and mule accounts.,2025-10-30
+205,7207,122,Extracted encryption key fragments and 59 plaintext passwords from process memory.,2025-11-10
+206,7158,229,Extracted 19 UPI transaction screenshots and contact list linked to the fraud group.,2025-11-12
+207,7349,122,Browser history shows 49 visits to the phishing kit admin panel; saved credentials recovered.,2025-11-14
+208,7300,348,Recovered phishing page templates imitating 20 banks from a hidden folder.,2025-11-19
+209,7286,279,Identified 48 spoofed sender domains used in the campaign.,2025-11-20
+210,7171,319,Logs show 16 login attempts from VPN exit nodes before the breach.,2025-11-22
+211,7312,126,Recovered 18 deleted chats discussing victim payments and mule accounts.,2025-11-23
+212,7179,382,Identified 38 spoofed sender domains used in the campaign.,2025-11-30
+213,7310,358,Recovered phishing page templates imitating 19 banks from a hidden folder.,2025-12-03
+214,7197,174,Recovered phishing page templates imitating 17 banks from a hidden folder.,2025-12-04
+215,7026,271,Extracted encryption key fragments and 39 plaintext passwords from process memory.,2025-12-07
+216,7306,250,Recovered email drafts and 55 scanned PAN cards of unrelated individuals.,2025-12-09
+217,7332,291,Logs show 42 login attempts from VPN exit nodes before the breach.,2025-12-12
+218,7064,356,Footage shows suspect withdrawing cash at ATM on 60 dates matching fraud timeline.,2025-12-14
+219,7076,235,Identified 31 spoofed sender domains used in the campaign.,2025-12-18
+220,7249,207,Carved 56 deleted files including forged KYC documents.,2025-12-19
+221,7041,250,Found malware dropper and 18 keylogger output files.,2025-12-20
+222,7034,391,Recovered email drafts and 23 scanned PAN cards of unrelated individuals.,2025-12-21
+223,7106,109,IMSI matches tower dumps near victim's area on 29 occasions.,2025-12-21
+224,7168,193,Footage shows suspect withdrawing cash at ATM on 4 dates matching fraud timeline.,2025-12-24
+225,7193,279,Contains 14 stolen card dumps and a carding tutorial.,2025-12-29
+226,7083,382,Disk image shows ransomware binary and encryption logs for 30 files.,2025-12-30
+227,7242,149,Cloud drive held 46 victim ID documents and a payment ledger.,2026-01-02
+228,7320,250,Recovered phishing page templates imitating 29 banks from a hidden folder.,2026-01-07
+229,7228,147,Found malware dropper and 43 keylogger output files.,2026-01-11
+230,7218,163,Carved 48 deleted files including forged KYC documents.,2026-01-14
+231,7018,348,Router logs show 45 devices connected during the offence window; MAC addresses noted.,2026-01-25
+232,7018,401,Router logs show 8 devices connected during the offence window; MAC addresses noted.,2026-01-28
+233,7191,348,Recovered phishing page templates imitating 33 banks from a hidden folder.,2026-01-28
+234,7265,387,Extracted encryption key fragments and 5 plaintext passwords from process memory.,2026-01-28
+235,7188,163,Browser history shows 41 visits to the phishing kit admin panel; saved credentials recovered.,2026-02-02
+236,7044,357,Found remote-access app installed and 53 OTP messages forwarded to an unknown number.,2026-02-09
+237,7203,229,Cloud drive held 32 victim ID documents and a payment ledger.,2026-02-11
+238,7329,174,Recovered email drafts and 46 scanned PAN cards of unrelated individuals.,2026-02-12
+239,7134,417,Extracted 36 UPI transaction screenshots and contact list linked to the fraud group.,2026-02-17
+240,7304,400,Extracted encryption key fragments and 53 plaintext passwords from process memory.,2026-02-17
+241,7156,381,Cloud drive held 40 victim ID documents and a payment ledger.,2026-02-21
+242,7285,163,IMSI matches tower dumps near victim's area on 35 occasions.,2026-02-24
+243,7347,163,Wallet addresses in notes link to 23 crypto transactions traced via exchange KYC.,2026-02-25
+244,7326,439,Disk image shows ransomware binary and encryption logs for 16 files.,2026-02-28
+245,7326,439,Carved 24 deleted files including forged KYC documents.,2026-02-28
+246,7071,446,Recovered phishing page templates imitating 14 banks from a hidden folder.,2026-03-01
+247,7267,118,Identified SQL injection pattern and 47 records exfiltrated in one session.,2026-03-06
+248,7343,163,Extracted 12 UPI transaction screenshots and contact list linked to the fraud group.,2026-03-07
+249,7078,335,Recovered phishing page templates imitating 48 banks from a hidden folder.,2026-03-09
+250,7210,291,Wallet addresses in notes link to 56 crypto transactions traced via exchange KYC.,2026-03-10
+251,7348,403,Found remote-access app installed and 43 OTP messages forwarded to an unknown number.,2026-03-10
+252,7219,373,Recovered 45 deleted chats discussing victim payments and mule accounts.,2026-03-13
+253,7348,403,Recovered 40 deleted chats discussing victim payments and mule accounts.,2026-03-16
+254,7142,387,Disk image shows ransomware binary and encryption logs for 55 files.,2026-03-23
+255,7071,446,Browser history shows 40 visits to the phishing kit admin panel; saved credentials recovered.,2026-03-25
+256,7205,193,Wallet addresses in notes link to 13 crypto transactions traced via exchange KYC.,2026-03-25
+257,7134,417,Found remote-access app installed and 45 OTP messages forwarded to an unknown number.,2026-03-26
+258,7252,250,Found spreadsheets listing 43 victim phone numbers and payment status.,2026-03-30
+259,7216,212,Contains 56 stolen card dumps and a carding tutorial.,2026-04-03
+260,7350,340,Found remote-access app installed and 4 OTP messages forwarded to an unknown number.,2026-04-05
+261,7022,340,Recovered email drafts and 26 scanned PAN cards of unrelated individuals.,2026-04-07
+262,7335,142,Identified 41 spoofed sender domains used in the campaign.,2026-04-10
+263,7016,198,Recovered phishing page templates imitating 47 banks from a hidden folder.,2026-04-12
+264,7023,279,Recovered email drafts and 28 scanned PAN cards of unrelated individuals.,2026-04-23
+265,7330,382,Header analysis traced 44 phishing emails to a bulk mailer service.,2026-04-24
+266,7051,156,Memory shows active C2 connection to a foreign IP and 47 injected processes.,2026-04-25
+267,7002,217,Recovered email drafts and 3 scanned PAN cards of unrelated individuals.,2026-04-27
+268,7340,142,SIM issued on forged documents; 36 numbers in call log match other cases.,2026-05-01
+269,7341,400,SIM issued on forged documents; 31 numbers in call log match other cases.,2026-05-01
+270,7330,382,Header analysis traced 2 phishing emails to a bulk mailer service.,2026-05-05
+271,7204,306,SIM issued on forged documents; 50 numbers in call log match other cases.,2026-05-06
+272,7241,239,Browser history shows 37 visits to the phishing kit admin panel; saved credentials recovered.,2026-05-07
+273,7187,163,Found remote-access app installed and 29 OTP messages forwarded to an unknown number.,2026-05-08
+274,7209,107,SIM issued on forged documents; 12 numbers in call log match other cases.,2026-05-13
+275,7198,443,Extracted encryption key fragments and 21 plaintext passwords from process memory.,2026-05-14
+276,7221,356,Found malware dropper and 26 keylogger output files.,2026-05-16
+277,7298,142,Cloud drive held 39 victim ID documents and a payment ledger.,2026-05-16
+278,7088,379,Extracted 26 UPI transaction screenshots and contact list linked to the fraud group.,2026-05-24
+279,7331,433,Footage shows suspect withdrawing cash at ATM on 29 dates matching fraud timeline.,2026-05-27
+280,7270,207,SIM issued on forged documents; 2 numbers in call log match other cases.,2026-05-29
+281,7209,107,IMSI matches tower dumps near victim's area on 60 occasions.,2026-05-30
+282,7271,328,Identified 58 spoofed sender domains used in the campaign.,2026-06-15
+283,7098,436,Logs show 10 login attempts from VPN exit nodes before the breach.,2026-06-18
+284,7255,142,Logs show 24 login attempts from VPN exit nodes before the breach.,2026-06-20
+285,7098,403,Logs show 54 login attempts from VPN exit nodes before the breach.,2026-06-26
+286,7315,356,Identified 60 spoofed sender domains used in the campaign.,2026-06-26
+287,7180,124,Carved 54 deleted files including forged KYC documents.,2026-06-27
+288,7295,239,Extracted encryption key fragments and 26 plaintext passwords from process memory.,2026-07-01
+289,7123,354,Found remote-access app installed and 33 OTP messages forwarded to an unknown number.,2026-07-07
+290,7075,165,Memory shows active C2 connection to a foreign IP and 41 injected processes.,2026-07-12
+291,7128,440,Carved 4 deleted files including forged KYC documents.,2026-07-14
+292,7227,250,Extracted 60 UPI transaction screenshots and contact list linked to the fraud group.,2026-07-14
+293,7311,148,Recovered 39 deleted chats discussing victim payments and mule accounts.,2026-07-14
+294,7014,384,Identified SQL injection pattern and 2 records exfiltrated in one session.,2026-07-17
+295,7014,443,Identified SQL injection pattern and 4 records exfiltrated in one session.,2026-07-18
+296,7295,239,Extracted encryption key fragments and 40 plaintext passwords from process memory.,2026-07-18
+297,7275,107,Header analysis traced 59 phishing emails to a bulk mailer service.,2026-07-26
+298,7256,149,Cloud drive held 24 victim ID documents and a payment ledger.,2026-07-30
+299,7339,165,Recovered 44 deleted chats discussing victim payments and mule accounts.,2026-07-30
+300,7276,306,Found spreadsheets listing 42 victim phone numbers and payment status.,2026-08-06
+301,7072,403,Cloud drive held 4 victim ID documents and a payment ledger.,2026-08-08
+302,7213,174,Extracted 11 UPI transaction screenshots and contact list linked to the fraud group.,2026-08-11
+303,7131,186,Identified 14 spoofed sender domains used in the campaign.,2026-08-16
+304,7068,216,Carved 14 deleted files including forged KYC documents.,2026-08-21
+305,7196,403,Header analysis traced 5 phishing emails to a bulk mailer service.,2026-08-22
+306,7104,279,Found remote-access app installed and 3 OTP messages forwarded to an unknown number.,2026-08-25
+307,7230,216,Recovered 53 deleted chats discussing victim payments and mule accounts.,2026-09-10
+308,7189,439,Footage shows suspect withdrawing cash at ATM on 26 dates matching fraud timeline.,2026-09-13
+309,7054,142,Identified 37 spoofed sender domains used in the campaign.,2026-09-14
+310,7087,148,IMSI matches tower dumps near victim's area on 17 occasions.,2026-09-14
+311,7030,147,Browser history shows 9 visits to the phishing kit admin panel; saved credentials recovered.,2026-09-19
+312,7254,354,SIM issued on forged documents; 21 numbers in call log match other cases.,2026-09-20
+313,7164,446,Recovered phishing page templates imitating 21 banks from a hidden folder.,2026-09-22
+314,7045,316,Footage shows suspect withdrawing cash at ATM on 48 dates matching fraud timeline.,2026-09-24
+315,7020,414,Disk image shows ransomware binary and encryption logs for 33 files.,2026-09-25
+316,7299,319,Found remote-access app installed and 58 OTP messages forwarded to an unknown number.,2026-09-30
+317,7020,241,Carved 9 deleted files including forged KYC documents.,2026-10-05
+318,7111,271,Extracted encryption key fragments and 50 plaintext passwords from process memory.,2026-10-07
+319,7217,378,Extracted 54 UPI transaction screenshots and contact list linked to the fraud group.,2026-10-17
+320,7060,312,SIM issued on forged documents; 38 numbers in call log match other cases.,2026-10-18
+321,7137,291,IMSI matches tower dumps near victim's area on 55 occasions.,2026-10-19
+322,7229,279,Extracted 55 UPI transaction screenshots and contact list linked to the fraud group.,2026-10-19
+323,7177,391,Memory shows active C2 connection to a foreign IP and 14 injected processes.,2026-10-20
+324,7155,241,Browser history shows 4 visits to the phishing kit admin panel; saved credentials recovered.,2026-10-21
+325,7222,319,Logs show 18 login attempts from VPN exit nodes before the breach.,2026-10-23
+326,7162,403,Identified 14 spoofed sender domains used in the campaign.,2026-10-24
+327,7296,440,Found malware dropper and 41 keylogger output files.,2026-10-26
+328,7101,163,Recovered 14 deleted chats discussing victim payments and mule accounts.,2026-10-27
+329,7011,118,Cloud drive held 49 victim ID documents and a payment ledger.,2026-10-28
+330,7073,147,Contains 52 stolen card dumps and a carding tutorial.,2026-10-28
+331,7280,191,Recovered phishing page templates imitating 58 banks from a hidden folder.,2026-10-28
+332,7244,358,Extracted encryption key fragments and 2 plaintext passwords from process memory.,2026-10-30
+333,7101,163,Found remote-access app installed and 28 OTP messages forwarded to an unknown number.,2026-11-01
+334,7107,401,Found malware dropper and 30 keylogger output files.,2026-11-01
+335,7166,312,Memory shows active C2 connection to a foreign IP and 28 injected processes.,2026-11-01
+336,7277,252,Header analysis traced 46 phishing emails to a bulk mailer service.,2026-11-03
+337,7085,146,Browser history shows 55 visits to the phishing kit admin panel; saved credentials recovered.,2026-11-06
+338,7231,417,Found spreadsheets listing 14 victim phone numbers and payment status.,2026-11-07
+339,7063,186,Router logs show 10 devices connected during the offence window; MAC addresses noted.,2026-11-08
+340,7120,401,Identified 13 spoofed sender domains used in the campaign.,2026-11-08
+341,7101,163,Extracted 21 UPI transaction screenshots and contact list linked to the fraud group.,2026-11-09
+342,7043,357,Carved 53 deleted files including forged KYC documents.,2026-11-10
+343,7263,180,Identified SQL injection pattern and 25 records exfiltrated in one session.,2026-11-10
+344,7043,357,Recovered email drafts and 14 scanned PAN cards of unrelated individuals.,2026-11-11
+345,7178,400,Found spreadsheets listing 48 victim phone numbers and payment status.,2026-11-11
+346,7224,186,Recovered 13 deleted chats discussing victim payments and mule accounts.,2026-11-11
+347,7280,191,Found spreadsheets listing 32 victim phone numbers and payment status.,2026-11-11
+348,7145,401,Browser history shows 19 visits to the phishing kit admin panel; saved credentials recovered.,2026-11-12
+349,7195,209,IMSI matches tower dumps near victim's area on 22 occasions.,2026-11-13
+350,7195,209,SIM issued on forged documents; 45 numbers in call log match other cases.,2026-11-13

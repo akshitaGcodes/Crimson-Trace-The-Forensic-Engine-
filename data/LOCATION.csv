@@ -1,0 +1,21 @@
+Location_ID,Location_Name,Location_Type
+1,Forensic Vault 1,Vault
+2,Forensic Vault 2,Vault
+3,Forensic Vault 3,Vault
+4,Lab Bench A,Lab
+5,Lab Bench B,Lab
+6,Lab Bench C,Lab
+7,Lab Bench D,Lab
+8,Mobile Forensics Lab,Lab
+9,Memory Analysis Lab,Lab
+10,CFSL Hyderabad,Lab
+11,Malkhana - Cyber Crime PS Noida,Police Station
+12,Malkhana - Cyber Crime PS Gurugram,Police Station
+13,Malkhana - IFSO Delhi,Police Station
+14,Court Room 4 - Saket Courts,Court
+15,Court Room 11 - Patiala House,Court
+16,Court Room 2 - Surajpur Courts,Court
+17,Court Room 7 - Gurugram Courts,Court
+18,Court Room 3 - Tis Hazari,Court
+19,Secure Transit Van,Other
+20,Records Room - Cyber Cell HQ,Other

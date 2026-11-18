@@ -1,0 +1,401 @@
+Complaint_ID,Victim_ID,Incident_Type,Incident_Date,Details,Status
+1001,1,Online Shopping Fraud,2026-01-10,"Victim paid Rs 516,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1002,2,SIM Swap Fraud,2025-05-27,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 780,000 was moved out via OTPs within 8 hours.",Converted
+1003,3,Credit Card Fraud,2025-11-17,"5 unauthorised international card-not-present transactions worth Rs 242,000 appeared on victim's credit card.",Converted
+1004,4,Online Shopping Fraud,2024-01-21,"Victim paid Rs 669,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Verified
+1005,5,Loan App Harassment,2024-12-28,"Instant loan app accessed victim's contacts and agents sent abusive messages to 9 contacts demanding Rs 683,000.",Converted
+1006,6,Loan App Harassment,2024-08-22,"Instant loan app accessed victim's contacts and agents sent abusive messages to 2 contacts demanding Rs 287,000.",Converted
+1007,7,Social Media Account Hacking,2026-02-25,Victim's social media account was taken over; the attacker messaged 2 contacts asking for money.,Converted
+1008,8,Ransomware,2026-09-01,Office systems were encrypted overnight and a ransom note demanded 7.7 BTC; 2 machines and the file server were affected.,Converted
+1009,9,Phishing,2024-04-04,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 942,000 was debited in 3 transactions.",Converted
+1010,10,UPI Fraud,2026-03-12,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 897,000.",Converted
+1011,11,Credit Card Fraud,2024-09-08,"7 unauthorised international card-not-present transactions worth Rs 567,000 appeared on victim's credit card.",Converted
+1012,12,Phishing,2026-02-09,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 376,000 was debited in 8 transactions.",Converted
+1013,13,Phishing,2024-06-10,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 375,000 was debited in 3 transactions.",Converted
+1014,14,SIM Swap Fraud,2025-09-05,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 471,000 was moved out via OTPs within 2 hours.",Converted
+1015,15,UPI Fraud,2026-01-04,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 516,000.",Converted
+1016,16,UPI Fraud,2024-08-22,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 810,000.",Converted
+1017,17,Loan App Harassment,2024-02-07,"Instant loan app accessed victim's contacts and agents sent abusive messages to 8 contacts demanding Rs 839,000.",Converted
+1018,18,Online Shopping Fraud,2025-02-25,"Victim paid Rs 514,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1019,19,UPI Fraud,2026-10-05,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 624,000.",Converted
+1020,20,Identity Theft,2025-08-07,"Victim's PAN and Aadhaar copies were used to open 9 loan accounts without consent; total liability shown Rs 102,000.",Converted
+1021,21,Phishing,2026-09-19,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 868,000 was debited in 9 transactions.",Converted
+1022,22,Cryptocurrency Scam,2025-03-05,"Victim deposited Rs 106,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1023,23,Social Media Account Hacking,2025-03-09,Victim's social media account was taken over; the attacker messaged 9 contacts asking for money.,Converted
+1024,24,Cyberstalking,2025-11-17,Victim is receiving repeated threatening messages from 2 anonymous accounts and fake profiles using their photos.,Converted
+1025,25,Fake Customer Care Scam,2024-06-03,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 569,000.",Rejected
+1026,26,Credit Card Fraud,2024-05-15,"3 unauthorised international card-not-present transactions worth Rs 517,000 appeared on victim's credit card.",Converted
+1027,27,Social Media Account Hacking,2025-11-07,Victim's social media account was taken over; the attacker messaged 7 contacts asking for money.,Converted
+1028,28,Investment Scam,2024-06-08,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 609,000 to 4 accounts.",Verified
+1029,29,Online Shopping Fraud,2025-08-10,"Victim paid Rs 794,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1030,30,Phishing,2025-09-09,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 869,000 was debited in 7 transactions.",Converted
+1031,31,UPI Fraud,2026-07-11,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 385,000.",Converted
+1032,32,UPI Fraud,2025-05-11,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 744,000.",Converted
+1033,33,Social Media Account Hacking,2025-08-28,Victim's social media account was taken over; the attacker messaged 6 contacts asking for money.,Converted
+1034,34,Cyberstalking,2025-11-12,Victim is receiving repeated threatening messages from 4 anonymous accounts and fake profiles using their photos.,Converted
+1035,35,Job Fraud,2024-02-17,"Fake recruiter offered a work-from-home job and collected Rs 71,000 as registration and training fees over 3 payments.",Converted
+1036,36,UPI Fraud,2026-07-24,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 657,000.",Converted
+1037,37,Fake Customer Care Scam,2026-04-27,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 826,000.",Converted
+1038,38,UPI Fraud,2026-03-02,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 111,000.",Verified
+1039,39,Social Media Account Hacking,2025-05-21,Victim's social media account was taken over; the attacker messaged 7 contacts asking for money.,Converted
+1040,40,Social Media Account Hacking,2024-09-11,Victim's social media account was taken over; the attacker messaged 6 contacts asking for money.,Converted
+1041,41,Investment Scam,2024-08-07,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 304,000 to 9 accounts.",Converted
+1042,42,Investment Scam,2025-09-05,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 795,000 to 3 accounts.",Converted
+1043,43,Credit Card Fraud,2024-09-19,"9 unauthorised international card-not-present transactions worth Rs 779,000 appeared on victim's credit card.",Converted
+1044,44,Credit Card Fraud,2026-08-19,"2 unauthorised international card-not-present transactions worth Rs 637,000 appeared on victim's credit card.",Converted
+1045,45,Credit Card Fraud,2024-06-06,"9 unauthorised international card-not-present transactions worth Rs 907,000 appeared on victim's credit card.",Converted
+1046,46,UPI Fraud,2024-04-02,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 110,000.",Converted
+1047,47,Social Media Account Hacking,2025-12-04,Victim's social media account was taken over; the attacker messaged 3 contacts asking for money.,Rejected
+1048,48,UPI Fraud,2024-03-22,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 628,000.",Converted
+1049,49,Identity Theft,2024-03-18,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 822,000.",Converted
+1050,50,Identity Theft,2025-08-31,"Victim's PAN and Aadhaar copies were used to open 8 loan accounts without consent; total liability shown Rs 674,000.",Converted
+1051,51,Fake Customer Care Scam,2025-08-12,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 764,000.",Converted
+1052,52,Social Media Account Hacking,2025-02-23,Victim's social media account was taken over; the attacker messaged 7 contacts asking for money.,Verified
+1053,53,UPI Fraud,2026-07-16,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 353,000.",Converted
+1054,54,Cyberstalking,2025-04-18,Victim is receiving repeated threatening messages from 6 anonymous accounts and fake profiles using their photos.,Converted
+1055,55,Job Fraud,2024-08-08,"Fake recruiter offered a work-from-home job and collected Rs 846,000 as registration and training fees over 3 payments.",Converted
+1056,56,SIM Swap Fraud,2024-09-20,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 880,000 was moved out via OTPs within 6 hours.",Converted
+1057,57,Social Media Account Hacking,2026-05-16,Victim's social media account was taken over; the attacker messaged 6 contacts asking for money.,Verified
+1058,58,Credit Card Fraud,2025-05-24,"5 unauthorised international card-not-present transactions worth Rs 605,000 appeared on victim's credit card.",Converted
+1059,59,Phishing,2026-09-04,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 214,000 was debited in 7 transactions.",Converted
+1060,60,Social Media Account Hacking,2025-06-15,Victim's social media account was taken over; the attacker messaged 2 contacts asking for money.,Converted
+1061,61,Credit Card Fraud,2026-05-11,"4 unauthorised international card-not-present transactions worth Rs 65,000 appeared on victim's credit card.",Converted
+1062,62,Credit Card Fraud,2024-08-27,"3 unauthorised international card-not-present transactions worth Rs 384,000 appeared on victim's credit card.",Converted
+1063,63,Phishing,2024-01-01,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 927,000 was debited in 7 transactions.",Converted
+1064,64,Cryptocurrency Scam,2025-09-04,"Victim deposited Rs 236,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1065,65,Job Fraud,2024-05-25,"Fake recruiter offered a work-from-home job and collected Rs 842,000 as registration and training fees over 7 payments.",Rejected
+1066,66,Job Fraud,2025-05-02,"Fake recruiter offered a work-from-home job and collected Rs 145,000 as registration and training fees over 7 payments.",Converted
+1067,67,Credit Card Fraud,2024-07-30,"2 unauthorised international card-not-present transactions worth Rs 265,000 appeared on victim's credit card.",Converted
+1068,68,Phishing,2026-05-30,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 657,000 was debited in 3 transactions.",Converted
+1069,69,Fake Customer Care Scam,2025-05-09,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 799,000.",Converted
+1070,70,Cryptocurrency Scam,2026-08-09,"Victim deposited Rs 517,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1071,71,UPI Fraud,2026-04-02,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 860,000.",Converted
+1072,72,UPI Fraud,2026-06-15,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 755,000.",Verified
+1073,73,Social Media Account Hacking,2025-03-19,Victim's social media account was taken over; the attacker messaged 3 contacts asking for money.,Converted
+1074,74,Investment Scam,2026-04-04,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 64,000 to 6 accounts.",Converted
+1075,75,Ransomware,2025-12-10,Office systems were encrypted overnight and a ransom note demanded 3.9 BTC; 5 machines and the file server were affected.,Rejected
+1076,76,UPI Fraud,2026-08-28,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 430,000.",Converted
+1077,77,Cyberstalking,2025-12-28,Victim is receiving repeated threatening messages from 6 anonymous accounts and fake profiles using their photos.,Converted
+1078,78,Cryptocurrency Scam,2025-02-24,"Victim deposited Rs 276,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1079,79,SIM Swap Fraud,2025-08-25,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 460,000 was moved out via OTPs within 6 hours.",Verified
+1080,80,Identity Theft,2024-09-11,"Victim's PAN and Aadhaar copies were used to open 7 loan accounts without consent; total liability shown Rs 434,000.",Converted
+1081,81,SIM Swap Fraud,2025-01-05,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 603,000 was moved out via OTPs within 2 hours.",Converted
+1082,82,Investment Scam,2026-06-08,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 138,000 to 9 accounts.",Converted
+1083,83,Online Shopping Fraud,2026-03-29,"Victim paid Rs 635,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1084,84,Cryptocurrency Scam,2026-06-21,"Victim deposited Rs 440,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1085,85,Investment Scam,2026-03-29,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 671,000 to 3 accounts.",Converted
+1086,86,SIM Swap Fraud,2026-04-14,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 100,000 was moved out via OTPs within 3 hours.",Converted
+1087,87,Fake Customer Care Scam,2026-08-17,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 499,000.",Converted
+1088,88,Investment Scam,2024-04-11,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 380,000 to 9 accounts.",Converted
+1089,89,Social Media Account Hacking,2026-02-16,Victim's social media account was taken over; the attacker messaged 7 contacts asking for money.,Converted
+1090,90,Online Shopping Fraud,2024-05-19,"Victim paid Rs 573,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1091,91,Social Media Account Hacking,2026-03-10,Victim's social media account was taken over; the attacker messaged 8 contacts asking for money.,Converted
+1092,92,Online Shopping Fraud,2024-10-21,"Victim paid Rs 13,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1093,93,Online Shopping Fraud,2024-04-04,"Victim paid Rs 356,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1094,94,Online Shopping Fraud,2026-08-14,"Victim paid Rs 152,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1095,95,Job Fraud,2026-07-16,"Fake recruiter offered a work-from-home job and collected Rs 498,000 as registration and training fees over 2 payments.",Converted
+1096,96,Investment Scam,2026-09-14,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 465,000 to 9 accounts.",Converted
+1097,97,Online Shopping Fraud,2024-03-27,"Victim paid Rs 245,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1098,98,Job Fraud,2026-08-05,"Fake recruiter offered a work-from-home job and collected Rs 190,000 as registration and training fees over 2 payments.",Converted
+1099,99,SIM Swap Fraud,2025-10-16,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 651,000 was moved out via OTPs within 8 hours.",Converted
+1100,100,Social Media Account Hacking,2024-10-20,Victim's social media account was taken over; the attacker messaged 6 contacts asking for money.,Converted
+1101,101,Loan App Harassment,2026-06-25,"Instant loan app accessed victim's contacts and agents sent abusive messages to 8 contacts demanding Rs 793,000.",Converted
+1102,102,Investment Scam,2025-04-24,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 802,000 to 5 accounts.",Converted
+1103,103,Data Breach,2025-03-25,Customer database of about 6000 records was found listed for sale on a dark web forum.,Converted
+1104,104,Phishing,2024-12-04,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 439,000 was debited in 2 transactions.",Converted
+1105,105,Cryptocurrency Scam,2024-04-13,"Victim deposited Rs 863,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1106,106,Phishing,2025-04-28,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 722,000 was debited in 3 transactions.",Converted
+1107,107,UPI Fraud,2026-06-26,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 445,000.",Converted
+1108,108,Loan App Harassment,2026-01-30,"Instant loan app accessed victim's contacts and agents sent abusive messages to 8 contacts demanding Rs 207,000.",Converted
+1109,109,Investment Scam,2024-09-15,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 137,000 to 9 accounts.",Converted
+1110,110,Phishing,2024-04-15,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 767,000 was debited in 9 transactions.",Converted
+1111,111,UPI Fraud,2026-01-07,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 724,000.",Rejected
+1112,112,Investment Scam,2024-06-01,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 50,000 to 8 accounts.",Converted
+1113,113,Identity Theft,2026-03-02,"Victim's PAN and Aadhaar copies were used to open 3 loan accounts without consent; total liability shown Rs 41,000.",Converted
+1114,114,Cyberstalking,2025-02-16,Victim is receiving repeated threatening messages from 4 anonymous accounts and fake profiles using their photos.,Converted
+1115,115,UPI Fraud,2024-08-23,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 885,000.",Verified
+1116,116,Cyberstalking,2025-02-28,Victim is receiving repeated threatening messages from 8 anonymous accounts and fake profiles using their photos.,Converted
+1117,117,Credit Card Fraud,2026-01-10,"6 unauthorised international card-not-present transactions worth Rs 451,000 appeared on victim's credit card.",Converted
+1118,118,Social Media Account Hacking,2025-12-23,Victim's social media account was taken over; the attacker messaged 5 contacts asking for money.,Converted
+1119,119,Investment Scam,2024-10-18,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 649,000 to 2 accounts.",Converted
+1120,120,Investment Scam,2024-08-06,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 486,000 to 2 accounts.",Verified
+1121,121,Investment Scam,2025-01-11,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 921,000 to 5 accounts.",Converted
+1122,122,UPI Fraud,2025-02-06,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 457,000.",Converted
+1123,123,Identity Theft,2025-10-11,"Victim's PAN and Aadhaar copies were used to open 3 loan accounts without consent; total liability shown Rs 390,000.",Converted
+1124,124,UPI Fraud,2024-04-20,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 179,000.",Converted
+1125,125,Investment Scam,2025-06-24,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 415,000 to 5 accounts.",Converted
+1126,126,UPI Fraud,2024-11-15,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 246,000.",Converted
+1127,127,Investment Scam,2025-07-16,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 635,000 to 3 accounts.",Converted
+1128,128,Identity Theft,2025-12-30,"Victim's PAN and Aadhaar copies were used to open 7 loan accounts without consent; total liability shown Rs 861,000.",Converted
+1129,129,Social Media Account Hacking,2024-03-16,Victim's social media account was taken over; the attacker messaged 9 contacts asking for money.,Rejected
+1130,130,Investment Scam,2025-06-11,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 381,000 to 2 accounts.",Rejected
+1131,131,Identity Theft,2026-03-03,"Victim's PAN and Aadhaar copies were used to open 8 loan accounts without consent; total liability shown Rs 311,000.",Converted
+1132,132,Job Fraud,2025-10-03,"Fake recruiter offered a work-from-home job and collected Rs 844,000 as registration and training fees over 5 payments.",Converted
+1133,133,Phishing,2025-01-28,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 45,000 was debited in 9 transactions.",Converted
+1134,134,Job Fraud,2026-03-06,"Fake recruiter offered a work-from-home job and collected Rs 547,000 as registration and training fees over 2 payments.",Converted
+1135,135,Identity Theft,2026-01-13,"Victim's PAN and Aadhaar copies were used to open 5 loan accounts without consent; total liability shown Rs 777,000.",Converted
+1136,136,Credit Card Fraud,2026-08-04,"5 unauthorised international card-not-present transactions worth Rs 684,000 appeared on victim's credit card.",Converted
+1137,137,Credit Card Fraud,2025-10-12,"9 unauthorised international card-not-present transactions worth Rs 928,000 appeared on victim's credit card.",Converted
+1138,138,Job Fraud,2025-08-29,"Fake recruiter offered a work-from-home job and collected Rs 284,000 as registration and training fees over 7 payments.",Converted
+1139,139,UPI Fraud,2026-10-17,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 806,000.",Converted
+1140,140,Online Shopping Fraud,2024-09-08,"Victim paid Rs 462,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1141,141,Loan App Harassment,2024-06-12,"Instant loan app accessed victim's contacts and agents sent abusive messages to 9 contacts demanding Rs 554,000.",Converted
+1142,142,Phishing,2025-10-20,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 667,000 was debited in 7 transactions.",Converted
+1143,143,SIM Swap Fraud,2024-08-24,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 787,000 was moved out via OTPs within 9 hours.",Converted
+1144,144,UPI Fraud,2025-03-18,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 458,000.",Converted
+1145,145,Data Breach,2024-07-02,Customer database of about 7000 records was found listed for sale on a dark web forum.,Converted
+1146,146,Phishing,2024-09-22,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 411,000 was debited in 3 transactions.",Converted
+1147,147,Phishing,2026-05-18,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 884,000 was debited in 7 transactions.",Converted
+1148,148,Phishing,2024-12-06,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 125,000 was debited in 9 transactions.",Converted
+1149,149,Phishing,2024-05-09,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 286,000 was debited in 6 transactions.",Converted
+1150,150,Job Fraud,2026-05-21,"Fake recruiter offered a work-from-home job and collected Rs 241,000 as registration and training fees over 5 payments.",Converted
+1151,151,Fake Customer Care Scam,2025-09-26,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 449,000.",Converted
+1152,152,Investment Scam,2026-06-26,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 295,000 to 4 accounts.",Converted
+1153,153,Job Fraud,2026-08-01,"Fake recruiter offered a work-from-home job and collected Rs 773,000 as registration and training fees over 7 payments.",Converted
+1154,154,Phishing,2026-02-20,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 320,000 was debited in 2 transactions.",Rejected
+1155,155,Fake Customer Care Scam,2024-11-10,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 432,000.",Converted
+1156,156,Identity Theft,2026-02-28,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 462,000.",Converted
+1157,157,Identity Theft,2025-03-30,"Victim's PAN and Aadhaar copies were used to open 6 loan accounts without consent; total liability shown Rs 169,000.",Converted
+1158,158,Online Shopping Fraud,2026-02-18,"Victim paid Rs 451,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1159,159,Identity Theft,2024-04-21,"Victim's PAN and Aadhaar copies were used to open 3 loan accounts without consent; total liability shown Rs 86,000.",Converted
+1160,160,Phishing,2025-06-02,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 840,000 was debited in 3 transactions.",Converted
+1161,161,Phishing,2024-12-15,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 537,000 was debited in 9 transactions.",Converted
+1162,162,Phishing,2025-12-05,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 256,000 was debited in 9 transactions.",Converted
+1163,163,Identity Theft,2024-07-24,"Victim's PAN and Aadhaar copies were used to open 9 loan accounts without consent; total liability shown Rs 267,000.",Converted
+1164,164,Credit Card Fraud,2024-05-03,"7 unauthorised international card-not-present transactions worth Rs 120,000 appeared on victim's credit card.",Converted
+1165,165,UPI Fraud,2025-04-01,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 500,000.",Converted
+1166,166,Phishing,2026-02-07,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 99,000 was debited in 8 transactions.",Converted
+1167,167,Investment Scam,2026-03-07,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 402,000 to 6 accounts.",Verified
+1168,168,Cyberstalking,2024-07-11,Victim is receiving repeated threatening messages from 7 anonymous accounts and fake profiles using their photos.,Verified
+1169,169,Online Shopping Fraud,2024-07-25,"Victim paid Rs 189,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1170,170,Social Media Account Hacking,2024-05-03,Victim's social media account was taken over; the attacker messaged 3 contacts asking for money.,Converted
+1171,171,Investment Scam,2026-01-27,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 693,000 to 5 accounts.",Converted
+1172,172,Credit Card Fraud,2025-12-10,"4 unauthorised international card-not-present transactions worth Rs 887,000 appeared on victim's credit card.",Rejected
+1173,173,Investment Scam,2026-09-27,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 518,000 to 3 accounts.",Converted
+1174,174,Investment Scam,2024-09-27,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 478,000 to 3 accounts.",Converted
+1175,175,Credit Card Fraud,2024-02-15,"6 unauthorised international card-not-present transactions worth Rs 206,000 appeared on victim's credit card.",Converted
+1176,176,Credit Card Fraud,2024-03-04,"7 unauthorised international card-not-present transactions worth Rs 824,000 appeared on victim's credit card.",Converted
+1177,177,Online Shopping Fraud,2025-11-23,"Victim paid Rs 245,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1178,178,Online Shopping Fraud,2025-05-30,"Victim paid Rs 195,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1179,179,UPI Fraud,2025-09-01,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 317,000.",Rejected
+1180,180,Loan App Harassment,2025-02-03,"Instant loan app accessed victim's contacts and agents sent abusive messages to 3 contacts demanding Rs 308,000.",Converted
+1181,181,Investment Scam,2026-06-29,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 813,000 to 9 accounts.",Converted
+1182,182,UPI Fraud,2024-02-05,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 284,000.",Rejected
+1183,183,Identity Theft,2025-06-12,"Victim's PAN and Aadhaar copies were used to open 3 loan accounts without consent; total liability shown Rs 871,000.",Converted
+1184,184,Cryptocurrency Scam,2026-08-12,"Victim deposited Rs 505,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1185,185,Social Media Account Hacking,2026-02-07,Victim's social media account was taken over; the attacker messaged 4 contacts asking for money.,Converted
+1186,186,Data Breach,2025-08-05,Customer database of about 3000 records was found listed for sale on a dark web forum.,Converted
+1187,187,Fake Customer Care Scam,2026-01-29,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 652,000.",Verified
+1188,188,Data Breach,2025-07-31,Customer database of about 8000 records was found listed for sale on a dark web forum.,Converted
+1189,189,Ransomware,2024-10-14,Office systems were encrypted overnight and a ransom note demanded 3.8 BTC; 5 machines and the file server were affected.,Converted
+1190,190,Identity Theft,2025-08-30,"Victim's PAN and Aadhaar copies were used to open 8 loan accounts without consent; total liability shown Rs 415,000.",Verified
+1191,191,Job Fraud,2024-04-24,"Fake recruiter offered a work-from-home job and collected Rs 186,000 as registration and training fees over 6 payments.",Converted
+1192,192,Data Breach,2025-08-12,Customer database of about 6000 records was found listed for sale on a dark web forum.,Converted
+1193,193,Credit Card Fraud,2024-02-06,"6 unauthorised international card-not-present transactions worth Rs 716,000 appeared on victim's credit card.",Converted
+1194,194,UPI Fraud,2025-05-14,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 815,000.",Converted
+1195,195,Online Shopping Fraud,2025-08-05,"Victim paid Rs 852,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1196,196,Investment Scam,2024-12-08,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 904,000 to 8 accounts.",Converted
+1197,197,Fake Customer Care Scam,2025-09-30,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 562,000.",Converted
+1198,198,Investment Scam,2024-07-12,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 883,000 to 3 accounts.",Converted
+1199,199,Data Breach,2024-11-27,Customer database of about 7000 records was found listed for sale on a dark web forum.,Converted
+1200,200,SIM Swap Fraud,2024-10-15,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 838,000 was moved out via OTPs within 4 hours.",Converted
+1201,201,Fake Customer Care Scam,2026-07-02,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 472,000.",Converted
+1202,202,Fake Customer Care Scam,2024-11-09,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 705,000.",Converted
+1203,203,Ransomware,2026-09-24,Office systems were encrypted overnight and a ransom note demanded 5.4 BTC; 4 machines and the file server were affected.,Converted
+1204,204,Online Shopping Fraud,2024-11-13,"Victim paid Rs 6,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1205,205,Social Media Account Hacking,2025-05-01,Victim's social media account was taken over; the attacker messaged 3 contacts asking for money.,Converted
+1206,206,UPI Fraud,2024-08-04,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 678,000.",Converted
+1207,207,Online Shopping Fraud,2026-06-16,"Victim paid Rs 231,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1208,208,UPI Fraud,2026-09-07,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 444,000.",Converted
+1209,209,Loan App Harassment,2026-03-09,"Instant loan app accessed victim's contacts and agents sent abusive messages to 6 contacts demanding Rs 462,000.",Converted
+1210,210,UPI Fraud,2025-05-05,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 49,000.",Converted
+1211,211,Fake Customer Care Scam,2025-09-24,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 153,000.",Converted
+1212,212,Phishing,2024-11-29,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 91,000 was debited in 9 transactions.",Converted
+1213,213,Fake Customer Care Scam,2025-02-26,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 769,000.",Converted
+1214,214,UPI Fraud,2025-05-28,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 941,000.",Converted
+1215,215,UPI Fraud,2024-03-09,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 711,000.",Converted
+1216,216,Job Fraud,2026-02-24,"Fake recruiter offered a work-from-home job and collected Rs 669,000 as registration and training fees over 7 payments.",Rejected
+1217,217,Cryptocurrency Scam,2026-07-01,"Victim deposited Rs 712,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1218,218,Phishing,2024-07-02,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 594,000 was debited in 9 transactions.",Converted
+1219,219,Online Shopping Fraud,2026-05-25,"Victim paid Rs 630,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1220,220,Identity Theft,2025-11-12,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 292,000.",Converted
+1221,221,Online Shopping Fraud,2024-12-20,"Victim paid Rs 82,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1222,222,Phishing,2026-01-10,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 658,000 was debited in 5 transactions.",Converted
+1223,223,Investment Scam,2025-07-30,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 674,000 to 4 accounts.",Converted
+1224,224,Loan App Harassment,2025-05-20,"Instant loan app accessed victim's contacts and agents sent abusive messages to 9 contacts demanding Rs 618,000.",Converted
+1225,225,Fake Customer Care Scam,2025-01-28,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 350,000.",Converted
+1226,226,Cyberstalking,2025-10-29,Victim is receiving repeated threatening messages from 9 anonymous accounts and fake profiles using their photos.,Converted
+1227,227,Identity Theft,2024-02-11,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 484,000.",Converted
+1228,228,Cryptocurrency Scam,2024-03-08,"Victim deposited Rs 522,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1229,229,Ransomware,2024-07-29,Office systems were encrypted overnight and a ransom note demanded 4.5 BTC; 9 machines and the file server were affected.,Converted
+1230,230,Job Fraud,2025-06-20,"Fake recruiter offered a work-from-home job and collected Rs 5,000 as registration and training fees over 7 payments.",Converted
+1231,231,UPI Fraud,2024-11-16,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 657,000.",Converted
+1232,232,UPI Fraud,2025-07-02,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 841,000.",Converted
+1233,233,Cryptocurrency Scam,2024-09-03,"Victim deposited Rs 347,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1234,234,Online Shopping Fraud,2025-09-18,"Victim paid Rs 939,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1235,235,Social Media Account Hacking,2026-03-08,Victim's social media account was taken over; the attacker messaged 7 contacts asking for money.,Converted
+1236,236,Identity Theft,2026-06-23,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 140,000.",Converted
+1237,237,Online Shopping Fraud,2026-04-20,"Victim paid Rs 578,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1238,238,Online Shopping Fraud,2024-09-25,"Victim paid Rs 442,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1239,239,Online Shopping Fraud,2026-04-05,"Victim paid Rs 218,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1240,240,UPI Fraud,2025-02-09,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 305,000.",Converted
+1241,241,Job Fraud,2025-09-04,"Fake recruiter offered a work-from-home job and collected Rs 784,000 as registration and training fees over 6 payments.",Converted
+1242,242,Identity Theft,2024-12-04,"Victim's PAN and Aadhaar copies were used to open 8 loan accounts without consent; total liability shown Rs 785,000.",Converted
+1243,243,SIM Swap Fraud,2024-06-09,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 933,000 was moved out via OTPs within 9 hours.",Converted
+1244,244,Online Shopping Fraud,2024-06-26,"Victim paid Rs 194,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1245,245,Ransomware,2025-02-15,Office systems were encrypted overnight and a ransom note demanded 0.5 BTC; 3 machines and the file server were affected.,Converted
+1246,246,Job Fraud,2025-04-24,"Fake recruiter offered a work-from-home job and collected Rs 98,000 as registration and training fees over 5 payments.",Converted
+1247,247,Identity Theft,2026-10-07,"Victim's PAN and Aadhaar copies were used to open 6 loan accounts without consent; total liability shown Rs 36,000.",Converted
+1248,248,SIM Swap Fraud,2026-10-07,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 24,000 was moved out via OTPs within 5 hours.",Converted
+1249,249,Investment Scam,2026-05-24,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 274,000 to 3 accounts.",Converted
+1250,250,SIM Swap Fraud,2025-04-20,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 87,000 was moved out via OTPs within 2 hours.",Converted
+1251,251,Investment Scam,2026-01-06,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 55,000 to 8 accounts.",Converted
+1252,252,Ransomware,2025-12-21,Office systems were encrypted overnight and a ransom note demanded 7.4 BTC; 4 machines and the file server were affected.,Converted
+1253,253,Identity Theft,2024-06-09,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 34,000.",Converted
+1254,254,Social Media Account Hacking,2026-03-28,Victim's social media account was taken over; the attacker messaged 9 contacts asking for money.,Verified
+1255,255,SIM Swap Fraud,2025-08-21,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 462,000 was moved out via OTPs within 8 hours.",Converted
+1256,256,Phishing,2024-09-09,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 491,000 was debited in 2 transactions.",Converted
+1257,257,Social Media Account Hacking,2025-05-24,Victim's social media account was taken over; the attacker messaged 5 contacts asking for money.,Converted
+1258,258,Online Shopping Fraud,2025-03-03,"Victim paid Rs 202,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1259,259,Phishing,2024-05-11,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 16,000 was debited in 2 transactions.",Converted
+1260,260,Ransomware,2024-07-08,Office systems were encrypted overnight and a ransom note demanded 5.6 BTC; 5 machines and the file server were affected.,Converted
+1261,261,Fake Customer Care Scam,2024-02-28,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 287,000.",Converted
+1262,262,Identity Theft,2025-05-23,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 839,000.",Verified
+1263,263,Phishing,2025-07-22,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 196,000 was debited in 5 transactions.",Converted
+1264,264,Fake Customer Care Scam,2026-04-10,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 933,000.",Converted
+1265,265,Online Shopping Fraud,2026-10-12,"Victim paid Rs 411,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1266,266,Investment Scam,2024-12-02,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 721,000 to 9 accounts.",Converted
+1267,267,Identity Theft,2024-02-02,"Victim's PAN and Aadhaar copies were used to open 8 loan accounts without consent; total liability shown Rs 140,000.",Converted
+1268,268,Online Shopping Fraud,2024-05-16,"Victim paid Rs 98,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1269,269,UPI Fraud,2025-12-28,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 732,000.",Verified
+1270,270,Online Shopping Fraud,2025-09-21,"Victim paid Rs 417,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1271,271,Cryptocurrency Scam,2024-04-19,"Victim deposited Rs 272,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1272,272,Loan App Harassment,2025-07-16,"Instant loan app accessed victim's contacts and agents sent abusive messages to 3 contacts demanding Rs 863,000.",Rejected
+1273,273,Social Media Account Hacking,2026-05-27,Victim's social media account was taken over; the attacker messaged 3 contacts asking for money.,Converted
+1274,274,Cryptocurrency Scam,2024-08-12,"Victim deposited Rs 356,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1275,275,Fake Customer Care Scam,2024-01-16,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 484,000.",Converted
+1276,276,Online Shopping Fraud,2026-03-14,"Victim paid Rs 824,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1277,277,Credit Card Fraud,2025-08-06,"9 unauthorised international card-not-present transactions worth Rs 87,000 appeared on victim's credit card.",Converted
+1278,278,Investment Scam,2025-01-27,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 627,000 to 3 accounts.",Converted
+1279,279,Loan App Harassment,2024-02-07,"Instant loan app accessed victim's contacts and agents sent abusive messages to 7 contacts demanding Rs 813,000.",Converted
+1280,280,Credit Card Fraud,2026-09-16,"6 unauthorised international card-not-present transactions worth Rs 582,000 appeared on victim's credit card.",Converted
+1281,281,Loan App Harassment,2025-04-01,"Instant loan app accessed victim's contacts and agents sent abusive messages to 4 contacts demanding Rs 287,000.",Rejected
+1282,282,Social Media Account Hacking,2026-10-16,Victim's social media account was taken over; the attacker messaged 4 contacts asking for money.,Converted
+1283,283,Credit Card Fraud,2024-09-05,"9 unauthorised international card-not-present transactions worth Rs 151,000 appeared on victim's credit card.",Verified
+1284,284,Cryptocurrency Scam,2024-05-03,"Victim deposited Rs 412,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1285,285,UPI Fraud,2026-09-08,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 697,000.",Converted
+1286,286,Credit Card Fraud,2025-08-12,"3 unauthorised international card-not-present transactions worth Rs 302,000 appeared on victim's credit card.",Rejected
+1287,287,Fake Customer Care Scam,2025-03-25,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 391,000.",Converted
+1288,288,Credit Card Fraud,2025-06-09,"2 unauthorised international card-not-present transactions worth Rs 499,000 appeared on victim's credit card.",Verified
+1289,289,UPI Fraud,2024-09-24,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 64,000.",Converted
+1290,290,Social Media Account Hacking,2024-10-25,Victim's social media account was taken over; the attacker messaged 4 contacts asking for money.,Rejected
+1291,291,Investment Scam,2024-03-10,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 181,000 to 3 accounts.",Converted
+1292,292,Identity Theft,2025-01-12,"Victim's PAN and Aadhaar copies were used to open 6 loan accounts without consent; total liability shown Rs 614,000.",Converted
+1293,293,Loan App Harassment,2025-06-01,"Instant loan app accessed victim's contacts and agents sent abusive messages to 3 contacts demanding Rs 369,000.",Rejected
+1294,294,Fake Customer Care Scam,2025-05-13,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 904,000.",Converted
+1295,295,UPI Fraud,2024-05-22,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 569,000.",Converted
+1296,296,Investment Scam,2024-10-31,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 217,000 to 7 accounts.",Converted
+1297,297,Data Breach,2026-04-07,Customer database of about 5000 records was found listed for sale on a dark web forum.,Converted
+1298,298,Identity Theft,2024-06-20,"Victim's PAN and Aadhaar copies were used to open 5 loan accounts without consent; total liability shown Rs 425,000.",Converted
+1299,299,Loan App Harassment,2024-04-19,"Instant loan app accessed victim's contacts and agents sent abusive messages to 3 contacts demanding Rs 733,000.",Converted
+1300,300,UPI Fraud,2025-10-23,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 361,000.",Converted
+1301,301,Cyberstalking,2026-03-24,Victim is receiving repeated threatening messages from 5 anonymous accounts and fake profiles using their photos.,Converted
+1302,302,Job Fraud,2025-04-21,"Fake recruiter offered a work-from-home job and collected Rs 698,000 as registration and training fees over 9 payments.",Converted
+1303,303,Cryptocurrency Scam,2024-12-18,"Victim deposited Rs 310,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1304,304,Cryptocurrency Scam,2026-10-20,"Victim deposited Rs 821,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1305,305,Job Fraud,2025-02-21,"Fake recruiter offered a work-from-home job and collected Rs 406,000 as registration and training fees over 5 payments.",Converted
+1306,306,Credit Card Fraud,2025-10-06,"9 unauthorised international card-not-present transactions worth Rs 628,000 appeared on victim's credit card.",Converted
+1307,307,Investment Scam,2025-04-21,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 230,000 to 7 accounts.",Converted
+1308,308,UPI Fraud,2026-02-17,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 569,000.",Converted
+1309,309,Phishing,2025-12-10,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 828,000 was debited in 4 transactions.",Converted
+1310,310,Online Shopping Fraud,2025-01-05,"Victim paid Rs 787,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1311,311,Phishing,2025-05-19,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 312,000 was debited in 7 transactions.",Converted
+1312,312,Phishing,2025-11-19,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 759,000 was debited in 3 transactions.",Converted
+1313,313,Investment Scam,2025-09-15,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 12,000 to 4 accounts.",Converted
+1314,314,UPI Fraud,2024-07-09,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 82,000.",Converted
+1315,315,Cyberstalking,2024-12-14,Victim is receiving repeated threatening messages from 4 anonymous accounts and fake profiles using their photos.,Converted
+1316,316,Online Shopping Fraud,2024-03-21,"Victim paid Rs 888,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1317,317,UPI Fraud,2026-04-27,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 69,000.",Converted
+1318,318,Job Fraud,2024-11-02,"Fake recruiter offered a work-from-home job and collected Rs 252,000 as registration and training fees over 3 payments.",Converted
+1319,319,Loan App Harassment,2025-11-12,"Instant loan app accessed victim's contacts and agents sent abusive messages to 5 contacts demanding Rs 740,000.",Converted
+1320,320,Data Breach,2025-02-09,Customer database of about 9000 records was found listed for sale on a dark web forum.,Converted
+1321,321,Investment Scam,2024-03-10,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 165,000 to 3 accounts.",Converted
+1322,322,Ransomware,2024-04-23,Office systems were encrypted overnight and a ransom note demanded 7.6 BTC; 9 machines and the file server were affected.,Rejected
+1323,323,Investment Scam,2024-12-11,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 693,000 to 5 accounts.",Converted
+1324,324,Credit Card Fraud,2024-03-02,"9 unauthorised international card-not-present transactions worth Rs 81,000 appeared on victim's credit card.",Converted
+1325,325,Phishing,2026-04-11,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 795,000 was debited in 2 transactions.",Verified
+1326,326,Investment Scam,2024-10-15,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 343,000 to 4 accounts.",Rejected
+1327,327,Job Fraud,2026-06-07,"Fake recruiter offered a work-from-home job and collected Rs 829,000 as registration and training fees over 4 payments.",Converted
+1328,328,Fake Customer Care Scam,2025-06-01,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 891,000.",Converted
+1329,329,Phishing,2026-09-19,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 656,000 was debited in 9 transactions.",Submitted
+1330,330,Online Shopping Fraud,2024-10-29,"Victim paid Rs 370,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1331,331,Cyberstalking,2025-06-01,Victim is receiving repeated threatening messages from 8 anonymous accounts and fake profiles using their photos.,Converted
+1332,332,Job Fraud,2026-05-05,"Fake recruiter offered a work-from-home job and collected Rs 759,000 as registration and training fees over 5 payments.",Converted
+1333,333,SIM Swap Fraud,2025-03-03,"Victim's mobile number stopped working; a duplicate SIM was issued and Rs 928,000 was moved out via OTPs within 5 hours.",Converted
+1334,334,Loan App Harassment,2025-03-20,"Instant loan app accessed victim's contacts and agents sent abusive messages to 4 contacts demanding Rs 555,000.",Converted
+1335,335,Phishing,2026-10-17,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 694,000 was debited in 8 transactions.",Converted
+1336,336,Cyberstalking,2025-09-03,Victim is receiving repeated threatening messages from 4 anonymous accounts and fake profiles using their photos.,Converted
+1337,337,Phishing,2026-02-03,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 18,000 was debited in 3 transactions.",Converted
+1338,338,Loan App Harassment,2025-01-23,"Instant loan app accessed victim's contacts and agents sent abusive messages to 2 contacts demanding Rs 872,000.",Rejected
+1339,339,Data Breach,2024-02-26,Customer database of about 8000 records was found listed for sale on a dark web forum.,Converted
+1340,340,Phishing,2024-05-01,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 749,000 was debited in 8 transactions.",Converted
+1341,341,Credit Card Fraud,2026-03-18,"8 unauthorised international card-not-present transactions worth Rs 709,000 appeared on victim's credit card.",Converted
+1342,342,Phishing,2024-04-26,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 361,000 was debited in 7 transactions.",Converted
+1343,343,UPI Fraud,2024-11-03,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 11,000.",Converted
+1344,344,Cyberstalking,2024-05-24,Victim is receiving repeated threatening messages from 6 anonymous accounts and fake profiles using their photos.,Rejected
+1345,345,UPI Fraud,2026-05-02,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 387,000.",Verified
+1346,346,Job Fraud,2025-05-12,"Fake recruiter offered a work-from-home job and collected Rs 711,000 as registration and training fees over 8 payments.",Converted
+1347,347,Investment Scam,2026-10-02,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 622,000 to 8 accounts.",Converted
+1348,348,Phishing,2025-11-21,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 931,000 was debited in 3 transactions.",Converted
+1349,349,Loan App Harassment,2025-12-18,"Instant loan app accessed victim's contacts and agents sent abusive messages to 4 contacts demanding Rs 314,000.",Converted
+1350,350,Data Breach,2026-08-11,Customer database of about 5000 records was found listed for sale on a dark web forum.,Converted
+1351,171,Phishing,2024-04-01,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 755,000 was debited in 8 transactions.",Converted
+1352,175,Job Fraud,2026-07-12,"Fake recruiter offered a work-from-home job and collected Rs 60,000 as registration and training fees over 9 payments.",Converted
+1353,57,Identity Theft,2026-08-11,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 678,000.",Converted
+1354,144,Social Media Account Hacking,2024-01-19,Victim's social media account was taken over; the attacker messaged 2 contacts asking for money.,Converted
+1355,302,Social Media Account Hacking,2024-03-20,Victim's social media account was taken over; the attacker messaged 6 contacts asking for money.,Converted
+1356,298,Credit Card Fraud,2025-02-10,"4 unauthorised international card-not-present transactions worth Rs 48,000 appeared on victim's credit card.",Converted
+1357,12,Job Fraud,2025-10-31,"Fake recruiter offered a work-from-home job and collected Rs 631,000 as registration and training fees over 7 payments.",Converted
+1358,97,Investment Scam,2025-03-13,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 737,000 to 3 accounts.",Converted
+1359,317,Online Shopping Fraud,2025-05-03,"Victim paid Rs 262,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1360,200,Phishing,2025-05-15,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 902,000 was debited in 2 transactions.",Converted
+1361,156,Fake Customer Care Scam,2024-10-03,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 581,000.",Converted
+1362,135,UPI Fraud,2026-05-16,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 936,000.",Converted
+1363,54,UPI Fraud,2024-08-02,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 901,000.",Converted
+1364,188,Cyberstalking,2026-05-20,Victim is receiving repeated threatening messages from 6 anonymous accounts and fake profiles using their photos.,Converted
+1365,99,UPI Fraud,2024-12-15,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 34,000.",Converted
+1366,120,Loan App Harassment,2025-11-19,"Instant loan app accessed victim's contacts and agents sent abusive messages to 9 contacts demanding Rs 557,000.",Converted
+1367,166,Online Shopping Fraud,2026-07-30,"Victim paid Rs 32,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1368,19,UPI Fraud,2026-02-18,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 310,000.",Converted
+1369,126,Credit Card Fraud,2026-08-29,"8 unauthorised international card-not-present transactions worth Rs 388,000 appeared on victim's credit card.",Converted
+1370,171,Online Shopping Fraud,2026-04-10,"Victim paid Rs 91,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Rejected
+1371,319,Online Shopping Fraud,2026-07-25,"Victim paid Rs 440,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1372,180,Phishing,2025-12-10,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 280,000 was debited in 4 transactions.",Converted
+1373,101,UPI Fraud,2024-08-14,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 826,000.",Converted
+1374,180,Investment Scam,2024-06-12,"Victim joined a trading group on a messaging app promising 30% monthly returns and transferred Rs 150,000 to 3 accounts.",Converted
+1375,227,Loan App Harassment,2025-03-20,"Instant loan app accessed victim's contacts and agents sent abusive messages to 6 contacts demanding Rs 155,000.",Converted
+1376,350,Online Shopping Fraud,2025-08-22,"Victim paid Rs 526,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1377,87,Job Fraud,2026-07-28,"Fake recruiter offered a work-from-home job and collected Rs 114,000 as registration and training fees over 7 payments.",Converted
+1378,342,UPI Fraud,2024-12-25,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 472,000.",Converted
+1379,160,Online Shopping Fraud,2025-04-05,"Victim paid Rs 658,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1380,346,UPI Fraud,2026-08-16,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 102,000.",Converted
+1381,129,Identity Theft,2024-11-22,"Victim's PAN and Aadhaar copies were used to open 2 loan accounts without consent; total liability shown Rs 556,000.",Converted
+1382,263,Loan App Harassment,2024-02-28,"Instant loan app accessed victim's contacts and agents sent abusive messages to 5 contacts demanding Rs 715,000.",Converted
+1383,41,Online Shopping Fraud,2026-10-09,"Victim paid Rs 644,000 on a lookalike shopping site for electronics; no delivery was made and the site went offline.",Converted
+1384,126,UPI Fraud,2025-11-05,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 113,000.",Converted
+1385,244,Loan App Harassment,2024-05-04,"Instant loan app accessed victim's contacts and agents sent abusive messages to 6 contacts demanding Rs 262,000.",Converted
+1386,221,Ransomware,2025-07-08,Office systems were encrypted overnight and a ransom note demanded 6.1 BTC; 9 machines and the file server were affected.,Converted
+1387,8,Phishing,2025-09-15,"Victim received an SMS/email with a link imitating their bank and entered net-banking credentials; Rs 530,000 was debited in 8 transactions.",Converted
+1388,4,UPI Fraud,2026-07-20,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 811,000.",Converted
+1389,160,Social Media Account Hacking,2024-02-16,Victim's social media account was taken over; the attacker messaged 5 contacts asking for money.,Converted
+1390,185,Credit Card Fraud,2026-07-03,"8 unauthorised international card-not-present transactions worth Rs 232,000 appeared on victim's credit card.",Converted
+1391,335,Cryptocurrency Scam,2024-09-12,"Victim deposited Rs 822,000 on a fake crypto exchange; withdrawals were blocked and support stopped responding.",Converted
+1392,107,Job Fraud,2025-08-07,"Fake recruiter offered a work-from-home job and collected Rs 535,000 as registration and training fees over 9 payments.",Converted
+1393,117,Fake Customer Care Scam,2026-07-13,"Victim searched for a helpline number online, was asked to install a remote-access app and lost Rs 896,000.",Converted
+1394,76,Job Fraud,2026-04-17,"Fake recruiter offered a work-from-home job and collected Rs 849,000 as registration and training fees over 7 payments.",Converted
+1395,217,Credit Card Fraud,2026-05-02,"3 unauthorised international card-not-present transactions worth Rs 259,000 appeared on victim's credit card.",Converted
+1396,269,Social Media Account Hacking,2024-12-31,Victim's social media account was taken over; the attacker messaged 4 contacts asking for money.,Verified
+1397,277,Identity Theft,2024-10-12,"Victim's PAN and Aadhaar copies were used to open 8 loan accounts without consent; total liability shown Rs 729,000.",Converted
+1398,139,Credit Card Fraud,2026-07-01,"3 unauthorised international card-not-present transactions worth Rs 604,000 appeared on victim's credit card.",Converted
+1399,62,Data Breach,2026-01-04,Customer database of about 6000 records was found listed for sale on a dark web forum.,Converted
+1400,308,UPI Fraud,2024-01-08,"Caller posing as a buyer sent a UPI 'collect' request; victim approved it believing it was a payment and lost Rs 190,000.",Converted

@@ -1,0 +1,707 @@
+Log_ID,Case_ID,Investigator_ID,Activity_Details,Log_Timestamp
+1,5003,156,Sent data request to platform for account registration IP logs.,2024-02-12 16:25:36
+2,5005,381,Coordinated with Kolkata police for location of absconding suspect.,2024-03-14 17:55:44
+3,5021,287,"Victim refund of Rs 212,000 processed after account freeze.",2024-04-01 09:42:30
+4,5029,146,Recorded statement of complainant and collected transaction screenshots.,2024-04-17 15:39:38
+5,5027,284,Forwarded seized devices to forensic lab for extraction.,2024-04-21 09:21:48
+6,5022,115,Conducted raid at suspect premises in Greater Noida; devices seized.,2024-04-23 19:29:42
+7,5028,116,Suspect questioned at cyber police station; statement recorded.,2024-05-03 15:05:44
+8,5016,402,IP address traced to a broadband connection in Mumbai.,2024-05-03 17:34:11
+9,5036,240,Chargesheet prepared and submitted to court.,2024-05-07 15:44:58
+10,5044,431,Traced crypto wallet funds to an exchange; KYC request sent.,2024-05-10 14:46:18
+11,5038,126,Coordinated with New Delhi police for location of absconding suspect.,2024-05-15 17:33:09
+12,5041,181,Conducted raid at suspect premises in Chennai; devices seized.,2024-05-22 15:55:45
+13,5045,182,Reviewed CCTV footage near ATM used for cash withdrawal.,2024-05-23 15:09:10
+14,5036,316,Coordinated with Coimbatore police for location of absconding suspect.,2024-05-25 11:23:04
+15,5014,122,Sent data request to platform for account registration IP logs.,2024-05-26 12:51:59
+16,5009,124,Traced crypto wallet funds to an exchange; KYC request sent.,2024-06-05 15:06:00
+17,5006,207,Arrest made; suspect produced before magistrate.,2024-06-06 10:27:05
+18,5031,141,Received forensic report; findings added to case diary.,2024-06-09 18:52:27
+19,5015,342,Sent data request to platform for account registration IP logs.,2024-06-10 12:28:50
+20,5040,374,Suspect questioned at cyber police station; statement recorded.,2024-06-10 14:18:16
+21,5031,277,Search warrant executed; laptop and phones seized under seizure memo.,2024-06-14 15:49:27
+22,5028,116,Conducted raid at suspect premises in New Delhi; devices seized.,2024-06-17 09:50:34
+23,5041,181,IP address traced to a broadband connection in Chennai.,2024-06-17 10:56:41
+24,5028,116,Requested subscriber details and CDR from telecom service provider.,2024-06-17 15:06:34
+25,5015,381,Suspect questioned at cyber police station; statement recorded.,2024-06-19 10:22:37
+26,5001,106,Search warrant executed; laptop and phones seized under seizure memo.,2024-06-20 16:32:31
+27,5051,317,Suspect questioned at cyber police station; statement recorded.,2024-06-28 09:00:33
+28,5050,412,Received forensic report; findings added to case diary.,2024-07-01 19:04:42
+29,5048,319,Sent data request to platform for account registration IP logs.,2024-07-03 12:15:42
+30,5014,122,Forwarded seized devices to forensic lab for extraction.,2024-07-06 12:51:47
+31,5052,154,Identified mule accounts linked to 8 other complaints on the national portal.,2024-07-06 13:00:38
+32,5003,171,Sent request to bank nodal officer to freeze beneficiary accounts.,2024-07-07 13:46:17
+33,5030,350,Suspect questioned at cyber police station; statement recorded.,2024-07-10 14:01:46
+34,5003,156,Recorded statement of complainant and collected transaction screenshots.,2024-07-11 15:30:14
+35,5059,243,Traced crypto wallet funds to an exchange; KYC request sent.,2024-07-12 10:09:06
+36,5038,175,"Victim refund of Rs 181,000 processed after account freeze.",2024-07-15 16:50:25
+37,5011,184,Suspect questioned at cyber police station; statement recorded.,2024-07-22 19:41:58
+38,5016,402,Requested subscriber details and CDR from telecom service provider.,2024-07-24 17:32:50
+39,5008,229,Reviewed CCTV footage near ATM used for cash withdrawal.,2024-07-24 18:23:03
+40,5036,240,Recorded statement of complainant and collected transaction screenshots.,2024-07-27 13:50:58
+41,5047,340,Reviewed CCTV footage near ATM used for cash withdrawal.,2024-07-29 11:01:49
+42,5029,293,Requested subscriber details and CDR from telecom service provider.,2024-07-29 18:01:37
+43,5044,361,Chargesheet prepared and submitted to court.,2024-08-04 18:16:08
+44,5040,306,Chargesheet prepared and submitted to court.,2024-08-05 11:05:43
+45,5050,412,Sent data request to platform for account registration IP logs.,2024-08-05 18:16:03
+46,5040,374,Suspect questioned at cyber police station; statement recorded.,2024-08-06 13:21:50
+47,5056,340,IP address traced to a broadband connection in Bhubaneswar.,2024-08-08 19:52:41
+48,5011,239,IP address traced to a broadband connection in New Delhi.,2024-08-14 12:26:13
+49,5066,381,IP address traced to a broadband connection in Greater Noida.,2024-08-15 13:26:07
+50,5047,340,Obtained KYC details of beneficiary account from bank.,2024-08-16 13:21:00
+51,5044,359,Search warrant executed; laptop and phones seized under seizure memo.,2024-08-18 14:31:28
+52,5029,293,Chargesheet prepared and submitted to court.,2024-08-20 13:21:15
+53,5033,448,Requested subscriber details and CDR from telecom service provider.,2024-08-22 17:39:05
+54,5012,219,Conducted raid at suspect premises in Bengaluru; devices seized.,2024-08-23 12:08:56
+55,5019,284,Coordinated with New Delhi police for location of absconding suspect.,2024-08-25 19:08:38
+56,5067,240,Arrest made; suspect produced before magistrate.,2024-08-26 09:31:14
+57,5051,317,Arrest made; suspect produced before magistrate.,2024-08-26 18:23:52
+58,5048,319,Sent data request to platform for account registration IP logs.,2024-08-27 19:53:24
+59,5058,235,Sent data request to platform for account registration IP logs.,2024-08-30 10:20:01
+60,5050,412,Sent data request to platform for account registration IP logs.,2024-08-30 18:54:53
+61,5051,317,Search warrant executed; laptop and phones seized under seizure memo.,2024-09-02 10:44:14
+62,5039,224,Obtained KYC details of beneficiary account from bank.,2024-09-06 11:36:11
+63,5072,190,Received forensic report; findings added to case diary.,2024-09-06 18:51:12
+64,5072,190,Coordinated with Chandigarh police for location of absconding suspect.,2024-09-11 16:08:32
+65,5058,275,Recorded statement of complainant and collected transaction screenshots.,2024-09-15 18:03:10
+66,5021,287,Requested subscriber details and CDR from telecom service provider.,2024-09-17 19:30:19
+67,5078,412,Forwarded seized devices to forensic lab for extraction.,2024-09-21 17:08:37
+68,5034,432,Traced crypto wallet funds to an exchange; KYC request sent.,2024-09-25 10:49:10
+69,5063,353,Reviewed CCTV footage near ATM used for cash withdrawal.,2024-09-29 17:49:56
+70,5064,142,Coordinated with Bengaluru police for location of absconding suspect.,2024-09-30 16:24:29
+71,5068,433,Requested subscriber details and CDR from telecom service provider.,2024-09-30 16:47:30
+72,5081,353,Search warrant executed; laptop and phones seized under seizure memo.,2024-10-01 17:03:19
+73,5068,249,Recorded statement of complainant and collected transaction screenshots.,2024-10-02 13:52:22
+74,5079,358,Chargesheet prepared and submitted to court.,2024-10-07 14:45:53
+75,5082,425,"Victim refund of Rs 98,000 processed after account freeze.",2024-10-09 17:27:31
+76,5088,124,Suspect questioned at cyber police station; statement recorded.,2024-10-13 10:23:42
+77,5059,101,Chargesheet prepared and submitted to court.,2024-10-14 09:56:43
+78,5039,151,Reviewed CCTV footage near ATM used for cash withdrawal.,2024-10-14 11:22:45
+79,5054,129,Coordinated with Noida police for location of absconding suspect.,2024-10-15 19:15:18
+80,5074,396,Obtained KYC details of beneficiary account from bank.,2024-10-16 10:55:11
+81,5056,185,Sent data request to platform for account registration IP logs.,2024-10-19 10:19:17
+82,5052,177,Coordinated with Mumbai police for location of absconding suspect.,2024-10-20 18:17:44
+83,5033,448,Conducted raid at suspect premises in New Delhi; devices seized.,2024-10-21 15:31:57
+84,5064,277,Traced crypto wallet funds to an exchange; KYC request sent.,2024-10-24 16:50:35
+85,5081,391,Arrest made; suspect produced before magistrate.,2024-10-28 16:55:49
+86,5096,217,Traced crypto wallet funds to an exchange; KYC request sent.,2024-10-30 16:00:47
+87,5094,242,Obtained KYC details of beneficiary account from bank.,2024-10-31 15:13:13
+88,5045,277,Sent data request to platform for account registration IP logs.,2024-11-02 11:18:58
+89,5056,185,Arrest made; suspect produced before magistrate.,2024-11-05 14:37:24
+90,5100,284,Conducted raid at suspect premises in Bengaluru; devices seized.,2024-11-05 17:14:56
+91,5092,218,"Victim refund of Rs 254,000 processed after account freeze.",2024-11-06 19:27:35
+92,5046,234,Chargesheet prepared and submitted to court.,2024-11-08 10:48:01
+93,5085,193,IP address traced to a broadband connection in Surat.,2024-11-08 18:07:45
+94,5088,232,Obtained KYC details of beneficiary account from bank.,2024-11-09 19:45:54
+95,5057,443,Sent data request to platform for account registration IP logs.,2024-11-10 13:47:17
+96,5084,425,Search warrant executed; laptop and phones seized under seizure memo.,2024-11-16 17:21:31
+97,5032,202,Search warrant executed; laptop and phones seized under seizure memo.,2024-11-21 10:31:56
+98,5084,445,Received forensic report; findings added to case diary.,2024-11-21 13:41:45
+99,5077,356,Search warrant executed; laptop and phones seized under seizure memo.,2024-11-26 10:50:59
+100,5105,132,Coordinated with Mumbai police for location of absconding suspect.,2024-11-26 19:57:21
+101,5030,350,Sent request to bank nodal officer to freeze beneficiary accounts.,2024-11-28 12:22:58
+102,5098,243,Conducted raid at suspect premises in Noida; devices seized.,2024-12-04 16:39:32
+103,5096,254,IP address traced to a broadband connection in Pune.,2024-12-08 11:54:21
+104,5107,378,"Victim refund of Rs 50,000 processed after account freeze.",2024-12-14 09:13:45
+105,5098,243,Requested subscriber details and CDR from telecom service provider.,2024-12-19 14:08:58
+106,5090,259,IP address traced to a broadband connection in Dehradun.,2024-12-21 19:11:33
+107,5089,443,Suspect questioned at cyber police station; statement recorded.,2024-12-22 09:30:33
+108,5062,182,Sent request to bank nodal officer to freeze beneficiary accounts.,2024-12-27 11:25:39
+109,5113,417,Received forensic report; findings added to case diary.,2025-01-02 15:46:03
+110,5123,149,Received forensic report; findings added to case diary.,2025-01-07 09:25:44
+111,5099,438,Coordinated with Bengaluru police for location of absconding suspect.,2025-01-08 09:14:17
+112,5107,378,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-01-08 14:34:56
+113,5085,366,Sent data request to platform for account registration IP logs.,2025-01-09 10:33:46
+114,5082,425,Recorded statement of complainant and collected transaction screenshots.,2025-01-10 11:14:04
+115,5089,413,Received forensic report; findings added to case diary.,2025-01-11 16:30:18
+116,5103,403,Search warrant executed; laptop and phones seized under seizure memo.,2025-01-12 09:22:39
+117,5121,412,Search warrant executed; laptop and phones seized under seizure memo.,2025-01-13 11:50:14
+118,5093,217,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-01-18 14:39:53
+119,5103,137,IP address traced to a broadband connection in Noida.,2025-01-19 16:31:47
+120,5080,168,Recorded statement of complainant and collected transaction screenshots.,2025-01-20 13:39:53
+121,5112,340,Suspect questioned at cyber police station; statement recorded.,2025-01-20 13:58:54
+122,5108,247,Traced crypto wallet funds to an exchange; KYC request sent.,2025-01-21 16:41:04
+123,5111,216,"Victim refund of Rs 105,000 processed after account freeze.",2025-01-28 15:55:51
+124,5061,191,Arrest made; suspect produced before magistrate.,2025-01-30 16:41:44
+125,5119,373,Sent data request to platform for account registration IP logs.,2025-02-01 11:16:11
+126,5022,115,Arrest made; suspect produced before magistrate.,2025-02-01 13:32:25
+127,5110,172,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-02-04 09:47:29
+128,5114,400,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-02-05 16:54:40
+129,5128,196,Coordinated with Noida police for location of absconding suspect.,2025-02-07 09:21:22
+130,5131,191,Traced crypto wallet funds to an exchange; KYC request sent.,2025-02-11 11:05:17
+131,5026,370,Recorded statement of complainant and collected transaction screenshots.,2025-02-12 12:24:47
+132,5018,378,Chargesheet prepared and submitted to court.,2025-02-13 13:25:34
+133,5105,440,Conducted raid at suspect premises in Mumbai; devices seized.,2025-02-13 14:58:51
+134,5043,160,Sent data request to platform for account registration IP logs.,2025-02-15 17:26:01
+135,5079,358,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-02-16 10:01:38
+136,5130,243,IP address traced to a broadband connection in Noida.,2025-02-16 15:34:25
+137,5125,437,Recorded statement of complainant and collected transaction screenshots.,2025-02-17 17:02:49
+138,5026,405,Identified mule accounts linked to 8 other complaints on the national portal.,2025-02-17 18:15:45
+139,5124,227,Conducted raid at suspect premises in New Delhi; devices seized.,2025-02-21 19:46:10
+140,5127,213,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-02-22 16:24:32
+141,5122,259,Sent data request to platform for account registration IP logs.,2025-02-25 13:41:17
+142,5113,324,"Victim refund of Rs 250,000 processed after account freeze.",2025-02-25 19:58:41
+143,5114,400,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-02-27 09:34:18
+144,5012,273,"Victim refund of Rs 287,000 processed after account freeze.",2025-02-27 10:04:15
+145,5122,165,Obtained KYC details of beneficiary account from bank.,2025-02-28 19:34:07
+146,5129,391,Obtained KYC details of beneficiary account from bank.,2025-02-28 19:36:36
+147,5118,397,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-03-01 10:13:46
+148,5054,129,IP address traced to a broadband connection in Noida.,2025-03-02 10:33:40
+149,5132,237,Forwarded seized devices to forensic lab for extraction.,2025-03-06 09:16:09
+150,5004,319,Conducted raid at suspect premises in Noida; devices seized.,2025-03-08 13:01:05
+151,5121,291,IP address traced to a broadband connection in Mumbai.,2025-03-14 09:30:23
+152,5121,412,IP address traced to a broadband connection in Mumbai.,2025-03-15 17:25:02
+153,5096,444,Forwarded seized devices to forensic lab for extraction.,2025-03-16 17:00:49
+154,5122,165,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-03-18 10:04:14
+155,5133,268,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-03-18 11:17:52
+156,5112,427,IP address traced to a broadband connection in Mumbai.,2025-03-21 12:57:40
+157,5093,183,Traced crypto wallet funds to an exchange; KYC request sent.,2025-03-21 16:54:14
+158,5139,209,Sent data request to platform for account registration IP logs.,2025-03-28 16:22:14
+159,5144,229,Coordinated with Noida police for location of absconding suspect.,2025-03-30 13:08:28
+160,5055,382,Identified mule accounts linked to 9 other complaints on the national portal.,2025-04-01 09:06:50
+161,5130,167,Obtained KYC details of beneficiary account from bank.,2025-04-01 17:12:37
+162,5130,167,Traced crypto wallet funds to an exchange; KYC request sent.,2025-04-02 15:00:50
+163,5046,174,Sent data request to platform for account registration IP logs.,2025-04-02 18:54:57
+164,5070,401,Suspect questioned at cyber police station; statement recorded.,2025-04-04 18:51:39
+165,5136,118,Coordinated with Gurugram police for location of absconding suspect.,2025-04-06 14:07:07
+166,5146,378,Sent data request to platform for account registration IP logs.,2025-04-07 12:22:13
+167,5129,343,Obtained KYC details of beneficiary account from bank.,2025-04-08 10:16:40
+168,5148,335,Traced crypto wallet funds to an exchange; KYC request sent.,2025-04-09 19:29:41
+169,5075,138,Coordinated with Jaipur police for location of absconding suspect.,2025-04-10 14:51:50
+170,5127,213,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-04-11 15:05:00
+171,5140,450,Recorded statement of complainant and collected transaction screenshots.,2025-04-13 15:35:29
+172,5011,184,Suspect questioned at cyber police station; statement recorded.,2025-04-14 17:34:41
+173,5112,166,Arrest made; suspect produced before magistrate.,2025-04-14 19:49:12
+174,5137,305,Sent data request to platform for account registration IP logs.,2025-04-17 11:51:38
+175,5062,182,Search warrant executed; laptop and phones seized under seizure memo.,2025-04-19 12:32:17
+176,5086,428,Coordinated with New Delhi police for location of absconding suspect.,2025-04-20 09:40:08
+177,5090,198,Chargesheet prepared and submitted to court.,2025-04-24 12:01:55
+178,5151,424,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-04-26 18:14:03
+179,5144,229,Suspect questioned at cyber police station; statement recorded.,2025-04-28 13:46:11
+180,5123,301,Forwarded seized devices to forensic lab for extraction.,2025-04-30 13:47:39
+181,5126,335,Search warrant executed; laptop and phones seized under seizure memo.,2025-04-30 14:17:11
+182,5153,441,Sent data request to platform for account registration IP logs.,2025-05-06 09:19:13
+183,5159,439,Search warrant executed; laptop and phones seized under seizure memo.,2025-05-07 14:01:54
+184,5152,378,Recorded statement of complainant and collected transaction screenshots.,2025-05-07 19:47:04
+185,5065,419,Arrest made; suspect produced before magistrate.,2025-05-11 09:10:43
+186,5140,384,Requested subscriber details and CDR from telecom service provider.,2025-05-12 16:46:58
+187,5100,284,Coordinated with Bengaluru police for location of absconding suspect.,2025-05-14 19:38:49
+188,5131,140,Identified mule accounts linked to 10 other complaints on the national portal.,2025-05-17 11:58:40
+189,5170,278,Arrest made; suspect produced before magistrate.,2025-05-18 13:14:25
+190,5161,335,Coordinated with Lucknow police for location of absconding suspect.,2025-05-19 12:12:42
+191,5104,157,Traced crypto wallet funds to an exchange; KYC request sent.,2025-05-20 12:25:44
+192,5145,290,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-05-22 10:28:15
+193,5160,240,Obtained KYC details of beneficiary account from bank.,2025-05-25 19:51:24
+194,5120,314,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-05-30 11:16:46
+195,5168,165,Chargesheet prepared and submitted to court.,2025-06-01 13:27:27
+196,5146,258,IP address traced to a broadband connection in New Delhi.,2025-06-01 17:04:19
+197,5083,230,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-06-04 18:17:05
+198,5030,404,Identified mule accounts linked to 9 other complaints on the national portal.,2025-06-06 15:02:02
+199,5170,129,Search warrant executed; laptop and phones seized under seizure memo.,2025-06-06 17:32:04
+200,5161,335,Requested subscriber details and CDR from telecom service provider.,2025-06-11 10:03:29
+201,5120,209,Recorded statement of complainant and collected transaction screenshots.,2025-06-12 17:09:57
+202,5137,305,Coordinated with Hyderabad police for location of absconding suspect.,2025-06-16 09:44:27
+203,5006,168,"Victim refund of Rs 267,000 processed after account freeze.",2025-06-16 18:22:16
+204,5115,135,Arrest made; suspect produced before magistrate.,2025-06-16 19:33:01
+205,5138,183,"Victim refund of Rs 46,000 processed after account freeze.",2025-06-18 10:01:37
+206,5017,376,Conducted raid at suspect premises in Greater Noida; devices seized.,2025-06-19 18:09:37
+207,5158,298,Sent data request to platform for account registration IP logs.,2025-06-23 16:07:41
+208,5150,290,"Victim refund of Rs 69,000 processed after account freeze.",2025-06-24 18:37:16
+209,5034,297,Forwarded seized devices to forensic lab for extraction.,2025-06-24 19:16:10
+210,5060,317,Requested subscriber details and CDR from telecom service provider.,2025-06-27 15:16:00
+211,5128,403,"Victim refund of Rs 141,000 processed after account freeze.",2025-06-28 15:39:00
+212,5144,302,Obtained KYC details of beneficiary account from bank.,2025-06-29 14:39:38
+213,5172,425,Requested subscriber details and CDR from telecom service provider.,2025-07-01 19:31:51
+214,5169,450,Requested subscriber details and CDR from telecom service provider.,2025-07-06 10:56:20
+215,5138,183,Coordinated with Dehradun police for location of absconding suspect.,2025-07-08 18:03:53
+216,5150,290,Recorded statement of complainant and collected transaction screenshots.,2025-07-15 10:43:06
+217,5149,130,Recorded statement of complainant and collected transaction screenshots.,2025-07-15 16:50:05
+218,5009,377,Chargesheet prepared and submitted to court.,2025-07-16 11:22:04
+219,5167,252,Sent data request to platform for account registration IP logs.,2025-07-18 12:37:16
+220,5010,381,Recorded statement of complainant and collected transaction screenshots.,2025-07-19 12:22:39
+221,5171,118,Conducted raid at suspect premises in Bengaluru; devices seized.,2025-07-22 16:45:35
+222,5118,397,Coordinated with Hyderabad police for location of absconding suspect.,2025-07-25 12:20:20
+223,5172,425,Received forensic report; findings added to case diary.,2025-07-26 17:29:29
+224,5174,148,Chargesheet prepared and submitted to court.,2025-07-30 15:16:28
+225,5180,193,Chargesheet prepared and submitted to court.,2025-07-31 15:28:04
+226,5154,367,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-08-01 09:57:57
+227,5143,179,Received forensic report; findings added to case diary.,2025-08-03 18:42:45
+228,5163,250,Requested subscriber details and CDR from telecom service provider.,2025-08-03 19:46:23
+229,5179,359,Search warrant executed; laptop and phones seized under seizure memo.,2025-08-07 17:16:55
+230,5069,445,Coordinated with New Delhi police for location of absconding suspect.,2025-08-12 10:42:47
+231,5163,164,Traced crypto wallet funds to an exchange; KYC request sent.,2025-08-15 15:17:28
+232,5077,428,"Victim refund of Rs 158,000 processed after account freeze.",2025-08-16 12:23:46
+233,5171,263,"Victim refund of Rs 14,000 processed after account freeze.",2025-08-18 16:31:51
+234,5160,240,Requested subscriber details and CDR from telecom service provider.,2025-08-19 15:45:07
+235,5120,314,Requested subscriber details and CDR from telecom service provider.,2025-08-26 12:10:33
+236,5099,122,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-08-28 17:42:54
+237,5168,230,Conducted raid at suspect premises in Agra; devices seized.,2025-09-03 19:04:48
+238,5065,168,Search warrant executed; laptop and phones seized under seizure memo.,2025-09-04 12:35:58
+239,5156,446,Arrest made; suspect produced before magistrate.,2025-09-04 14:27:47
+240,5199,391,Identified mule accounts linked to 12 other complaints on the national portal.,2025-09-05 10:03:47
+241,5182,207,Conducted raid at suspect premises in Kanpur; devices seized.,2025-09-07 14:31:40
+242,5163,119,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-09-10 09:52:58
+243,5102,293,Chargesheet prepared and submitted to court.,2025-09-10 13:59:19
+244,5165,315,Requested subscriber details and CDR from telecom service provider.,2025-09-10 14:56:13
+245,5053,208,Search warrant executed; laptop and phones seized under seizure memo.,2025-09-11 09:43:19
+246,5190,141,Traced crypto wallet funds to an exchange; KYC request sent.,2025-09-12 09:13:38
+247,5205,166,IP address traced to a broadband connection in Mumbai.,2025-09-12 10:34:11
+248,5022,115,Coordinated with Greater Noida police for location of absconding suspect.,2025-09-12 12:38:00
+249,5185,340,"Victim refund of Rs 207,000 processed after account freeze.",2025-09-13 10:43:13
+250,5175,218,Traced crypto wallet funds to an exchange; KYC request sent.,2025-09-14 13:29:39
+251,5147,119,Requested subscriber details and CDR from telecom service provider.,2025-09-14 18:09:51
+252,5097,194,Coordinated with Bengaluru police for location of absconding suspect.,2025-09-16 09:39:18
+253,5192,174,"Victim refund of Rs 198,000 processed after account freeze.",2025-09-19 17:43:36
+254,5116,194,Suspect questioned at cyber police station; statement recorded.,2025-09-20 16:56:38
+255,5162,178,Arrest made; suspect produced before magistrate.,2025-09-20 18:05:14
+256,5167,341,Suspect questioned at cyber police station; statement recorded.,2025-09-21 14:54:31
+257,5209,281,Traced crypto wallet funds to an exchange; KYC request sent.,2025-09-22 13:29:50
+258,5203,196,Sent data request to platform for account registration IP logs.,2025-09-22 18:34:41
+259,5174,148,Forwarded seized devices to forensic lab for extraction.,2025-09-24 09:00:58
+260,5091,104,Traced crypto wallet funds to an exchange; KYC request sent.,2025-09-24 11:37:31
+261,5124,255,Suspect questioned at cyber police station; statement recorded.,2025-09-27 13:54:13
+262,5209,279,Recorded statement of complainant and collected transaction screenshots.,2025-09-28 16:01:56
+263,5143,371,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-09-29 19:23:00
+264,5188,296,"Victim refund of Rs 281,000 processed after account freeze.",2025-10-01 09:49:44
+265,5049,153,Traced crypto wallet funds to an exchange; KYC request sent.,2025-10-01 14:39:30
+266,5063,252,Arrest made; suspect produced before magistrate.,2025-10-02 17:40:48
+267,5104,157,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-10-06 15:58:29
+268,5183,450,Coordinated with Noida police for location of absconding suspect.,2025-10-07 19:51:18
+269,5152,123,Arrest made; suspect produced before magistrate.,2025-10-08 19:22:15
+270,5198,319,Conducted raid at suspect premises in New Delhi; devices seized.,2025-10-09 19:37:58
+271,5101,207,Identified mule accounts linked to 6 other complaints on the national portal.,2025-10-10 11:32:28
+272,5211,122,Traced crypto wallet funds to an exchange; KYC request sent.,2025-10-11 15:49:43
+273,5162,178,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-10-12 12:27:13
+274,5007,424,Obtained KYC details of beneficiary account from bank.,2025-10-14 18:39:20
+275,5169,308,"Victim refund of Rs 219,000 processed after account freeze.",2025-10-16 14:23:56
+276,5016,402,Sent data request to platform for account registration IP logs.,2025-10-16 18:27:23
+277,5117,416,Forwarded seized devices to forensic lab for extraction.,2025-10-18 18:21:58
+278,5206,413,IP address traced to a broadband connection in Mysuru.,2025-10-20 18:44:16
+279,5149,130,Identified mule accounts linked to 13 other complaints on the national portal.,2025-10-21 09:45:01
+280,5132,182,Search warrant executed; laptop and phones seized under seizure memo.,2025-10-21 17:01:07
+281,5158,298,Arrest made; suspect produced before magistrate.,2025-10-25 09:35:02
+282,5115,345,Forwarded seized devices to forensic lab for extraction.,2025-10-26 16:01:15
+283,5210,250,Obtained KYC details of beneficiary account from bank.,2025-10-31 16:38:54
+284,5097,308,Conducted raid at suspect premises in Bengaluru; devices seized.,2025-11-02 16:10:30
+285,5126,114,Coordinated with Nagpur police for location of absconding suspect.,2025-11-03 10:40:56
+286,5217,318,Coordinated with Noida police for location of absconding suspect.,2025-11-03 13:30:46
+287,5148,159,Obtained KYC details of beneficiary account from bank.,2025-11-05 12:20:50
+288,5164,373,Arrest made; suspect produced before magistrate.,2025-11-07 16:00:37
+289,5204,151,Forwarded seized devices to forensic lab for extraction.,2025-11-08 17:29:42
+290,5055,227,Sent data request to platform for account registration IP logs.,2025-11-10 11:18:00
+291,5102,403,Sent data request to platform for account registration IP logs.,2025-11-10 18:31:07
+292,5202,420,Received forensic report; findings added to case diary.,2025-11-14 10:10:52
+293,5061,191,Recorded statement of complainant and collected transaction screenshots.,2025-11-14 14:24:02
+294,5013,108,Recorded statement of complainant and collected transaction screenshots.,2025-11-14 15:06:08
+295,5110,335,Received forensic report; findings added to case diary.,2025-11-15 16:12:08
+296,5227,235,Recorded statement of complainant and collected transaction screenshots.,2025-11-17 09:01:19
+297,5227,117,"Victim refund of Rs 103,000 processed after account freeze.",2025-11-17 17:02:21
+298,5223,113,Forwarded seized devices to forensic lab for extraction.,2025-11-17 19:03:01
+299,5010,182,Recorded statement of complainant and collected transaction screenshots.,2025-11-19 19:05:49
+300,5207,358,Chargesheet prepared and submitted to court.,2025-11-20 18:39:52
+301,5201,419,Traced crypto wallet funds to an exchange; KYC request sent.,2025-11-21 09:17:22
+302,5213,439,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-11-21 10:49:59
+303,5047,123,Traced crypto wallet funds to an exchange; KYC request sent.,2025-11-21 11:10:48
+304,5218,177,Coordinated with Hyderabad police for location of absconding suspect.,2025-11-22 15:17:44
+305,5049,370,IP address traced to a broadband connection in New Delhi.,2025-11-23 12:18:56
+306,5164,373,Search warrant executed; laptop and phones seized under seizure memo.,2025-11-23 14:48:25
+307,5142,419,Identified mule accounts linked to 9 other complaints on the national portal.,2025-11-23 14:52:01
+308,5208,198,Received forensic report; findings added to case diary.,2025-11-23 17:09:51
+309,5220,119,Arrest made; suspect produced before magistrate.,2025-11-24 15:06:49
+310,5208,198,Coordinated with Gurugram police for location of absconding suspect.,2025-11-25 09:35:35
+311,5206,413,Sent data request to platform for account registration IP logs.,2025-11-25 09:41:48
+312,5235,314,Conducted raid at suspect premises in Bhubaneswar; devices seized.,2025-11-25 17:26:42
+313,5117,364,Search warrant executed; laptop and phones seized under seizure memo.,2025-12-01 16:21:36
+314,5178,356,Requested subscriber details and CDR from telecom service provider.,2025-12-02 15:39:42
+315,5207,358,Received forensic report; findings added to case diary.,2025-12-03 12:14:37
+316,5162,178,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-12-03 18:18:38
+317,5175,312,Arrest made; suspect produced before magistrate.,2025-12-05 10:22:57
+318,5092,218,Chargesheet prepared and submitted to court.,2025-12-05 16:44:24
+319,5211,421,IP address traced to a broadband connection in Chandigarh.,2025-12-06 13:48:36
+320,5237,118,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-12-08 17:55:17
+321,5225,194,Recorded statement of complainant and collected transaction screenshots.,2025-12-08 18:24:46
+322,5186,273,IP address traced to a broadband connection in Faridabad.,2025-12-09 17:20:27
+323,5093,419,Requested subscriber details and CDR from telecom service provider.,2025-12-13 13:41:57
+324,5149,130,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-12-13 14:32:25
+325,5198,327,Forwarded seized devices to forensic lab for extraction.,2025-12-16 10:11:06
+326,5143,266,IP address traced to a broadband connection in Coimbatore.,2025-12-20 09:58:49
+327,5206,413,Recorded statement of complainant and collected transaction screenshots.,2025-12-20 12:00:32
+328,5231,431,Sent request to bank nodal officer to freeze beneficiary accounts.,2025-12-21 11:46:20
+329,5157,370,Requested subscriber details and CDR from telecom service provider.,2025-12-21 15:54:14
+330,5086,209,"Victim refund of Rs 153,000 processed after account freeze.",2025-12-23 11:38:48
+331,5238,134,Received forensic report; findings added to case diary.,2025-12-23 17:13:05
+332,5196,405,Search warrant executed; laptop and phones seized under seizure memo.,2025-12-25 10:25:01
+333,5178,356,Identified mule accounts linked to 9 other complaints on the national portal.,2025-12-25 10:29:23
+334,5033,440,Recorded statement of complainant and collected transaction screenshots.,2025-12-25 15:29:27
+335,5213,233,Coordinated with New Delhi police for location of absconding suspect.,2025-12-25 19:28:56
+336,5076,361,Sent data request to platform for account registration IP logs.,2025-12-26 09:19:03
+337,5227,235,Chargesheet prepared and submitted to court.,2025-12-28 13:49:30
+338,5158,332,Reviewed CCTV footage near ATM used for cash withdrawal.,2025-12-29 15:58:28
+339,5197,316,Identified mule accounts linked to 5 other complaints on the national portal.,2025-12-29 18:20:29
+340,5220,412,"Victim refund of Rs 191,000 processed after account freeze.",2025-12-30 09:55:11
+341,5194,308,Conducted raid at suspect premises in Noida; devices seized.,2025-12-30 12:47:49
+342,5186,273,Requested subscriber details and CDR from telecom service provider.,2026-01-02 13:28:16
+343,5235,273,Coordinated with Bhubaneswar police for location of absconding suspect.,2026-01-03 18:06:25
+344,5231,174,Forwarded seized devices to forensic lab for extraction.,2026-01-06 18:43:51
+345,5166,424,Search warrant executed; laptop and phones seized under seizure memo.,2026-01-07 10:41:51
+346,5244,116,Requested subscriber details and CDR from telecom service provider.,2026-01-09 13:29:04
+347,5153,382,Requested subscriber details and CDR from telecom service provider.,2026-01-09 17:06:43
+348,5006,168,Forwarded seized devices to forensic lab for extraction.,2026-01-10 10:49:08
+349,5234,307,Traced crypto wallet funds to an exchange; KYC request sent.,2026-01-11 17:09:14
+350,5225,250,Traced crypto wallet funds to an exchange; KYC request sent.,2026-01-11 17:12:54
+351,5187,443,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-01-14 17:55:03
+352,5176,238,Forwarded seized devices to forensic lab for extraction.,2026-01-15 16:35:00
+353,5248,434,Forwarded seized devices to forensic lab for extraction.,2026-01-18 09:38:40
+354,5135,163,Requested subscriber details and CDR from telecom service provider.,2026-01-19 10:05:31
+355,5023,351,Conducted raid at suspect premises in Hyderabad; devices seized.,2026-01-19 10:19:04
+356,5043,160,Suspect questioned at cyber police station; statement recorded.,2026-01-19 14:54:32
+357,5218,177,Arrest made; suspect produced before magistrate.,2026-01-19 18:43:30
+358,5200,128,Identified mule accounts linked to 11 other complaints on the national portal.,2026-01-21 13:45:10
+359,5141,188,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-01-21 17:57:00
+360,5236,134,"Victim refund of Rs 120,000 processed after account freeze.",2026-01-22 11:17:11
+361,5025,188,Chargesheet prepared and submitted to court.,2026-01-23 12:03:26
+362,5099,438,Received forensic report; findings added to case diary.,2026-01-24 11:25:07
+363,5060,391,Recorded statement of complainant and collected transaction screenshots.,2026-01-25 18:16:39
+364,5247,287,Recorded statement of complainant and collected transaction screenshots.,2026-01-26 17:19:21
+365,5228,271,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-01-29 12:38:15
+366,5226,256,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-02-01 10:12:03
+367,5235,314,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-02-01 16:09:11
+368,5104,157,Arrest made; suspect produced before magistrate.,2026-02-03 12:48:48
+369,5037,435,Traced crypto wallet funds to an exchange; KYC request sent.,2026-02-03 13:32:05
+370,5115,345,Chargesheet prepared and submitted to court.,2026-02-04 12:34:27
+371,5246,350,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-02-05 18:35:13
+372,5019,284,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-02-06 10:23:06
+373,5245,335,Traced crypto wallet funds to an exchange; KYC request sent.,2026-02-06 11:45:11
+374,5191,207,Received forensic report; findings added to case diary.,2026-02-07 10:58:20
+375,5243,325,Coordinated with Mumbai police for location of absconding suspect.,2026-02-07 14:47:42
+376,5247,287,Search warrant executed; laptop and phones seized under seizure memo.,2026-02-08 17:33:13
+377,5037,177,Search warrant executed; laptop and phones seized under seizure memo.,2026-02-09 14:24:45
+378,5252,279,Forwarded seized devices to forensic lab for extraction.,2026-02-11 16:02:30
+379,5217,354,Arrest made; suspect produced before magistrate.,2026-02-14 09:39:32
+380,5230,128,Suspect questioned at cyber police station; statement recorded.,2026-02-14 14:45:43
+381,5209,448,Obtained KYC details of beneficiary account from bank.,2026-02-16 12:15:05
+382,5222,251,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-02-16 13:13:46
+383,5252,279,Identified mule accounts linked to 6 other complaints on the national portal.,2026-02-19 19:56:54
+384,5134,291,Forwarded seized devices to forensic lab for extraction.,2026-02-22 18:39:22
+385,5233,315,Recorded statement of complainant and collected transaction screenshots.,2026-02-23 10:50:13
+386,5155,255,Chargesheet prepared and submitted to court.,2026-02-23 11:30:25
+387,5246,446,Forwarded seized devices to forensic lab for extraction.,2026-02-23 16:57:42
+388,5214,137,Forwarded seized devices to forensic lab for extraction.,2026-02-23 19:34:23
+389,5092,409,Recorded statement of complainant and collected transaction screenshots.,2026-02-26 09:40:07
+390,5035,170,Forwarded seized devices to forensic lab for extraction.,2026-02-26 12:19:37
+391,5177,168,Search warrant executed; laptop and phones seized under seizure memo.,2026-02-27 13:04:44
+392,5232,231,Coordinated with Ghaziabad police for location of absconding suspect.,2026-03-02 10:22:53
+393,5154,123,Suspect questioned at cyber police station; statement recorded.,2026-03-04 12:08:23
+394,5042,111,Recorded statement of complainant and collected transaction screenshots.,2026-03-04 18:50:25
+395,5253,322,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-03-05 12:15:18
+396,5181,402,Coordinated with Chennai police for location of absconding suspect.,2026-03-09 11:32:31
+397,5201,185,Recorded statement of complainant and collected transaction screenshots.,2026-03-10 14:39:34
+398,5236,296,Suspect questioned at cyber police station; statement recorded.,2026-03-14 14:38:13
+399,5256,400,Recorded statement of complainant and collected transaction screenshots.,2026-03-14 18:14:18
+400,5117,416,Identified mule accounts linked to 8 other complaints on the national portal.,2026-03-15 19:10:20
+401,5025,126,Chargesheet prepared and submitted to court.,2026-03-16 18:44:11
+402,5212,171,Received forensic report; findings added to case diary.,2026-03-19 16:14:27
+403,5268,400,Suspect questioned at cyber police station; statement recorded.,2026-03-26 11:07:02
+404,5137,118,Requested subscriber details and CDR from telecom service provider.,2026-03-26 12:28:54
+405,5232,229,Coordinated with Ghaziabad police for location of absconding suspect.,2026-03-26 13:23:04
+406,5219,144,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-03-26 15:17:25
+407,5248,250,Forwarded seized devices to forensic lab for extraction.,2026-03-27 14:12:27
+408,5253,322,Sent data request to platform for account registration IP logs.,2026-03-28 10:51:26
+409,5012,128,Traced crypto wallet funds to an exchange; KYC request sent.,2026-03-28 12:55:57
+410,5245,335,"Victim refund of Rs 211,000 processed after account freeze.",2026-03-30 10:15:26
+411,5195,209,Coordinated with Faridabad police for location of absconding suspect.,2026-03-30 13:35:42
+412,5249,256,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-03-31 12:14:35
+413,5259,222,Conducted raid at suspect premises in Gurugram; devices seized.,2026-04-01 18:55:39
+414,5010,182,Received forensic report; findings added to case diary.,2026-04-02 13:54:18
+415,5257,193,Search warrant executed; laptop and phones seized under seizure memo.,2026-04-02 15:46:42
+416,5154,123,Forwarded seized devices to forensic lab for extraction.,2026-04-05 12:06:27
+417,5118,409,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-04-05 13:44:03
+418,5226,256,Identified mule accounts linked to 4 other complaints on the national portal.,2026-04-07 11:05:22
+419,5205,166,Coordinated with Mumbai police for location of absconding suspect.,2026-04-07 14:46:13
+420,5225,194,Conducted raid at suspect premises in Jaipur; devices seized.,2026-04-07 17:15:59
+421,5276,142,Received forensic report; findings added to case diary.,2026-04-09 11:02:58
+422,5239,315,"Victim refund of Rs 144,000 processed after account freeze.",2026-04-09 12:50:34
+423,5002,222,Arrest made; suspect produced before magistrate.,2026-04-10 10:28:38
+424,5019,284,Received forensic report; findings added to case diary.,2026-04-13 09:05:48
+425,5271,249,Identified mule accounts linked to 9 other complaints on the national portal.,2026-04-14 11:47:52
+426,5087,252,Received forensic report; findings added to case diary.,2026-04-14 12:45:28
+427,5125,437,Traced crypto wallet funds to an exchange; KYC request sent.,2026-04-14 15:43:46
+428,5239,287,Search warrant executed; laptop and phones seized under seizure memo.,2026-04-16 11:29:02
+429,5193,278,Identified mule accounts linked to 10 other complaints on the national portal.,2026-04-17 09:12:31
+430,5265,433,Conducted raid at suspect premises in Noida; devices seized.,2026-04-17 18:53:08
+431,5244,403,Arrest made; suspect produced before magistrate.,2026-04-18 11:02:22
+432,5267,112,Identified mule accounts linked to 2 other complaints on the national portal.,2026-04-21 15:12:28
+433,5233,315,"Victim refund of Rs 221,000 processed after account freeze.",2026-04-27 09:29:02
+434,5271,249,Suspect questioned at cyber police station; statement recorded.,2026-04-27 14:36:38
+435,5249,256,Search warrant executed; laptop and phones seized under seizure memo.,2026-04-28 13:14:52
+436,5205,166,Identified mule accounts linked to 6 other complaints on the national portal.,2026-04-29 17:34:44
+437,5240,327,Sent data request to platform for account registration IP logs.,2026-05-01 12:26:50
+438,5278,268,Conducted raid at suspect premises in New Delhi; devices seized.,2026-05-02 16:06:00
+439,5215,256,Arrest made; suspect produced before magistrate.,2026-05-02 18:07:31
+440,5216,380,Identified mule accounts linked to 4 other complaints on the national portal.,2026-05-03 11:32:45
+441,5277,414,Received forensic report; findings added to case diary.,2026-05-04 11:19:03
+442,5076,244,Chargesheet prepared and submitted to court.,2026-05-06 18:39:29
+443,5266,382,"Victim refund of Rs 203,000 processed after account freeze.",2026-05-08 10:30:09
+444,5057,101,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-05-08 17:08:25
+445,5270,379,Arrest made; suspect produced before magistrate.,2026-05-08 18:57:51
+446,5263,156,Received forensic report; findings added to case diary.,2026-05-09 12:16:34
+447,5274,443,Forwarded seized devices to forensic lab for extraction.,2026-05-10 14:32:20
+448,5251,332,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-05-11 18:33:51
+449,5267,112,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-05-14 10:57:14
+450,5123,301,Conducted raid at suspect premises in Bhubaneswar; devices seized.,2026-05-15 09:37:30
+451,5250,119,Received forensic report; findings added to case diary.,2026-05-17 10:17:14
+452,5263,232,Identified mule accounts linked to 5 other complaints on the national portal.,2026-05-17 18:07:02
+453,5032,185,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-05-20 19:14:03
+454,5191,207,Search warrant executed; laptop and phones seized under seizure memo.,2026-05-21 14:16:51
+455,5106,151,Chargesheet prepared and submitted to court.,2026-05-24 18:43:25
+456,5283,402,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-05-25 18:34:05
+457,5116,194,Conducted raid at suspect premises in Pune; devices seized.,2026-05-28 11:50:35
+458,5262,322,Recorded statement of complainant and collected transaction screenshots.,2026-05-29 11:55:32
+459,5241,364,Search warrant executed; laptop and phones seized under seizure memo.,2026-05-29 16:30:28
+460,5079,230,Conducted raid at suspect premises in New Delhi; devices seized.,2026-05-29 17:44:16
+461,5287,354,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-05-29 19:54:51
+462,5183,151,Requested subscriber details and CDR from telecom service provider.,2026-05-30 09:53:03
+463,5004,319,"Victim refund of Rs 258,000 processed after account freeze.",2026-05-30 12:05:08
+464,5053,208,Coordinated with Meerut police for location of absconding suspect.,2026-05-31 14:06:31
+465,5255,273,"Victim refund of Rs 152,000 processed after account freeze.",2026-05-31 19:49:39
+466,5287,427,Arrest made; suspect produced before magistrate.,2026-06-03 11:33:09
+467,5252,279,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-06-03 13:05:36
+468,5280,124,Coordinated with Bhubaneswar police for location of absconding suspect.,2026-06-03 18:07:48
+469,5286,107,Traced crypto wallet funds to an exchange; KYC request sent.,2026-06-06 09:03:36
+470,5101,207,Recorded statement of complainant and collected transaction screenshots.,2026-06-06 12:41:15
+471,5035,147,Traced crypto wallet funds to an exchange; KYC request sent.,2026-06-09 13:01:13
+472,5281,366,Identified mule accounts linked to 13 other complaints on the national portal.,2026-06-09 14:07:44
+473,5276,142,Recorded statement of complainant and collected transaction screenshots.,2026-06-10 12:08:15
+474,5184,147,Received forensic report; findings added to case diary.,2026-06-18 11:57:23
+475,5286,107,Chargesheet prepared and submitted to court.,2026-06-19 09:23:04
+476,5197,316,Search warrant executed; laptop and phones seized under seizure memo.,2026-06-20 18:16:19
+477,5281,443,Chargesheet prepared and submitted to court.,2026-06-21 14:36:45
+478,5279,323,Coordinated with Pune police for location of absconding suspect.,2026-06-21 18:53:55
+479,5194,308,Chargesheet prepared and submitted to court.,2026-06-22 09:44:02
+480,5273,356,IP address traced to a broadband connection in Indore.,2026-06-23 14:02:06
+481,5195,209,Arrest made; suspect produced before magistrate.,2026-06-23 16:36:23
+482,5238,450,Recorded statement of complainant and collected transaction screenshots.,2026-06-24 17:01:06
+483,5274,389,Arrest made; suspect produced before magistrate.,2026-06-26 17:39:48
+484,5286,115,"Victim refund of Rs 285,000 processed after account freeze.",2026-06-26 19:50:35
+485,5255,387,Forwarded seized devices to forensic lab for extraction.,2026-06-28 11:04:57
+486,5295,278,Coordinated with Mysuru police for location of absconding suspect.,2026-06-28 16:33:50
+487,5076,308,Arrest made; suspect produced before magistrate.,2026-06-28 17:36:54
+488,5260,234,Forwarded seized devices to forensic lab for extraction.,2026-06-28 18:50:17
+489,5173,252,IP address traced to a broadband connection in New Delhi.,2026-06-29 11:17:50
+490,5280,162,Forwarded seized devices to forensic lab for extraction.,2026-06-29 11:32:24
+491,5298,350,Obtained KYC details of beneficiary account from bank.,2026-06-30 09:14:39
+492,5282,284,Arrest made; suspect produced before magistrate.,2026-06-30 11:57:32
+493,5264,135,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-06-30 15:36:03
+494,5277,153,Forwarded seized devices to forensic lab for extraction.,2026-07-01 11:42:04
+495,5280,162,Arrest made; suspect produced before magistrate.,2026-07-02 16:24:12
+496,5046,234,Chargesheet prepared and submitted to court.,2026-07-04 09:06:58
+497,5272,380,IP address traced to a broadband connection in New Delhi.,2026-07-04 15:55:33
+498,5292,363,Sent data request to platform for account registration IP logs.,2026-07-05 12:23:22
+499,5151,160,Identified mule accounts linked to 15 other complaints on the national portal.,2026-07-06 12:24:30
+500,5300,409,Recorded statement of complainant and collected transaction screenshots.,2026-07-06 17:38:31
+501,5240,357,Traced crypto wallet funds to an exchange; KYC request sent.,2026-07-08 15:49:47
+502,5292,269,Arrest made; suspect produced before magistrate.,2026-07-08 19:46:31
+503,5295,182,IP address traced to a broadband connection in Mysuru.,2026-07-09 10:44:13
+504,5221,356,Conducted raid at suspect premises in New Delhi; devices seized.,2026-07-10 18:00:35
+505,5267,118,Identified mule accounts linked to 15 other complaints on the national portal.,2026-07-11 19:21:37
+506,5275,107,Chargesheet prepared and submitted to court.,2026-07-13 12:39:44
+507,5307,223,Arrest made; suspect produced before magistrate.,2026-07-14 11:14:47
+508,5141,279,Conducted raid at suspect premises in Kolkata; devices seized.,2026-07-17 15:26:29
+509,5306,306,Coordinated with Chandigarh police for location of absconding suspect.,2026-07-18 09:44:13
+510,5289,368,Requested subscriber details and CDR from telecom service provider.,2026-07-20 16:07:05
+511,5179,346,Received forensic report; findings added to case diary.,2026-07-20 16:55:49
+512,5204,151,IP address traced to a broadband connection in Jaipur.,2026-07-20 19:32:27
+513,5265,205,Requested subscriber details and CDR from telecom service provider.,2026-07-21 19:59:32
+514,5278,268,Search warrant executed; laptop and phones seized under seizure memo.,2026-07-22 14:17:11
+515,5269,175,Forwarded seized devices to forensic lab for extraction.,2026-07-23 17:54:22
+516,5270,379,Received forensic report; findings added to case diary.,2026-07-24 16:47:14
+517,5020,286,Forwarded seized devices to forensic lab for extraction.,2026-07-24 17:59:01
+518,5297,360,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-07-25 12:48:30
+519,5284,184,Requested subscriber details and CDR from telecom service provider.,2026-07-26 10:27:33
+520,5250,119,"Victim refund of Rs 26,000 processed after account freeze.",2026-07-26 10:34:13
+521,5214,391,Identified mule accounts linked to 4 other complaints on the national portal.,2026-07-26 16:26:08
+522,5282,328,Arrest made; suspect produced before magistrate.,2026-07-29 18:23:59
+523,5255,387,"Victim refund of Rs 263,000 processed after account freeze.",2026-07-30 11:53:32
+524,5290,326,Requested subscriber details and CDR from telecom service provider.,2026-07-30 11:54:46
+525,5061,361,IP address traced to a broadband connection in Bengaluru.,2026-07-30 19:51:49
+526,5315,434,Forwarded seized devices to forensic lab for extraction.,2026-07-31 18:13:37
+527,5291,148,Traced crypto wallet funds to an exchange; KYC request sent.,2026-07-31 18:41:57
+528,5293,440,Forwarded seized devices to forensic lab for extraction.,2026-08-02 10:19:42
+529,5135,163,Sent data request to platform for account registration IP logs.,2026-08-02 11:27:13
+530,5273,150,Forwarded seized devices to forensic lab for extraction.,2026-08-03 09:55:10
+531,5288,308,IP address traced to a broadband connection in Ahmedabad.,2026-08-03 16:40:40
+532,5189,213,Search warrant executed; laptop and phones seized under seizure memo.,2026-08-04 12:25:07
+533,5221,356,Conducted raid at suspect premises in New Delhi; devices seized.,2026-08-04 13:27:38
+534,5299,409,Conducted raid at suspect premises in Bengaluru; devices seized.,2026-08-04 19:24:50
+535,5166,424,Requested subscriber details and CDR from telecom service provider.,2026-08-05 11:55:52
+536,5034,432,Received forensic report; findings added to case diary.,2026-08-05 17:25:46
+537,5219,387,Search warrant executed; laptop and phones seized under seizure memo.,2026-08-06 19:57:28
+538,5139,209,Chargesheet prepared and submitted to court.,2026-08-07 17:32:16
+539,5284,440,Search warrant executed; laptop and phones seized under seizure memo.,2026-08-09 12:15:37
+540,5017,291,Forwarded seized devices to forensic lab for extraction.,2026-08-09 17:01:20
+541,5294,287,Suspect questioned at cyber police station; statement recorded.,2026-08-10 13:09:54
+542,5308,358,Arrest made; suspect produced before magistrate.,2026-08-10 15:24:14
+543,5116,166,"Victim refund of Rs 257,000 processed after account freeze.",2026-08-11 11:52:46
+544,5249,256,Chargesheet prepared and submitted to court.,2026-08-11 16:42:32
+545,5215,147,Conducted raid at suspect premises in Lucknow; devices seized.,2026-08-12 13:54:42
+546,5314,294,Recorded statement of complainant and collected transaction screenshots.,2026-08-14 10:39:27
+547,5310,116,Conducted raid at suspect premises in Bengaluru; devices seized.,2026-08-15 13:18:51
+548,5224,243,Identified mule accounts linked to 4 other complaints on the national portal.,2026-08-15 16:58:54
+549,5318,141,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-08-16 10:01:00
+550,5285,289,Traced crypto wallet funds to an exchange; KYC request sent.,2026-08-16 11:19:07
+551,5291,148,Suspect questioned at cyber police station; statement recorded.,2026-08-16 14:25:03
+552,5216,207,IP address traced to a broadband connection in New Delhi.,2026-08-17 09:31:54
+553,5319,349,Suspect questioned at cyber police station; statement recorded.,2026-08-17 17:01:18
+554,5272,387,Search warrant executed; laptop and phones seized under seizure memo.,2026-08-18 16:46:50
+555,5193,278,Search warrant executed; laptop and phones seized under seizure memo.,2026-08-18 17:07:24
+556,5237,364,"Victim refund of Rs 118,000 processed after account freeze.",2026-08-19 16:10:08
+557,5321,174,Traced crypto wallet funds to an exchange; KYC request sent.,2026-08-19 19:24:52
+558,5257,193,Search warrant executed; laptop and phones seized under seizure memo.,2026-08-19 19:50:54
+559,5308,358,Traced crypto wallet funds to an exchange; KYC request sent.,2026-08-21 12:19:31
+560,5195,368,Obtained KYC details of beneficiary account from bank.,2026-08-21 13:10:54
+561,5320,290,IP address traced to a broadband connection in Chennai.,2026-08-21 13:45:58
+562,5181,346,Sent data request to platform for account registration IP logs.,2026-08-24 12:29:45
+563,5316,132,Obtained KYC details of beneficiary account from bank.,2026-08-25 14:26:55
+564,5260,234,"Victim refund of Rs 199,000 processed after account freeze.",2026-08-25 15:03:44
+565,5295,278,Sent data request to platform for account registration IP logs.,2026-08-26 14:40:06
+566,5272,387,Recorded statement of complainant and collected transaction screenshots.,2026-08-27 14:33:06
+567,5284,176,Requested subscriber details and CDR from telecom service provider.,2026-08-28 11:36:59
+568,5323,353,Received forensic report; findings added to case diary.,2026-08-28 15:07:45
+569,5216,207,Received forensic report; findings added to case diary.,2026-08-29 11:07:53
+570,5292,148,Recorded statement of complainant and collected transaction screenshots.,2026-08-29 13:39:29
+571,5310,155,Coordinated with Bengaluru police for location of absconding suspect.,2026-08-29 19:18:05
+572,5191,207,Coordinated with Bhubaneswar police for location of absconding suspect.,2026-08-30 09:20:37
+573,5283,239,Obtained KYC details of beneficiary account from bank.,2026-08-30 11:29:51
+574,5095,400,Chargesheet prepared and submitted to court.,2026-08-30 17:10:21
+575,5318,446,Received forensic report; findings added to case diary.,2026-08-31 10:53:01
+576,5309,186,"Victim refund of Rs 160,000 processed after account freeze.",2026-08-31 17:55:06
+577,5300,295,Sent data request to platform for account registration IP logs.,2026-09-01 10:19:44
+578,5310,155,Received forensic report; findings added to case diary.,2026-09-01 14:44:55
+579,5329,435,Identified mule accounts linked to 10 other complaints on the national portal.,2026-09-03 17:04:21
+580,5070,401,Obtained KYC details of beneficiary account from bank.,2026-09-04 14:07:29
+581,5073,372,"Victim refund of Rs 19,000 processed after account freeze.",2026-09-04 14:34:21
+582,5330,291,Obtained KYC details of beneficiary account from bank.,2026-09-05 18:59:34
+583,5184,168,Identified mule accounts linked to 6 other complaints on the national portal.,2026-09-06 17:36:24
+584,5071,146,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-09-07 17:57:12
+585,5258,141,"Victim refund of Rs 176,000 processed after account freeze.",2026-09-08 12:29:03
+586,5223,243,Forwarded seized devices to forensic lab for extraction.,2026-09-08 13:03:57
+587,5269,142,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-09-09 12:55:05
+588,5326,316,Obtained KYC details of beneficiary account from bank.,2026-09-09 14:38:56
+589,5256,412,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-09-09 16:32:43
+590,5330,177,Received forensic report; findings added to case diary.,2026-09-10 09:10:07
+591,5037,435,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-09-10 13:15:48
+592,5327,239,Coordinated with Bengaluru police for location of absconding suspect.,2026-09-10 18:16:28
+593,5317,358,Conducted raid at suspect premises in Chennai; devices seized.,2026-09-11 15:34:32
+594,5305,267,Received forensic report; findings added to case diary.,2026-09-14 10:17:42
+595,5304,147,Obtained KYC details of beneficiary account from bank.,2026-09-14 15:45:32
+596,5279,180,Search warrant executed; laptop and phones seized under seizure memo.,2026-09-15 13:54:35
+597,5023,258,Requested subscriber details and CDR from telecom service provider.,2026-09-15 15:37:15
+598,5302,120,Received forensic report; findings added to case diary.,2026-09-15 17:31:26
+599,5254,289,Search warrant executed; laptop and phones seized under seizure memo.,2026-09-16 10:21:10
+600,5087,252,Suspect questioned at cyber police station; statement recorded.,2026-09-17 10:02:59
+601,5323,353,Search warrant executed; laptop and phones seized under seizure memo.,2026-09-18 19:57:43
+602,5106,183,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-09-19 12:13:04
+603,5285,165,Search warrant executed; laptop and phones seized under seizure memo.,2026-09-19 15:41:28
+604,5242,177,Requested subscriber details and CDR from telecom service provider.,2026-09-21 09:02:14
+605,5303,434,Forwarded seized devices to forensic lab for extraction.,2026-09-21 12:16:53
+606,5109,168,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-09-23 16:20:28
+607,5297,360,IP address traced to a broadband connection in Bhopal.,2026-09-25 18:00:06
+608,5332,343,Conducted raid at suspect premises in Chennai; devices seized.,2026-09-26 13:12:17
+609,5214,137,Coordinated with New Delhi police for location of absconding suspect.,2026-09-26 14:01:30
+610,5293,247,Suspect questioned at cyber police station; statement recorded.,2026-09-27 12:15:15
+611,5042,293,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-09-29 10:20:00
+612,5296,385,Obtained KYC details of beneficiary account from bank.,2026-09-29 15:41:15
+613,5013,421,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-09-29 19:00:56
+614,5264,192,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-09-30 09:56:40
+615,5328,378,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-09-30 10:10:04
+616,5080,216,Conducted raid at suspect premises in Mysuru; devices seized.,2026-09-30 19:04:41
+617,5297,360,Search warrant executed; laptop and phones seized under seizure memo.,2026-10-01 18:35:12
+618,5302,120,Suspect questioned at cyber police station; statement recorded.,2026-10-02 13:32:02
+619,5200,132,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-10-02 18:11:00
+620,5333,186,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-10-02 18:46:41
+621,5332,142,Sent data request to platform for account registration IP logs.,2026-10-03 19:46:40
+622,5317,106,Conducted raid at suspect premises in Chennai; devices seized.,2026-10-05 09:46:34
+623,5290,436,Sent data request to platform for account registration IP logs.,2026-10-05 10:25:12
+624,5229,385,"Victim refund of Rs 199,000 processed after account freeze.",2026-10-06 10:34:09
+625,5328,330,Requested subscriber details and CDR from telecom service provider.,2026-10-06 12:11:43
+626,5240,357,Sent data request to platform for account registration IP logs.,2026-10-07 18:09:12
+627,5095,218,Forwarded seized devices to forensic lab for extraction.,2026-10-08 17:13:03
+628,5316,132,Chargesheet prepared and submitted to court.,2026-10-09 15:23:46
+629,5024,199,Search warrant executed; laptop and phones seized under seizure memo.,2026-10-10 10:42:39
+630,5042,293,Traced crypto wallet funds to an exchange; KYC request sent.,2026-10-10 13:56:55
+631,5331,206,Traced crypto wallet funds to an exchange; KYC request sent.,2026-10-11 12:35:24
+632,5332,247,"Victim refund of Rs 90,000 processed after account freeze.",2026-10-11 19:01:30
+633,5262,322,Suspect questioned at cyber police station; statement recorded.,2026-10-12 10:48:34
+634,5335,178,Search warrant executed; laptop and phones seized under seizure memo.,2026-10-12 13:10:34
+635,5331,263,Search warrant executed; laptop and phones seized under seizure memo.,2026-10-12 17:22:30
+636,5261,157,Coordinated with Kanpur police for location of absconding suspect.,2026-10-13 19:09:03
+637,5335,178,"Victim refund of Rs 85,000 processed after account freeze.",2026-10-13 19:32:13
+638,5315,434,Search warrant executed; laptop and phones seized under seizure memo.,2026-10-14 14:51:31
+639,5210,150,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-10-14 18:20:07
+640,5296,385,Chargesheet prepared and submitted to court.,2026-10-15 13:13:45
+641,5327,325,Obtained KYC details of beneficiary account from bank.,2026-10-16 10:22:54
+642,5212,109,IP address traced to a broadband connection in Greater Noida.,2026-10-16 14:26:21
+643,5326,450,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-10-16 18:56:50
+644,5304,188,"Victim refund of Rs 120,000 processed after account freeze.",2026-10-17 18:23:54
+645,5335,351,Coordinated with New Delhi police for location of absconding suspect.,2026-10-19 09:22:13
+646,5337,401,Obtained KYC details of beneficiary account from bank.,2026-10-19 15:45:15
+647,5340,200,Search warrant executed; laptop and phones seized under seizure memo.,2026-10-20 10:51:37
+648,5260,151,Traced crypto wallet funds to an exchange; KYC request sent.,2026-10-20 12:40:44
+649,5329,391,Traced crypto wallet funds to an exchange; KYC request sent.,2026-10-20 17:32:21
+650,5020,286,Suspect questioned at cyber police station; statement recorded.,2026-10-20 18:15:04
+651,5341,195,Sent data request to platform for account registration IP logs.,2026-10-21 11:38:03
+652,5169,450,Recorded statement of complainant and collected transaction screenshots.,2026-10-22 19:06:27
+653,5055,227,Obtained KYC details of beneficiary account from bank.,2026-10-23 14:47:54
+654,5254,289,Chargesheet prepared and submitted to court.,2026-10-23 18:32:07
+655,5106,151,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-10-24 14:04:07
+656,5283,315,Identified mule accounts linked to 9 other complaints on the national portal.,2026-10-24 15:10:43
+657,5271,249,Received forensic report; findings added to case diary.,2026-10-24 15:13:50
+658,5299,409,Traced crypto wallet funds to an exchange; KYC request sent.,2026-10-24 17:18:03
+659,5339,191,Chargesheet prepared and submitted to court.,2026-10-25 18:17:23
+660,5212,109,Identified mule accounts linked to 5 other complaints on the national portal.,2026-10-26 09:28:26
+661,5348,163,Suspect questioned at cyber police station; statement recorded.,2026-10-26 10:09:06
+662,5343,417,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-10-26 11:08:26
+663,5339,253,Sent data request to platform for account registration IP logs.,2026-10-26 13:47:40
+664,5344,357,Traced crypto wallet funds to an exchange; KYC request sent.,2026-10-26 18:17:38
+665,5350,349,Sent data request to platform for account registration IP logs.,2026-10-27 11:21:05
+666,5334,165,Requested subscriber details and CDR from telecom service provider.,2026-10-27 14:09:51
+667,5342,353,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-10-30 16:32:53
+668,5324,450,IP address traced to a broadband connection in Mumbai.,2026-10-30 18:09:37
+669,5325,318,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-10-31 10:40:05
+670,5311,174,Conducted raid at suspect premises in Bengaluru; devices seized.,2026-10-31 13:58:16
+671,5313,267,Conducted raid at suspect premises in Faridabad; devices seized.,2026-10-31 18:07:04
+672,5345,433,Traced crypto wallet funds to an exchange; KYC request sent.,2026-11-01 10:58:57
+673,5320,271,Suspect questioned at cyber police station; statement recorded.,2026-11-02 09:40:44
+674,5325,318,IP address traced to a broadband connection in Bengaluru.,2026-11-02 13:50:40
+675,5338,123,Suspect questioned at cyber police station; statement recorded.,2026-11-02 16:49:31
+676,5327,325,Requested subscriber details and CDR from telecom service provider.,2026-11-02 17:17:49
+677,5338,200,Identified mule accounts linked to 7 other complaints on the national portal.,2026-11-03 09:05:38
+678,5312,205,Suspect questioned at cyber police station; statement recorded.,2026-11-04 12:26:12
+679,5329,230,"Victim refund of Rs 67,000 processed after account freeze.",2026-11-04 16:48:55
+680,5344,390,Coordinated with Kochi police for location of absconding suspect.,2026-11-04 18:11:54
+681,5313,147,Forwarded seized devices to forensic lab for extraction.,2026-11-05 10:28:16
+682,5346,116,Requested subscriber details and CDR from telecom service provider.,2026-11-05 14:25:29
+683,5322,228,IP address traced to a broadband connection in Noida.,2026-11-05 15:20:19
+684,5321,259,Received forensic report; findings added to case diary.,2026-11-05 17:13:49
+685,5060,391,"Victim refund of Rs 162,000 processed after account freeze.",2026-11-06 09:00:34
+686,5230,218,Forwarded seized devices to forensic lab for extraction.,2026-11-06 10:16:09
+687,5305,232,Chargesheet prepared and submitted to court.,2026-11-06 12:09:16
+688,5347,209,Conducted raid at suspect premises in Dehradun; devices seized.,2026-11-06 15:25:56
+689,5349,227,Chargesheet prepared and submitted to court.,2026-11-07 10:20:32
+690,5337,401,Sent request to bank nodal officer to freeze beneficiary accounts.,2026-11-07 15:56:01
+691,5321,259,Sent data request to platform for account registration IP logs.,2026-11-07 16:08:01
+692,5340,200,Coordinated with Faridabad police for location of absconding suspect.,2026-11-07 16:26:54
+693,5289,368,"Victim refund of Rs 31,000 processed after account freeze.",2026-11-07 19:41:39
+694,5301,250,Traced crypto wallet funds to an exchange; KYC request sent.,2026-11-08 13:42:30
+695,5350,400,Sent data request to platform for account registration IP logs.,2026-11-08 15:39:47
+696,5347,187,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-11-08 16:31:36
+697,5324,450,Forwarded seized devices to forensic lab for extraction.,2026-11-09 12:07:59
+698,5347,209,Forwarded seized devices to forensic lab for extraction.,2026-11-09 15:57:40
+699,5345,433,"Victim refund of Rs 128,000 processed after account freeze.",2026-11-09 16:00:40
+700,5303,380,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-11-09 16:16:46
+701,5336,413,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-11-10 17:16:37
+702,5331,206,Reviewed CCTV footage near ATM used for cash withdrawal.,2026-11-11 09:55:15
+703,5350,349,Identified mule accounts linked to 10 other complaints on the national portal.,2026-11-11 11:54:07
+704,5341,163,"Victim refund of Rs 68,000 processed after account freeze.",2026-11-11 16:26:25
+705,5349,227,Obtained KYC details of beneficiary account from bank.,2026-11-12 10:52:45
+706,5275,107,Obtained KYC details of beneficiary account from bank.,2026-11-13 18:25:26

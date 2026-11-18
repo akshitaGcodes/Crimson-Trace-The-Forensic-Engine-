@@ -1,0 +1,869 @@
+Custody_Log_ID,Evidence_ID,Handled_By,Transfer_Date,Purpose,Location_ID
+1,7325,276,2024-01-25 12:38:39,Seizure & Initial Storage,13
+2,7102,222,2024-02-01 12:11:39,Seizure & Initial Storage,12
+3,7325,222,2024-02-01 13:38:39,Court Exhibition,17
+4,7009,156,2024-02-01 17:50:11,Seizure & Initial Storage,11
+5,7009,156,2024-02-18 23:50:11,Sent to CFSL for Examination,4
+6,7102,222,2024-02-22 16:11:39,Court Exhibition,17
+7,7258,136,2024-02-24 11:28:25,Seizure & Initial Storage,13
+8,7121,422,2024-03-02 12:16:55,Seizure & Initial Storage,13
+9,7007,297,2024-03-05 09:22:53,Seizure & Initial Storage,13
+10,7173,171,2024-03-05 14:14:33,Seizure & Initial Storage,12
+11,7121,422,2024-03-07 16:16:55,Vault Storage,3
+12,7321,402,2024-03-11 10:21:11,Seizure & Initial Storage,13
+13,7169,184,2024-03-12 18:55:31,Seizure & Initial Storage,13
+14,7253,424,2024-03-14 14:56:16,Seizure & Initial Storage,11
+15,7010,108,2024-03-16 09:35:32,Seizure & Initial Storage,13
+16,7007,229,2024-03-19 16:22:53,Forensic Extraction,6
+17,7344,381,2024-03-20 18:23:43,Seizure & Initial Storage,13
+18,7121,207,2024-03-22 18:16:55,Forensic Extraction,4
+19,7121,207,2024-03-26 00:16:55,Forensic Extraction,7
+20,7053,273,2024-03-27 10:37:06,Seizure & Initial Storage,11
+21,7125,330,2024-03-27 16:04:40,Seizure & Initial Storage,12
+22,7321,402,2024-03-27 17:21:11,Vault Storage,2
+23,7081,247,2024-03-28 12:57:17,Seizure & Initial Storage,11
+24,7102,276,2024-03-29 19:11:39,Court Exhibition,18
+25,7253,251,2024-03-29 20:56:16,Court Exhibition,15
+26,7282,158,2024-04-01 14:13:26,Seizure & Initial Storage,13
+27,7258,319,2024-04-01 16:28:25,Forensic Extraction,9
+28,7136,209,2024-04-02 16:09:38,Seizure & Initial Storage,12
+29,7061,387,2024-04-04 15:02:16,Seizure & Initial Storage,12
+30,7175,317,2024-04-08 09:12:09,Seizure & Initial Storage,12
+31,7140,182,2024-04-10 09:47:54,Seizure & Initial Storage,12
+32,7037,409,2024-04-11 16:33:43,Seizure & Initial Storage,13
+33,7173,381,2024-04-12 16:14:33,Sent to CFSL for Examination,7
+34,7344,171,2024-04-14 20:23:43,Court Exhibition,14
+35,7169,239,2024-04-15 00:55:31,Sent to CFSL for Examination,4
+36,7007,229,2024-04-15 19:22:53,Forensic Extraction,10
+37,7344,381,2024-04-16 01:23:43,Forensic Extraction,4
+38,7053,128,2024-04-20 14:37:06,Sent to CFSL for Examination,4
+39,7262,440,2024-04-20 15:45:01,Seizure & Initial Storage,12
+40,7258,319,2024-04-20 18:28:25,Sent to CFSL for Examination,8
+41,7010,421,2024-04-21 15:35:32,Vault Storage,1
+42,7007,229,2024-04-22 02:22:53,Sent to CFSL for Examination,8
+43,7344,381,2024-04-22 09:23:43,Forensic Extraction,5
+44,7282,381,2024-04-22 18:13:26,Forensic Extraction,10
+45,7192,258,2024-04-23 17:33:17,Seizure & Initial Storage,12
+46,7105,315,2024-04-23 19:51:46,Seizure & Initial Storage,11
+47,7061,387,2024-04-23 23:02:16,Vault Storage,3
+48,7200,202,2024-04-24 15:54:50,Seizure & Initial Storage,13
+49,7053,128,2024-04-24 17:37:06,Sent to CFSL for Examination,5
+50,7143,147,2024-04-30 11:51:29,Seizure & Initial Storage,11
+51,7202,293,2024-05-01 11:56:37,Seizure & Initial Storage,13
+52,7102,306,2024-05-02 00:11:39,Sent to CFSL for Examination,6
+53,7172,284,2024-05-02 11:25:11,Seizure & Initial Storage,13
+54,7032,156,2024-05-03 11:17:36,Seizure & Initial Storage,11
+55,7125,124,2024-05-03 20:04:40,Forensic Extraction,9
+56,7321,156,2024-05-05 00:21:11,Returned after Analysis,2
+57,7173,381,2024-05-06 22:14:33,Forensic Extraction,9
+58,7337,146,2024-05-07 10:02:16,Seizure & Initial Storage,13
+59,7140,381,2024-05-07 13:47:54,Sent to CFSL for Examination,5
+60,7081,109,2024-05-07 14:57:17,Returned after Analysis,2
+61,7245,432,2024-05-08 18:10:54,Seizure & Initial Storage,12
+62,7200,202,2024-05-09 22:54:50,Court Exhibition,15
+63,7143,164,2024-05-10 17:51:29,Vault Storage,1
+64,7139,435,2024-05-11 16:11:53,Seizure & Initial Storage,12
+65,7175,111,2024-05-12 10:12:09,Returned after Analysis,1
+66,7192,351,2024-05-12 20:33:17,Court Exhibition,18
+67,7235,156,2024-05-13 18:11:23,Seizure & Initial Storage,13
+68,7039,431,2024-05-14 12:12:14,Seizure & Initial Storage,13
+69,7081,109,2024-05-14 15:57:17,Court Exhibition,14
+70,7264,160,2024-05-15 10:04:29,Seizure & Initial Storage,12
+71,7010,180,2024-05-16 19:35:32,Sent to CFSL for Examination,5
+72,7125,377,2024-05-19 02:04:40,Vault Storage,2
+73,7037,284,2024-05-19 22:33:43,Court Exhibition,17
+74,7201,350,2024-05-21 09:29:00,Seizure & Initial Storage,11
+75,7066,306,2024-05-21 17:27:16,Seizure & Initial Storage,11
+76,7200,185,2024-05-23 00:54:50,Court Exhibition,14
+77,7316,126,2024-05-23 15:56:13,Seizure & Initial Storage,12
+78,7066,374,2024-05-23 22:27:16,Returned after Analysis,3
+79,7264,319,2024-05-24 16:04:29,Forensic Extraction,8
+80,7105,104,2024-05-25 03:51:46,Returned after Analysis,2
+81,7317,184,2024-05-25 14:35:44,Seizure & Initial Storage,11
+82,7081,109,2024-05-26 16:57:17,Forensic Extraction,8
+83,7140,381,2024-05-27 16:47:54,Forensic Extraction,4
+84,7110,316,2024-05-28 15:02:18,Seizure & Initial Storage,11
+85,7262,440,2024-05-28 19:45:01,Sent to CFSL for Examination,5
+86,7139,417,2024-05-28 22:11:53,Forensic Extraction,7
+87,7032,156,2024-05-29 16:17:36,Sent to CFSL for Examination,8
+88,7294,277,2024-05-30 11:51:00,Seizure & Initial Storage,12
+89,7200,202,2024-06-02 08:54:50,Sent to CFSL for Examination,7
+90,7337,184,2024-06-02 12:02:16,Vault Storage,2
+91,7172,319,2024-06-02 19:25:11,Forensic Extraction,9
+92,7262,440,2024-06-05 22:45:01,Sent to CFSL for Examination,5
+93,7062,202,2024-06-06 13:22:21,Seizure & Initial Storage,12
+94,7262,440,2024-06-07 05:45:01,Returned after Analysis,2
+95,7245,432,2024-06-08 02:10:54,Vault Storage,1
+96,7316,126,2024-06-08 20:56:13,Forensic Extraction,7
+97,7199,224,2024-06-10 09:57:48,Seizure & Initial Storage,13
+98,7004,174,2024-06-10 14:09:39,Seizure & Initial Storage,11
+99,7237,175,2024-06-10 15:00:31,Seizure & Initial Storage,13
+100,7235,156,2024-06-10 23:11:23,Sent to CFSL for Examination,4
+101,7245,229,2024-06-11 07:10:54,Sent to CFSL for Examination,7
+102,7308,234,2024-06-12 14:28:16,Seizure & Initial Storage,11
+103,7110,240,2024-06-13 22:02:18,Returned after Analysis,2
+104,7308,234,2024-06-14 21:28:16,Vault Storage,3
+105,7005,237,2024-06-18 15:55:59,Seizure & Initial Storage,13
+106,7316,175,2024-06-18 21:56:13,Vault Storage,1
+107,7317,146,2024-06-20 20:35:44,Sent to CFSL for Examination,5
+108,7139,417,2024-06-20 23:11:53,Forensic Extraction,8
+109,7342,107,2024-06-21 14:53:28,Seizure & Initial Storage,11
+110,7037,409,2024-06-24 00:33:43,Court Exhibition,18
+111,7317,146,2024-06-25 03:35:44,Vault Storage,3
+112,7031,107,2024-06-25 12:45:27,Seizure & Initial Storage,13
+113,7092,379,2024-06-28 19:37:14,Seizure & Initial Storage,11
+114,7005,237,2024-06-29 17:55:59,Vault Storage,1
+115,7105,378,2024-06-30 07:51:46,Sent to CFSL for Examination,6
+116,7201,404,2024-06-30 12:29:00,Vault Storage,2
+117,7199,224,2024-07-01 10:57:48,Vault Storage,3
+118,7113,217,2024-07-02 10:06:52,Seizure & Initial Storage,13
+119,7025,101,2024-07-02 12:01:31,Seizure & Initial Storage,13
+120,7021,208,2024-07-03 10:18:58,Seizure & Initial Storage,13
+121,7266,221,2024-07-03 11:46:53,Seizure & Initial Storage,12
+122,7294,134,2024-07-03 13:51:00,Court Exhibition,16
+123,7129,154,2024-07-04 19:29:23,Seizure & Initial Storage,12
+124,7025,443,2024-07-05 17:01:31,Forensic Extraction,5
+125,7031,107,2024-07-05 20:45:27,Sent to CFSL for Examination,9
+126,7342,107,2024-07-05 21:53:28,Sent to CFSL for Examination,7
+127,7172,319,2024-07-06 22:25:11,Returned after Analysis,2
+128,7062,202,2024-07-11 17:22:21,Sent to CFSL for Examination,4
+129,7308,174,2024-07-13 02:28:16,Forensic Extraction,4
+130,7237,175,2024-07-13 16:00:31,Returned after Analysis,1
+131,7025,443,2024-07-14 23:01:31,Forensic Extraction,7
+132,7005,237,2024-07-15 18:55:59,Returned after Analysis,1
+133,7114,330,2024-07-16 19:06:53,Seizure & Initial Storage,11
+134,7139,435,2024-07-17 02:11:53,Returned after Analysis,1
+135,7199,151,2024-07-18 15:57:48,Sent to CFSL for Examination,9
+136,7342,107,2024-07-18 23:53:28,Sent to CFSL for Examination,4
+137,7105,378,2024-07-19 09:51:46,Sent to CFSL for Examination,6
+138,7324,243,2024-07-19 14:41:37,Seizure & Initial Storage,12
+139,7133,265,2024-07-19 19:46:17,Seizure & Initial Storage,12
+140,7114,319,2024-07-20 02:06:53,Court Exhibition,17
+141,7342,277,2024-07-21 03:53:28,Returned after Analysis,3
+142,7245,297,2024-07-21 08:10:54,Court Exhibition,17
+143,7266,340,2024-07-21 12:46:53,Returned after Analysis,1
+144,7129,107,2024-07-23 22:29:23,Sent to CFSL for Examination,5
+145,7021,358,2024-07-24 13:18:58,Sent to CFSL for Examination,8
+146,7317,184,2024-07-25 07:35:44,Vault Storage,1
+147,7324,101,2024-07-25 18:41:37,Vault Storage,3
+148,7114,319,2024-07-27 06:06:53,Sent to CFSL for Examination,7
+149,7199,151,2024-07-27 21:57:48,Sent to CFSL for Examination,9
+150,7017,409,2024-07-28 16:59:41,Seizure & Initial Storage,11
+151,7225,252,2024-07-30 10:41:48,Seizure & Initial Storage,13
+152,7117,382,2024-08-01 14:41:00,Seizure & Initial Storage,12
+153,7074,191,2024-08-04 10:47:40,Seizure & Initial Storage,11
+154,7017,409,2024-08-05 23:59:41,Forensic Extraction,10
+155,7092,379,2024-08-07 03:37:14,Forensic Extraction,4
+156,7117,382,2024-08-07 15:41:00,Sent to CFSL for Examination,10
+157,7225,252,2024-08-08 17:41:48,Forensic Extraction,4
+158,7124,401,2024-08-10 15:49:09,Seizure & Initial Storage,11
+159,7215,235,2024-08-11 18:12:42,Seizure & Initial Storage,11
+160,7215,235,2024-08-12 21:12:42,Forensic Extraction,6
+161,7036,243,2024-08-14 16:35:00,Seizure & Initial Storage,13
+162,7062,202,2024-08-16 20:22:21,Sent to CFSL for Examination,10
+163,7308,174,2024-08-20 04:28:16,Forensic Extraction,10
+164,7046,426,2024-08-23 15:15:34,Seizure & Initial Storage,11
+165,7112,264,2024-08-23 15:22:19,Seizure & Initial Storage,12
+166,7114,319,2024-08-24 12:06:53,Forensic Extraction,10
+167,7176,433,2024-08-25 14:19:43,Seizure & Initial Storage,11
+168,7046,426,2024-08-29 16:15:34,Returned after Analysis,1
+169,7122,240,2024-08-30 12:15:20,Seizure & Initial Storage,11
+170,7147,381,2024-08-30 15:44:40,Seizure & Initial Storage,12
+171,7170,372,2024-09-01 15:27:46,Seizure & Initial Storage,13
+172,7215,406,2024-09-02 23:12:42,Court Exhibition,17
+173,7243,319,2024-09-04 13:09:02,Seizure & Initial Storage,12
+174,7323,417,2024-09-05 18:52:13,Seizure & Initial Storage,13
+175,7074,194,2024-09-06 14:47:40,Vault Storage,2
+176,7176,249,2024-09-06 18:19:43,Vault Storage,2
+177,7122,271,2024-09-07 17:15:20,Sent to CFSL for Examination,4
+178,7165,110,2024-09-07 17:47:04,Seizure & Initial Storage,11
+179,7215,235,2024-09-08 01:12:42,Sent to CFSL for Examination,7
+180,7080,419,2024-09-08 18:04:11,Seizure & Initial Storage,12
+181,7046,391,2024-09-10 22:15:34,Sent to CFSL for Examination,10
+182,7036,243,2024-09-14 18:35:00,Vault Storage,2
+183,7147,381,2024-09-14 22:44:40,Forensic Extraction,5
+184,7165,445,2024-09-15 18:47:04,Vault Storage,3
+185,7074,191,2024-09-16 17:47:40,Sent to CFSL for Examination,8
+186,7124,401,2024-09-16 21:49:09,Forensic Extraction,4
+187,7279,348,2024-09-17 19:55:25,Seizure & Initial Storage,13
+188,7082,277,2024-09-19 09:47:43,Seizure & Initial Storage,12
+189,7056,356,2024-09-19 11:24:26,Seizure & Initial Storage,12
+190,7170,112,2024-09-19 21:27:46,Vault Storage,2
+191,7246,406,2024-09-20 09:27:37,Seizure & Initial Storage,11
+192,7251,396,2024-09-20 17:19:06,Seizure & Initial Storage,13
+193,7243,319,2024-09-23 21:09:02,Returned after Analysis,2
+194,7059,216,2024-09-24 11:16:12,Seizure & Initial Storage,11
+195,7080,282,2024-09-26 21:04:11,Sent to CFSL for Examination,6
+196,7148,139,2024-09-28 19:20:58,Seizure & Initial Storage,11
+197,7273,198,2024-10-01 10:23:52,Seizure & Initial Storage,12
+198,7157,230,2024-10-02 16:55:00,Seizure & Initial Storage,12
+199,7157,358,2024-10-03 23:55:00,Vault Storage,3
+200,7248,244,2024-10-07 12:34:26,Seizure & Initial Storage,11
+201,7238,391,2024-10-08 19:18:21,Seizure & Initial Storage,13
+202,7147,381,2024-10-10 04:44:40,Vault Storage,2
+203,7065,250,2024-10-10 09:37:22,Seizure & Initial Storage,12
+204,7119,193,2024-10-11 15:01:37,Seizure & Initial Storage,11
+205,7323,445,2024-10-12 20:52:13,Returned after Analysis,3
+206,7251,396,2024-10-14 01:19:06,Returned after Analysis,1
+207,7181,124,2024-10-15 17:09:32,Seizure & Initial Storage,11
+208,7148,401,2024-10-16 03:20:58,Court Exhibition,18
+209,7036,101,2024-10-17 01:35:00,Court Exhibition,15
+210,7248,308,2024-10-17 13:34:26,Forensic Extraction,7
+211,7035,230,2024-10-19 13:13:07,Seizure & Initial Storage,12
+212,7082,142,2024-10-21 11:47:43,Forensic Extraction,7
+213,7059,216,2024-10-21 14:16:12,Forensic Extraction,9
+214,7248,308,2024-10-22 15:34:26,Forensic Extraction,6
+215,7096,412,2024-10-22 18:44:50,Seizure & Initial Storage,11
+216,7279,425,2024-10-22 23:55:25,Vault Storage,2
+217,7146,411,2024-10-23 16:20:55,Seizure & Initial Storage,12
+218,7279,425,2024-10-25 05:55:25,Court Exhibition,18
+219,7190,348,2024-10-25 16:52:52,Seizure & Initial Storage,13
+220,7148,139,2024-10-26 04:20:58,Court Exhibition,17
+221,7246,146,2024-10-27 14:27:37,Forensic Extraction,10
+222,7146,104,2024-10-28 17:20:55,Returned after Analysis,3
+223,7058,111,2024-10-28 18:51:51,Seizure & Initial Storage,13
+224,7336,308,2024-10-31 10:29:55,Seizure & Initial Storage,12
+225,7301,194,2024-11-02 15:52:34,Seizure & Initial Storage,12
+226,7082,277,2024-11-03 17:47:43,Court Exhibition,17
+227,7058,409,2024-11-04 22:51:51,Vault Storage,3
+228,7238,287,2024-11-07 01:18:21,Court Exhibition,14
+229,7185,413,2024-11-11 10:11:29,Seizure & Initial Storage,11
+230,7048,242,2024-11-13 12:15:57,Seizure & Initial Storage,11
+231,7065,250,2024-11-16 16:37:22,Forensic Extraction,9
+232,7211,320,2024-11-18 18:38:24,Seizure & Initial Storage,12
+233,7096,412,2024-11-20 01:44:50,Court Exhibition,16
+234,7035,291,2024-11-20 20:13:07,Sent to CFSL for Examination,9
+235,7181,124,2024-11-20 23:09:32,Forensic Extraction,4
+236,7190,348,2024-11-21 17:52:52,Sent to CFSL for Examination,10
+237,7336,308,2024-11-22 14:29:55,Sent to CFSL for Examination,10
+238,7059,168,2024-11-22 19:16:12,Court Exhibition,14
+239,7238,391,2024-11-25 04:18:21,Forensic Extraction,6
+240,7240,293,2024-11-29 16:04:00,Seizure & Initial Storage,11
+241,7108,444,2024-11-29 16:06:33,Seizure & Initial Storage,12
+242,7185,342,2024-11-30 16:11:29,Court Exhibition,16
+243,7246,435,2024-12-01 20:27:37,Returned after Analysis,3
+244,7247,132,2024-12-02 19:06:04,Seizure & Initial Storage,11
+245,7127,218,2024-12-03 10:51:06,Seizure & Initial Storage,12
+246,7065,138,2024-12-03 21:37:22,Returned after Analysis,1
+247,7127,400,2024-12-04 11:51:06,Forensic Extraction,6
+248,7322,444,2024-12-04 12:55:23,Seizure & Initial Storage,13
+249,7185,342,2024-12-05 23:11:29,Returned after Analysis,1
+250,7048,380,2024-12-08 19:15:57,Returned after Analysis,2
+251,7239,207,2024-12-09 09:10:58,Seizure & Initial Storage,13
+252,7314,247,2024-12-11 14:26:44,Seizure & Initial Storage,13
+253,7239,207,2024-12-12 13:10:58,Sent to CFSL for Examination,6
+254,7314,258,2024-12-15 21:26:44,Vault Storage,2
+255,7077,243,2024-12-18 15:40:04,Seizure & Initial Storage,12
+256,7226,216,2024-12-18 16:50:11,Seizure & Initial Storage,11
+257,7261,403,2024-12-19 12:19:39,Seizure & Initial Storage,12
+258,7247,132,2024-12-20 01:06:04,Court Exhibition,15
+259,7090,210,2024-12-24 11:23:14,Seizure & Initial Storage,11
+260,7274,335,2024-12-28 11:45:09,Seizure & Initial Storage,13
+261,7238,391,2024-12-28 12:18:21,Sent to CFSL for Examination,4
+262,7183,151,2024-12-28 18:11:40,Seizure & Initial Storage,11
+263,7065,138,2024-12-29 05:37:22,Returned after Analysis,2
+264,7108,217,2024-12-29 20:06:33,Forensic Extraction,5
+265,7234,409,2024-12-31 16:09:28,Seizure & Initial Storage,11
+266,7055,324,2025-01-01 16:33:17,Seizure & Initial Storage,13
+267,7239,207,2025-01-01 20:10:58,Vault Storage,3
+268,7247,440,2025-01-02 09:06:04,Forensic Extraction,6
+269,7283,301,2025-01-05 11:37:14,Seizure & Initial Storage,11
+270,7050,380,2025-01-05 18:21:44,Seizure & Initial Storage,12
+271,7151,135,2025-01-06 15:55:44,Seizure & Initial Storage,12
+272,7183,183,2025-01-06 23:11:40,Returned after Analysis,2
+273,7127,218,2025-01-08 17:51:06,Vault Storage,3
+274,7313,146,2025-01-09 10:32:31,Seizure & Initial Storage,13
+275,7226,216,2025-01-10 21:50:11,Forensic Extraction,7
+276,7274,172,2025-01-12 14:45:09,Vault Storage,1
+277,7234,409,2025-01-14 18:09:28,Sent to CFSL for Examination,4
+278,7183,151,2025-01-15 04:11:40,Returned after Analysis,1
+279,7278,168,2025-01-16 09:51:20,Seizure & Initial Storage,12
+280,7274,335,2025-01-20 15:45:09,Forensic Extraction,7
+281,7108,254,2025-01-21 04:06:33,Vault Storage,3
+282,7314,247,2025-01-22 04:26:44,Vault Storage,2
+283,7313,168,2025-01-23 13:32:31,Returned after Analysis,1
+284,7050,400,2025-01-24 02:21:44,Forensic Extraction,6
+285,7226,331,2025-01-24 05:50:11,Returned after Analysis,3
+286,7153,291,2025-01-25 13:15:19,Seizure & Initial Storage,12
+287,7153,291,2025-01-27 17:15:19,Forensic Extraction,7
+288,7033,166,2025-01-31 19:51:25,Seizure & Initial Storage,13
+289,7278,146,2025-02-02 11:51:20,Sent to CFSL for Examination,8
+290,7090,378,2025-02-02 17:23:14,Forensic Extraction,4
+291,7234,409,2025-02-03 19:09:28,Returned after Analysis,3
+292,7055,417,2025-02-04 23:33:17,Vault Storage,3
+293,7055,324,2025-02-06 03:33:17,Vault Storage,2
+294,7024,340,2025-02-06 09:27:22,Seizure & Initial Storage,11
+295,7239,207,2025-02-08 00:10:58,Sent to CFSL for Examination,4
+296,7338,213,2025-02-08 18:42:25,Seizure & Initial Storage,13
+297,7183,151,2025-02-10 08:11:40,Vault Storage,3
+298,7047,209,2025-02-10 10:57:53,Seizure & Initial Storage,11
+299,7019,227,2025-02-11 16:47:29,Seizure & Initial Storage,13
+300,7283,149,2025-02-14 17:37:14,Forensic Extraction,9
+301,7047,314,2025-02-15 13:57:53,Vault Storage,3
+302,7274,341,2025-02-16 21:45:09,Returned after Analysis,1
+303,7003,373,2025-02-17 11:36:31,Seizure & Initial Storage,12
+304,7226,444,2025-02-18 09:50:11,Vault Storage,2
+305,7141,165,2025-02-20 14:35:24,Seizure & Initial Storage,12
+306,7153,291,2025-02-21 20:15:19,Sent to CFSL for Examination,8
+307,7161,140,2025-02-24 16:06:33,Seizure & Initial Storage,11
+308,7314,357,2025-02-25 09:26:44,Returned after Analysis,1
+309,7186,213,2025-02-25 09:30:40,Seizure & Initial Storage,12
+310,7338,373,2025-02-27 01:42:25,Sent to CFSL for Examination,7
+311,7194,167,2025-02-28 11:51:26,Seizure & Initial Storage,12
+312,7047,209,2025-02-28 19:57:53,Vault Storage,1
+313,7272,318,2025-03-03 10:53:39,Seizure & Initial Storage,11
+314,7097,149,2025-03-03 11:39:54,Seizure & Initial Storage,11
+315,7028,117,2025-03-03 19:06:59,Seizure & Initial Storage,13
+316,7338,398,2025-03-04 06:42:25,Returned after Analysis,3
+317,7318,182,2025-03-05 19:38:00,Seizure & Initial Storage,13
+318,7019,227,2025-03-06 18:47:29,Vault Storage,2
+319,7297,340,2025-03-07 19:36:54,Seizure & Initial Storage,11
+320,7174,349,2025-03-09 15:44:20,Seizure & Initial Storage,11
+321,7024,340,2025-03-12 16:27:22,Sent to CFSL for Examination,4
+322,7297,340,2025-03-12 23:36:54,Court Exhibition,18
+323,7047,314,2025-03-13 00:57:53,Vault Storage,2
+324,7141,165,2025-03-13 19:35:24,Forensic Extraction,5
+325,7174,209,2025-03-13 21:44:20,Sent to CFSL for Examination,8
+326,7233,104,2025-03-14 10:03:57,Seizure & Initial Storage,11
+327,7287,371,2025-03-14 12:56:04,Seizure & Initial Storage,13
+328,7186,401,2025-03-14 16:30:40,Forensic Extraction,10
+329,7001,330,2025-03-15 13:06:20,Seizure & Initial Storage,12
+330,7152,305,2025-03-17 11:53:43,Seizure & Initial Storage,13
+331,7095,252,2025-03-17 14:21:35,Seizure & Initial Storage,13
+332,7093,114,2025-03-18 14:54:02,Seizure & Initial Storage,11
+333,7297,340,2025-03-19 05:36:54,Forensic Extraction,7
+334,7284,112,2025-03-19 15:49:15,Seizure & Initial Storage,12
+335,7287,371,2025-03-20 15:56:04,Returned after Analysis,2
+336,7003,213,2025-03-20 16:36:31,Vault Storage,1
+337,7334,114,2025-03-21 14:41:56,Seizure & Initial Storage,11
+338,7024,340,2025-03-21 22:27:22,Forensic Extraction,4
+339,7287,266,2025-03-23 16:56:04,Vault Storage,3
+340,7233,391,2025-03-24 15:03:57,Sent to CFSL for Examination,8
+341,7161,191,2025-03-25 21:06:33,Returned after Analysis,2
+342,7186,401,2025-03-26 22:30:40,Vault Storage,2
+343,7091,268,2025-03-28 19:36:44,Seizure & Initial Storage,12
+344,7091,340,2025-03-30 03:36:44,Returned after Analysis,3
+345,7138,290,2025-03-30 14:35:42,Seizure & Initial Storage,12
+346,7305,266,2025-04-01 09:58:24,Seizure & Initial Storage,13
+347,7174,209,2025-04-02 04:44:20,Sent to CFSL for Examination,8
+348,7272,403,2025-04-04 12:53:39,Forensic Extraction,7
+349,7144,279,2025-04-05 09:01:42,Seizure & Initial Storage,12
+350,7001,330,2025-04-05 15:06:20,Returned after Analysis,2
+351,7028,245,2025-04-06 01:06:59,Vault Storage,3
+352,7091,340,2025-04-06 11:36:44,Sent to CFSL for Examination,8
+353,7144,279,2025-04-07 12:01:42,Vault Storage,1
+354,7318,252,2025-04-08 23:38:00,Forensic Extraction,9
+355,7116,229,2025-04-09 13:26:01,Seizure & Initial Storage,11
+356,7233,104,2025-04-09 17:03:57,Vault Storage,2
+357,7093,114,2025-04-09 21:54:02,Court Exhibition,18
+358,7141,165,2025-04-09 23:35:24,Forensic Extraction,8
+359,7095,237,2025-04-10 20:21:35,Vault Storage,2
+360,7287,371,2025-04-11 20:56:04,Forensic Extraction,8
+361,7038,450,2025-04-12 15:34:44,Seizure & Initial Storage,13
+362,7019,255,2025-04-13 00:47:29,Returned after Analysis,3
+363,7305,371,2025-04-14 11:58:24,Forensic Extraction,9
+364,7281,378,2025-04-14 14:09:23,Seizure & Initial Storage,12
+365,7284,112,2025-04-14 20:49:15,Returned after Analysis,2
+366,7138,384,2025-04-15 22:35:42,Forensic Extraction,7
+367,7093,114,2025-04-17 00:54:02,Court Exhibition,16
+368,7091,268,2025-04-17 13:36:44,Court Exhibition,15
+369,7135,178,2025-04-19 17:12:50,Seizure & Initial Storage,12
+370,7003,373,2025-04-20 19:36:31,Vault Storage,1
+371,7161,191,2025-04-23 00:06:33,Sent to CFSL for Examination,4
+372,7223,160,2025-04-24 12:54:30,Seizure & Initial Storage,13
+373,7152,305,2025-04-25 15:53:43,Court Exhibition,16
+374,7138,384,2025-04-27 06:35:42,Sent to CFSL for Examination,5
+375,7223,424,2025-05-03 17:54:30,Vault Storage,2
+376,7095,252,2025-05-05 01:21:35,Sent to CFSL for Examination,5
+377,7333,382,2025-05-07 17:43:34,Seizure & Initial Storage,13
+378,7305,371,2025-05-07 18:58:24,Sent to CFSL for Examination,4
+379,7305,266,2025-05-09 21:58:24,Court Exhibition,15
+380,7281,378,2025-05-11 20:09:23,Vault Storage,2
+381,7149,164,2025-05-12 15:20:04,Seizure & Initial Storage,13
+382,7003,373,2025-05-13 03:36:31,Vault Storage,3
+383,7291,119,2025-05-13 14:03:50,Seizure & Initial Storage,11
+384,7260,123,2025-05-15 14:09:27,Seizure & Initial Storage,12
+385,7069,370,2025-05-16 09:33:31,Seizure & Initial Storage,13
+386,7232,178,2025-05-17 11:34:01,Seizure & Initial Storage,13
+387,7116,229,2025-05-18 14:26:01,Sent to CFSL for Examination,9
+388,7138,290,2025-05-19 07:35:42,Vault Storage,2
+389,7109,382,2025-05-19 10:29:18,Seizure & Initial Storage,11
+390,7109,441,2025-05-20 15:29:18,Returned after Analysis,2
+391,7154,184,2025-05-21 18:25:49,Seizure & Initial Storage,13
+392,7038,450,2025-05-22 16:34:44,Returned after Analysis,2
+393,7232,367,2025-05-22 18:34:01,Vault Storage,2
+394,7152,118,2025-05-24 21:53:43,Sent to CFSL for Examination,8
+395,7159,341,2025-05-25 18:11:50,Seizure & Initial Storage,11
+396,7135,130,2025-05-25 18:12:50,Vault Storage,1
+397,7057,140,2025-05-26 14:40:26,Seizure & Initial Storage,11
+398,7149,250,2025-05-26 20:20:04,Sent to CFSL for Examination,7
+399,7167,372,2025-05-27 17:13:59,Seizure & Initial Storage,11
+400,7027,146,2025-05-28 10:33:10,Seizure & Initial Storage,11
+401,7115,149,2025-05-28 11:35:15,Seizure & Initial Storage,11
+402,7333,382,2025-05-28 22:43:34,Sent to CFSL for Examination,9
+403,7130,157,2025-05-30 14:42:59,Seizure & Initial Storage,13
+404,7135,178,2025-05-31 23:12:50,Vault Storage,1
+405,7057,164,2025-06-03 19:40:26,Vault Storage,2
+406,7159,252,2025-06-03 22:11:50,Sent to CFSL for Examination,8
+407,7012,225,2025-06-04 17:36:27,Seizure & Initial Storage,12
+408,7109,382,2025-06-04 21:29:18,Sent to CFSL for Examination,4
+409,7154,439,2025-06-08 02:25:49,Sent to CFSL for Examination,8
+410,7086,240,2025-06-08 12:49:22,Seizure & Initial Storage,11
+411,7130,373,2025-06-10 20:42:59,Vault Storage,3
+412,7260,302,2025-06-11 22:09:27,Court Exhibition,18
+413,7012,252,2025-06-12 18:36:27,Forensic Extraction,4
+414,7027,123,2025-06-13 17:33:10,Returned after Analysis,2
+415,7154,439,2025-06-15 06:25:49,Forensic Extraction,8
+416,7290,270,2025-06-15 09:20:57,Seizure & Initial Storage,13
+417,7149,119,2025-06-17 00:20:04,Court Exhibition,17
+418,7319,374,2025-06-18 15:20:15,Seizure & Initial Storage,11
+419,7103,238,2025-06-18 16:17:59,Seizure & Initial Storage,13
+420,7069,370,2025-06-19 13:33:31,Returned after Analysis,2
+421,7291,164,2025-06-21 15:03:50,Vault Storage,2
+422,7130,373,2025-06-23 01:42:59,Vault Storage,1
+423,7042,378,2025-06-23 16:15:05,Seizure & Initial Storage,12
+424,7038,384,2025-06-23 19:34:44,Forensic Extraction,8
+425,7152,118,2025-06-24 22:53:43,Vault Storage,3
+426,7167,118,2025-06-25 18:13:59,Sent to CFSL for Examination,9
+427,7116,229,2025-06-27 17:26:01,Forensic Extraction,8
+428,7184,371,2025-06-28 14:16:51,Seizure & Initial Storage,13
+429,7086,312,2025-06-28 15:49:22,Returned after Analysis,1
+430,7333,441,2025-06-29 02:43:34,Returned after Analysis,3
+431,7288,429,2025-06-30 17:40:07,Seizure & Initial Storage,12
+432,7013,159,2025-07-02 17:31:00,Seizure & Initial Storage,12
+433,7167,118,2025-07-03 21:13:59,Court Exhibition,17
+434,7079,308,2025-07-04 19:20:55,Seizure & Initial Storage,13
+435,7333,382,2025-07-05 04:43:34,Vault Storage,2
+436,7154,439,2025-07-06 11:25:49,Sent to CFSL for Examination,4
+437,7182,206,2025-07-06 15:51:58,Seizure & Initial Storage,11
+438,7086,312,2025-07-06 18:49:22,Returned after Analysis,2
+439,7103,140,2025-07-07 17:17:59,Vault Storage,1
+440,7015,193,2025-07-08 19:23:58,Seizure & Initial Storage,13
+441,7015,193,2025-07-09 23:23:58,Forensic Extraction,9
+442,7309,158,2025-07-10 13:35:09,Seizure & Initial Storage,12
+443,7206,450,2025-07-14 10:27:59,Seizure & Initial Storage,12
+444,7084,312,2025-07-14 11:06:37,Seizure & Initial Storage,13
+445,7260,378,2025-07-14 23:09:27,Sent to CFSL for Examination,5
+446,7307,270,2025-07-16 18:17:06,Seizure & Initial Storage,11
+447,7290,270,2025-07-18 12:20:57,Vault Storage,2
+448,7291,164,2025-07-21 16:03:50,Returned after Analysis,3
+449,7089,340,2025-07-21 16:12:48,Seizure & Initial Storage,11
+450,7346,346,2025-07-21 19:48:56,Seizure & Initial Storage,11
+451,7292,412,2025-07-22 19:00:04,Seizure & Initial Storage,12
+452,7288,356,2025-07-22 20:40:07,Sent to CFSL for Examination,4
+453,7269,359,2025-07-24 16:36:15,Seizure & Initial Storage,11
+454,7042,168,2025-07-26 21:15:05,Vault Storage,3
+455,7079,308,2025-07-26 21:20:55,Vault Storage,3
+456,7084,280,2025-07-31 19:06:37,Returned after Analysis,3
+457,7116,302,2025-08-01 01:26:01,Returned after Analysis,3
+458,7079,308,2025-08-01 04:20:55,Returned after Analysis,2
+459,7206,151,2025-08-01 15:27:59,Returned after Analysis,2
+460,7346,359,2025-08-04 22:48:56,Sent to CFSL for Examination,9
+461,7103,238,2025-08-04 23:17:59,Vault Storage,3
+462,7260,378,2025-08-06 05:09:27,Sent to CFSL for Examination,7
+463,7086,312,2025-08-07 20:49:22,Court Exhibition,16
+464,7309,158,2025-08-09 17:35:09,Vault Storage,2
+465,7307,270,2025-08-11 23:17:06,Returned after Analysis,3
+466,7250,308,2025-08-13 12:51:40,Seizure & Initial Storage,11
+467,7008,141,2025-08-15 17:36:01,Seizure & Initial Storage,13
+468,7100,277,2025-08-16 14:52:22,Seizure & Initial Storage,12
+469,7084,218,2025-08-22 22:06:37,Returned after Analysis,1
+470,7292,159,2025-08-22 23:00:04,Vault Storage,1
+471,7067,417,2025-08-24 11:29:26,Seizure & Initial Storage,12
+472,7049,424,2025-08-27 12:59:26,Seizure & Initial Storage,11
+473,7250,307,2025-08-27 17:51:40,Vault Storage,3
+474,7006,174,2025-08-29 17:37:31,Seizure & Initial Storage,13
+475,7160,132,2025-09-04 10:10:05,Seizure & Initial Storage,13
+476,7008,141,2025-09-05 00:36:01,Returned after Analysis,1
+477,7160,128,2025-09-05 18:10:05,Sent to CFSL for Examination,6
+478,7100,391,2025-09-05 18:52:22,Forensic Extraction,5
+479,7008,107,2025-09-08 03:36:01,Sent to CFSL for Examination,5
+480,7094,389,2025-09-10 15:21:00,Seizure & Initial Storage,12
+481,7257,163,2025-09-11 15:45:54,Seizure & Initial Storage,13
+482,7150,209,2025-09-13 12:09:22,Seizure & Initial Storage,12
+483,7327,166,2025-09-14 15:46:33,Seizure & Initial Storage,12
+484,7067,278,2025-09-15 12:29:26,Returned after Analysis,2
+485,7049,213,2025-09-15 18:59:26,Vault Storage,1
+486,7309,378,2025-09-15 20:35:09,Sent to CFSL for Examination,8
+487,7084,312,2025-09-18 00:06:37,Court Exhibition,14
+488,7008,107,2025-09-23 07:36:01,Forensic Extraction,8
+489,7214,151,2025-09-23 17:36:46,Seizure & Initial Storage,11
+490,7006,338,2025-09-24 18:37:31,Returned after Analysis,3
+491,7094,427,2025-09-24 19:21:00,Returned after Analysis,1
+492,7214,151,2025-09-24 20:36:46,Forensic Extraction,4
+493,7070,440,2025-09-25 19:34:49,Seizure & Initial Storage,13
+494,7094,427,2025-09-25 23:21:00,Vault Storage,1
+495,7171,319,2025-09-27 10:35:09,Seizure & Initial Storage,11
+496,7257,163,2025-09-27 22:45:54,Vault Storage,3
+497,7303,198,2025-09-28 12:07:12,Seizure & Initial Storage,11
+498,7349,122,2025-09-29 11:01:59,Seizure & Initial Storage,12
+499,7302,278,2025-09-29 11:36:39,Seizure & Initial Storage,11
+500,7158,229,2025-09-30 09:51:43,Seizure & Initial Storage,13
+501,7006,338,2025-09-30 22:37:31,Vault Storage,1
+502,7292,412,2025-10-02 04:00:04,Returned after Analysis,1
+503,7327,229,2025-10-03 20:46:33,Forensic Extraction,10
+504,7257,163,2025-10-04 04:45:54,Vault Storage,3
+505,7349,421,2025-10-04 17:01:59,Court Exhibition,16
+506,7312,448,2025-10-05 14:00:03,Seizure & Initial Storage,11
+507,7160,128,2025-10-06 21:10:05,Returned after Analysis,2
+508,7302,413,2025-10-11 14:36:39,Vault Storage,2
+509,7286,279,2025-10-11 18:54:44,Seizure & Initial Storage,12
+510,7310,425,2025-10-14 12:02:04,Seizure & Initial Storage,11
+511,7179,250,2025-10-16 19:37:36,Seizure & Initial Storage,11
+512,7179,250,2025-10-19 20:37:36,Vault Storage,3
+513,7207,122,2025-10-21 18:47:40,Seizure & Initial Storage,12
+514,7310,358,2025-10-21 20:02:04,Forensic Extraction,7
+515,7171,319,2025-10-22 14:35:09,Returned after Analysis,3
+516,7312,281,2025-10-23 19:00:03,Court Exhibition,17
+517,7160,441,2025-10-25 04:10:05,Vault Storage,3
+518,7306,150,2025-10-26 11:23:38,Seizure & Initial Storage,11
+519,7286,281,2025-10-26 23:54:44,Returned after Analysis,3
+520,7214,151,2025-10-28 03:36:46,Sent to CFSL for Examination,4
+521,7158,229,2025-10-29 12:51:43,Sent to CFSL for Examination,9
+522,7070,440,2025-10-31 00:34:49,Sent to CFSL for Examination,6
+523,7034,137,2025-10-31 15:50:50,Seizure & Initial Storage,12
+524,7327,229,2025-10-31 22:46:33,Vault Storage,1
+525,7249,428,2025-11-01 18:00:02,Seizure & Initial Storage,11
+526,7302,417,2025-11-02 18:36:39,Forensic Extraction,7
+527,7306,250,2025-11-05 13:23:38,Forensic Extraction,5
+528,7300,348,2025-11-05 14:02:40,Seizure & Initial Storage,12
+529,7212,412,2025-11-07 12:21:15,Seizure & Initial Storage,13
+530,7303,198,2025-11-07 14:07:12,Sent to CFSL for Examination,5
+531,7106,171,2025-11-08 12:43:05,Seizure & Initial Storage,11
+532,7207,421,2025-11-09 00:47:40,Returned after Analysis,1
+533,7034,391,2025-11-13 22:50:50,Sent to CFSL for Examination,8
+534,7228,147,2025-11-14 13:26:19,Seizure & Initial Storage,12
+535,7249,401,2025-11-16 00:00:02,Court Exhibition,17
+536,7320,194,2025-11-16 10:31:42,Seizure & Initial Storage,11
+537,7064,356,2025-11-16 19:18:31,Seizure & Initial Storage,12
+538,7197,174,2025-11-19 17:08:47,Seizure & Initial Storage,11
+539,7158,229,2025-11-22 15:51:43,Vault Storage,3
+540,7064,356,2025-11-25 02:18:31,Returned after Analysis,2
+541,7041,250,2025-11-26 19:10:39,Seizure & Initial Storage,11
+542,7286,279,2025-11-27 04:54:44,Returned after Analysis,3
+543,7312,281,2025-11-28 22:00:03,Vault Storage,2
+544,7218,177,2025-11-29 13:22:10,Seizure & Initial Storage,11
+545,7332,412,2025-11-29 18:46:29,Seizure & Initial Storage,11
+546,7171,319,2025-12-01 15:35:09,Returned after Analysis,3
+547,7083,425,2025-12-02 13:19:17,Seizure & Initial Storage,11
+548,7076,235,2025-12-02 16:29:35,Seizure & Initial Storage,13
+549,7207,426,2025-12-03 02:47:40,Vault Storage,3
+550,7208,243,2025-12-03 13:08:39,Seizure & Initial Storage,11
+551,7268,435,2025-12-03 16:43:31,Seizure & Initial Storage,11
+552,7026,425,2025-12-04 09:52:33,Seizure & Initial Storage,13
+553,7191,251,2025-12-04 12:10:19,Seizure & Initial Storage,12
+554,7158,229,2025-12-05 21:51:43,Returned after Analysis,2
+555,7018,438,2025-12-10 12:07:45,Seizure & Initial Storage,11
+556,7193,134,2025-12-10 17:53:31,Seizure & Initial Storage,12
+557,7228,147,2025-12-11 14:26:19,Returned after Analysis,1
+558,7332,291,2025-12-13 02:46:29,Forensic Extraction,6
+559,7242,273,2025-12-13 16:16:32,Seizure & Initial Storage,13
+560,7320,250,2025-12-13 17:31:42,Sent to CFSL for Examination,10
+561,7293,243,2025-12-15 13:42:07,Seizure & Initial Storage,11
+562,7168,315,2025-12-16 10:07:30,Seizure & Initial Storage,11
+563,7106,109,2025-12-16 16:43:05,Sent to CFSL for Examination,5
+564,7064,388,2025-12-17 07:18:31,Vault Storage,3
+565,7286,279,2025-12-17 09:54:44,Forensic Extraction,8
+566,7018,385,2025-12-19 13:07:45,Returned after Analysis,3
+567,7197,174,2025-12-21 01:08:47,Forensic Extraction,10
+568,7208,113,2025-12-21 14:08:39,Vault Storage,1
+569,7076,235,2025-12-21 18:29:35,Court Exhibition,17
+570,7193,134,2025-12-23 00:53:31,Returned after Analysis,3
+571,7312,279,2025-12-25 00:00:03,Vault Storage,1
+572,7171,319,2025-12-25 21:35:09,Vault Storage,1
+573,7320,250,2025-12-27 01:31:42,Sent to CFSL for Examination,8
+574,7332,291,2025-12-27 08:46:29,Returned after Analysis,3
+575,7191,215,2025-12-27 17:10:19,Returned after Analysis,2
+576,7347,287,2025-12-29 09:20:55,Seizure & Initial Storage,13
+577,7332,119,2025-12-29 09:46:29,Vault Storage,1
+578,7329,174,2025-12-29 10:32:43,Seizure & Initial Storage,12
+579,7304,312,2025-12-31 10:26:52,Seizure & Initial Storage,12
+580,7191,348,2025-12-31 19:10:19,Forensic Extraction,9
+581,7193,134,2026-01-01 02:53:31,Sent to CFSL for Examination,5
+582,7329,174,2026-01-01 17:32:43,Forensic Extraction,9
+583,7203,231,2026-01-02 16:05:07,Seizure & Initial Storage,12
+584,7218,163,2026-01-02 21:22:10,Sent to CFSL for Examination,7
+585,7268,218,2026-01-02 23:43:31,Vault Storage,3
+586,7026,271,2026-01-03 11:52:33,Vault Storage,1
+587,7293,243,2026-01-07 17:42:07,Returned after Analysis,2
+588,7329,174,2026-01-08 21:32:43,Forensic Extraction,6
+589,7265,124,2026-01-09 14:17:08,Seizure & Initial Storage,13
+590,7083,243,2026-01-09 15:19:17,Vault Storage,1
+591,7168,312,2026-01-13 14:07:30,Sent to CFSL for Examination,5
+592,7228,147,2026-01-15 17:26:19,Returned after Analysis,3
+593,7208,243,2026-01-15 22:08:39,Vault Storage,2
+594,7242,312,2026-01-15 22:16:32,Sent to CFSL for Examination,9
+595,7267,364,2026-01-18 15:33:34,Seizure & Initial Storage,12
+596,7267,364,2026-01-20 21:33:34,Returned after Analysis,1
+597,7218,163,2026-01-22 00:22:10,Vault Storage,1
+598,7156,256,2026-01-22 15:55:06,Seizure & Initial Storage,12
+599,7208,243,2026-01-24 23:08:39,Vault Storage,2
+600,7304,366,2026-01-25 16:26:52,Court Exhibition,16
+601,7026,425,2026-01-26 15:52:33,Vault Storage,2
+602,7018,438,2026-01-27 16:07:45,Vault Storage,1
+603,7188,163,2026-01-31 09:48:58,Seizure & Initial Storage,11
+604,7347,163,2026-01-31 17:20:55,Court Exhibition,16
+605,7343,287,2026-02-02 11:48:11,Seizure & Initial Storage,11
+606,7203,229,2026-02-02 20:05:07,Sent to CFSL for Examination,8
+607,7268,128,2026-02-04 05:43:31,Vault Storage,2
+608,7044,357,2026-02-04 10:20:39,Seizure & Initial Storage,12
+609,7285,287,2026-02-04 10:57:08,Seizure & Initial Storage,11
+610,7193,134,2026-02-07 08:53:31,Sent to CFSL for Examination,5
+611,7252,250,2026-02-07 14:36:31,Seizure & Initial Storage,13
+612,7343,364,2026-02-07 18:48:11,Court Exhibition,14
+613,7348,403,2026-02-14 13:34:06,Seizure & Initial Storage,13
+614,7134,417,2026-02-14 15:08:47,Seizure & Initial Storage,11
+615,7350,340,2026-02-14 18:02:08,Seizure & Initial Storage,13
+616,7168,312,2026-02-14 20:07:30,Forensic Extraction,7
+617,7265,287,2026-02-14 21:17:08,Vault Storage,3
+618,7268,218,2026-02-15 07:43:31,Returned after Analysis,1
+619,7293,425,2026-02-16 01:42:07,Vault Storage,2
+620,7265,315,2026-02-17 22:17:08,Returned after Analysis,2
+621,7188,123,2026-02-18 10:48:58,Court Exhibition,18
+622,7252,434,2026-02-23 20:36:31,Vault Storage,3
+623,7016,198,2026-02-24 13:49:07,Seizure & Initial Storage,13
+624,7304,366,2026-02-25 00:26:52,Vault Storage,3
+625,7326,269,2026-02-26 09:16:04,Seizure & Initial Storage,13
+626,7071,350,2026-02-27 11:16:19,Seizure & Initial Storage,13
+627,7078,289,2026-02-28 16:05:49,Seizure & Initial Storage,11
+628,7188,163,2026-03-03 12:48:58,Forensic Extraction,9
+629,7219,338,2026-03-03 16:19:46,Seizure & Initial Storage,13
+630,7156,371,2026-03-03 20:55:06,Forensic Extraction,4
+631,7203,229,2026-03-05 01:05:07,Returned after Analysis,1
+632,7026,271,2026-03-05 22:52:33,Returned after Analysis,1
+633,7205,305,2026-03-06 14:37:00,Seizure & Initial Storage,11
+634,7134,417,2026-03-06 18:08:47,Vault Storage,3
+635,7210,164,2026-03-08 09:26:19,Seizure & Initial Storage,12
+636,7285,163,2026-03-08 11:57:08,Court Exhibition,15
+637,7142,397,2026-03-09 09:12:13,Seizure & Initial Storage,13
+638,7099,156,2026-03-10 19:17:17,Seizure & Initial Storage,11
+639,7078,401,2026-03-10 22:05:49,Forensic Extraction,9
+640,7330,382,2026-03-12 13:15:51,Seizure & Initial Storage,11
+641,7142,387,2026-03-13 14:12:13,Sent to CFSL for Examination,7
+642,7219,335,2026-03-13 21:19:46,Returned after Analysis,3
+643,7252,250,2026-03-14 23:36:31,Returned after Analysis,2
+644,7203,231,2026-03-15 09:05:07,Returned after Analysis,1
+645,7023,279,2026-03-18 10:35:35,Seizure & Initial Storage,13
+646,7188,325,2026-03-20 13:48:58,Court Exhibition,14
+647,7241,234,2026-03-24 10:29:25,Seizure & Initial Storage,12
+648,7204,161,2026-03-25 17:16:00,Seizure & Initial Storage,12
+649,7022,322,2026-03-25 17:33:06,Seizure & Initial Storage,11
+650,7216,212,2026-03-26 16:54:26,Seizure & Initial Storage,13
+651,7071,446,2026-03-28 13:16:19,Returned after Analysis,2
+652,7219,335,2026-03-31 02:19:46,Returned after Analysis,1
+653,7088,154,2026-04-02 18:52:37,Seizure & Initial Storage,13
+654,7016,198,2026-04-02 21:49:07,Returned after Analysis,1
+655,7210,164,2026-04-03 12:26:19,Returned after Analysis,2
+656,7078,289,2026-04-04 00:05:49,Court Exhibition,16
+657,7335,361,2026-04-04 17:35:51,Seizure & Initial Storage,12
+658,7204,161,2026-04-05 23:16:00,Vault Storage,1
+659,7051,249,2026-04-06 12:49:59,Seizure & Initial Storage,11
+660,7341,400,2026-04-07 15:48:56,Seizure & Initial Storage,11
+661,7002,217,2026-04-07 19:09:42,Seizure & Initial Storage,11
+662,7221,356,2026-04-07 19:16:49,Seizure & Initial Storage,11
+663,7132,257,2026-04-07 19:51:42,Seizure & Initial Storage,12
+664,7210,164,2026-04-08 20:26:19,Returned after Analysis,1
+665,7221,150,2026-04-08 21:16:49,Court Exhibition,18
+666,7241,151,2026-04-09 14:29:25,Vault Storage,3
+667,7099,156,2026-04-10 01:17:17,Forensic Extraction,10
+668,7156,371,2026-04-11 01:55:06,Returned after Analysis,3
+669,7022,340,2026-04-14 22:33:06,Sent to CFSL for Examination,9
+670,7330,139,2026-04-15 16:15:51,Vault Storage,1
+671,7142,387,2026-04-17 20:12:13,Vault Storage,1
+672,7023,296,2026-04-18 12:35:35,Vault Storage,1
+673,7216,212,2026-04-18 21:54:26,Returned after Analysis,3
+674,7340,296,2026-04-19 17:25:21,Seizure & Initial Storage,13
+675,7126,118,2026-04-21 09:13:35,Seizure & Initial Storage,11
+676,7187,380,2026-04-22 19:12:38,Seizure & Initial Storage,12
+677,7126,118,2026-04-25 11:13:35,Sent to CFSL for Examination,8
+678,7198,389,2026-04-25 16:52:57,Seizure & Initial Storage,13
+679,7255,142,2026-04-26 12:06:39,Seizure & Initial Storage,12
+680,7298,175,2026-04-26 13:10:04,Seizure & Initial Storage,11
+681,7088,379,2026-04-29 20:52:37,Returned after Analysis,3
+682,7126,112,2026-04-30 12:13:35,Vault Storage,1
+683,7180,124,2026-04-30 17:11:27,Seizure & Initial Storage,12
+684,7331,433,2026-05-03 17:13:52,Seizure & Initial Storage,12
+685,7209,107,2026-05-04 16:47:50,Seizure & Initial Storage,12
+686,7270,364,2026-05-04 19:43:19,Seizure & Initial Storage,13
+687,7016,198,2026-05-05 03:49:07,Vault Storage,2
+688,7315,356,2026-05-06 16:33:42,Seizure & Initial Storage,13
+689,7241,234,2026-05-07 16:29:25,Vault Storage,3
+690,7002,217,2026-05-08 23:09:42,Returned after Analysis,2
+691,7335,142,2026-05-11 01:35:51,Vault Storage,1
+692,7340,142,2026-05-11 22:25:21,Sent to CFSL for Examination,7
+693,7187,293,2026-05-15 03:12:38,Returned after Analysis,3
+694,7340,142,2026-05-15 23:25:21,Forensic Extraction,9
+695,7051,198,2026-05-16 16:49:59,Forensic Extraction,5
+696,7341,400,2026-05-16 21:48:56,Forensic Extraction,7
+697,7088,379,2026-05-17 03:52:37,Sent to CFSL for Examination,7
+698,7298,175,2026-05-17 18:10:04,Court Exhibition,17
+699,7255,142,2026-05-18 14:06:39,Forensic Extraction,5
+700,7075,170,2026-05-21 10:27:16,Seizure & Initial Storage,12
+701,7271,328,2026-05-25 10:30:37,Seizure & Initial Storage,12
+702,7340,142,2026-05-26 01:25:21,Sent to CFSL for Examination,9
+703,7220,176,2026-05-28 17:01:30,Seizure & Initial Storage,12
+704,7271,328,2026-05-28 17:30:37,Sent to CFSL for Examination,9
+705,7128,368,2026-05-28 17:44:40,Seizure & Initial Storage,13
+706,7198,443,2026-05-28 17:52:57,Forensic Extraction,6
+707,7180,124,2026-05-28 19:11:27,Sent to CFSL for Examination,6
+708,7295,402,2026-05-29 17:14:49,Seizure & Initial Storage,12
+709,7275,107,2026-06-01 09:23:44,Seizure & Initial Storage,13
+710,7255,175,2026-06-01 19:06:39,Court Exhibition,16
+711,7128,368,2026-06-02 18:44:40,Court Exhibition,16
+712,7198,443,2026-06-05 01:52:57,Forensic Extraction,10
+713,7315,150,2026-06-06 18:33:42,Returned after Analysis,2
+714,7098,436,2026-06-06 18:57:24,Seizure & Initial Storage,12
+715,7088,379,2026-06-07 04:52:37,Sent to CFSL for Examination,10
+716,7016,119,2026-06-12 06:49:07,Court Exhibition,14
+717,7128,440,2026-06-13 01:44:40,Court Exhibition,15
+718,7123,274,2026-06-13 17:41:40,Seizure & Initial Storage,11
+719,7002,217,2026-06-14 00:09:42,Vault Storage,1
+720,7075,165,2026-06-14 15:27:16,Sent to CFSL for Examination,8
+721,7271,284,2026-06-18 18:30:37,Returned after Analysis,1
+722,7341,400,2026-06-22 02:48:56,Sent to CFSL for Examination,8
+723,7014,287,2026-06-23 18:47:21,Seizure & Initial Storage,12
+724,7295,315,2026-06-23 22:14:49,Returned after Analysis,3
+725,7187,387,2026-06-24 09:12:38,Sent to CFSL for Examination,8
+726,7220,440,2026-06-24 20:01:30,Vault Storage,3
+727,7128,440,2026-06-25 05:44:40,Forensic Extraction,6
+728,7339,416,2026-06-25 16:10:36,Seizure & Initial Storage,11
+729,7098,326,2026-06-27 00:57:24,Court Exhibition,14
+730,7311,176,2026-06-27 13:20:23,Seizure & Initial Storage,13
+731,7196,403,2026-06-28 12:31:34,Seizure & Initial Storage,12
+732,7259,289,2026-06-28 17:14:50,Seizure & Initial Storage,11
+733,7236,159,2026-06-29 12:52:02,Seizure & Initial Storage,13
+734,7315,356,2026-06-30 23:33:42,Vault Storage,2
+735,7198,389,2026-07-03 06:52:57,Returned after Analysis,1
+736,7220,176,2026-07-05 02:01:30,Vault Storage,1
+737,7276,127,2026-07-07 10:39:29,Seizure & Initial Storage,12
+738,7098,326,2026-07-08 03:57:24,Returned after Analysis,1
+739,7104,247,2026-07-08 18:53:43,Seizure & Initial Storage,11
+740,7075,268,2026-07-09 23:27:16,Vault Storage,3
+741,7072,403,2026-07-11 18:04:02,Seizure & Initial Storage,11
+742,7256,149,2026-07-11 18:42:48,Seizure & Initial Storage,11
+743,7227,438,2026-07-12 17:00:46,Seizure & Initial Storage,12
+744,7040,337,2026-07-13 10:15:22,Seizure & Initial Storage,13
+745,7289,232,2026-07-13 11:09:46,Seizure & Initial Storage,13
+746,7123,274,2026-07-13 18:41:40,Vault Storage,1
+747,7163,385,2026-07-15 18:22:14,Seizure & Initial Storage,11
+748,7276,127,2026-07-16 13:39:29,Vault Storage,2
+749,7311,176,2026-07-18 17:20:23,Court Exhibition,16
+750,7087,176,2026-07-20 11:58:01,Seizure & Initial Storage,11
+751,7187,387,2026-07-21 11:12:38,Forensic Extraction,5
+752,7236,159,2026-07-21 15:52:02,Vault Storage,2
+753,7227,250,2026-07-23 22:00:46,Forensic Extraction,6
+754,7339,165,2026-07-24 00:10:36,Vault Storage,3
+755,7072,403,2026-07-24 19:04:02,Sent to CFSL for Examination,9
+756,7029,293,2026-07-26 16:53:03,Seizure & Initial Storage,13
+757,7030,147,2026-07-26 17:36:46,Seizure & Initial Storage,11
+758,7075,268,2026-07-27 00:27:16,Returned after Analysis,3
+759,7131,186,2026-07-27 12:20:14,Seizure & Initial Storage,11
+760,7259,416,2026-07-31 19:14:50,Vault Storage,3
+761,7196,403,2026-08-01 18:31:34,Forensic Extraction,7
+762,7163,385,2026-08-01 21:22:14,Returned after Analysis,2
+763,7328,294,2026-08-04 11:57:18,Seizure & Initial Storage,11
+764,7068,205,2026-08-04 15:18:52,Seizure & Initial Storage,13
+765,7213,174,2026-08-04 17:58:41,Seizure & Initial Storage,12
+766,7131,186,2026-08-07 16:20:14,Sent to CFSL for Examination,10
+767,7254,434,2026-08-07 16:22:10,Seizure & Initial Storage,11
+768,7123,354,2026-08-07 19:41:40,Returned after Analysis,1
+769,7289,267,2026-08-08 16:09:46,Returned after Analysis,1
+770,7029,149,2026-08-08 19:53:03,Forensic Extraction,4
+771,7040,409,2026-08-10 13:15:22,Forensic Extraction,5
+772,7276,306,2026-08-12 16:39:29,Sent to CFSL for Examination,9
+773,7254,357,2026-08-13 22:22:10,Sent to CFSL for Examination,6
+774,7196,403,2026-08-14 01:31:34,Returned after Analysis,3
+775,7020,132,2026-08-20 14:56:50,Seizure & Initial Storage,11
+776,7111,287,2026-08-21 17:46:07,Seizure & Initial Storage,11
+777,7131,390,2026-08-21 19:20:14,Returned after Analysis,3
+778,7339,165,2026-08-23 03:10:36,Sent to CFSL for Examination,9
+779,7229,294,2026-08-23 18:53:55,Seizure & Initial Storage,12
+780,7276,306,2026-08-24 00:39:29,Sent to CFSL for Examination,8
+781,7040,287,2026-08-24 15:15:22,Court Exhibition,17
+782,7177,230,2026-08-24 18:50:39,Seizure & Initial Storage,11
+783,7189,116,2026-08-25 17:18:13,Seizure & Initial Storage,11
+784,7087,176,2026-08-25 18:58:01,Vault Storage,1
+785,7030,147,2026-08-27 00:36:46,Sent to CFSL for Examination,5
+786,7072,120,2026-08-28 20:04:02,Vault Storage,2
+787,7299,319,2026-08-29 11:55:13,Seizure & Initial Storage,13
+788,7244,106,2026-08-31 18:50:01,Seizure & Initial Storage,12
+789,7230,228,2026-09-02 12:25:26,Seizure & Initial Storage,13
+790,7045,316,2026-09-03 13:34:10,Seizure & Initial Storage,12
+791,7054,325,2026-09-03 14:20:02,Seizure & Initial Storage,12
+792,7299,319,2026-09-04 18:55:13,Vault Storage,2
+793,7213,174,2026-09-04 20:58:41,Forensic Extraction,4
+794,7289,232,2026-09-05 00:09:46,Returned after Analysis,2
+795,7217,378,2026-09-05 14:35:58,Seizure & Initial Storage,13
+796,7131,277,2026-09-06 01:20:14,Returned after Analysis,3
+797,7163,385,2026-09-06 05:22:14,Returned after Analysis,2
+798,7137,177,2026-09-06 09:17:11,Seizure & Initial Storage,11
+799,7073,147,2026-09-10 16:32:09,Seizure & Initial Storage,11
+800,7328,294,2026-09-11 13:57:18,Returned after Analysis,2
+801,7213,174,2026-09-12 04:58:41,Forensic Extraction,8
+802,7263,318,2026-09-12 14:48:22,Seizure & Initial Storage,13
+803,7217,330,2026-09-12 15:35:58,Vault Storage,3
+804,7068,216,2026-09-12 18:18:52,Sent to CFSL for Examination,9
+805,7222,319,2026-09-14 11:25:36,Seizure & Initial Storage,12
+806,7222,319,2026-09-15 16:25:36,Forensic Extraction,5
+807,7020,414,2026-09-16 16:56:50,Forensic Extraction,4
+808,7229,279,2026-09-16 19:53:55,Forensic Extraction,6
+809,7177,391,2026-09-17 00:50:39,Forensic Extraction,4
+810,7060,349,2026-09-17 13:59:43,Seizure & Initial Storage,13
+811,7230,216,2026-09-17 18:25:26,Forensic Extraction,4
+812,7164,141,2026-09-17 19:54:47,Seizure & Initial Storage,12
+813,7162,343,2026-09-19 11:47:40,Seizure & Initial Storage,11
+814,7137,291,2026-09-21 11:17:11,Returned after Analysis,1
+815,7045,316,2026-09-21 15:34:10,Forensic Extraction,10
+816,7189,335,2026-09-21 21:18:13,Forensic Extraction,4
+817,7254,357,2026-09-22 01:22:10,Forensic Extraction,6
+818,7111,271,2026-09-22 01:46:07,Forensic Extraction,4
+819,7244,358,2026-09-24 20:50:01,Forensic Extraction,10
+820,7107,177,2026-09-25 17:14:01,Seizure & Initial Storage,12
+821,7289,193,2026-09-27 03:09:46,Forensic Extraction,10
+822,7063,178,2026-09-28 16:32:17,Seizure & Initial Storage,12
+823,7299,450,2026-09-30 20:55:13,Returned after Analysis,1
+824,7054,239,2026-09-30 21:20:02,Vault Storage,3
+825,7030,188,2026-10-04 02:36:46,Vault Storage,1
+826,7163,439,2026-10-05 13:22:14,Forensic Extraction,9
+827,7068,205,2026-10-05 23:18:52,Vault Storage,2
+828,7166,312,2026-10-07 13:50:00,Seizure & Initial Storage,13
+829,7296,123,2026-10-08 16:24:36,Seizure & Initial Storage,13
+830,7045,316,2026-10-09 20:34:10,Vault Storage,2
+831,7328,279,2026-10-10 20:57:18,Sent to CFSL for Examination,10
+832,7162,247,2026-10-12 14:47:40,Vault Storage,1
+833,7345,216,2026-10-12 19:00:11,Seizure & Initial Storage,13
+834,7063,178,2026-10-14 23:32:17,Vault Storage,2
+835,7166,263,2026-10-15 15:50:00,Vault Storage,1
+836,7217,378,2026-10-15 20:35:58,Sent to CFSL for Examination,10
+837,7155,108,2026-10-16 14:46:01,Seizure & Initial Storage,13
+838,7073,147,2026-10-16 18:32:09,Vault Storage,2
+839,7137,291,2026-10-17 15:17:11,Forensic Extraction,10
+840,7101,195,2026-10-17 18:40:38,Seizure & Initial Storage,13
+841,7299,319,2026-10-19 02:55:13,Vault Storage,1
+842,7231,406,2026-10-19 14:55:31,Seizure & Initial Storage,11
+843,7111,287,2026-10-20 09:46:07,Returned after Analysis,1
+844,7085,146,2026-10-22 17:15:35,Seizure & Initial Storage,13
+845,7155,200,2026-10-24 18:46:01,Returned after Analysis,2
+846,7011,118,2026-10-25 09:39:19,Seizure & Initial Storage,11
+847,7280,191,2026-10-25 10:27:05,Seizure & Initial Storage,13
+848,7345,216,2026-10-26 23:00:11,Forensic Extraction,8
+849,7060,225,2026-10-27 15:59:43,Returned after Analysis,1
+850,7166,312,2026-10-27 17:50:00,Forensic Extraction,6
+851,7120,401,2026-10-29 18:32:28,Seizure & Initial Storage,12
+852,7277,252,2026-10-30 18:55:16,Seizure & Initial Storage,13
+853,7101,163,2026-10-30 20:40:38,Forensic Extraction,6
+854,7054,239,2026-10-30 23:20:02,Vault Storage,3
+855,7073,147,2026-10-31 19:32:09,Forensic Extraction,10
+856,7244,358,2026-10-31 22:50:01,Forensic Extraction,4
+857,7224,413,2026-11-06 16:23:14,Seizure & Initial Storage,12
+858,7296,200,2026-11-07 17:24:36,Vault Storage,1
+859,7145,206,2026-11-07 18:08:41,Seizure & Initial Storage,11
+860,7043,390,2026-11-08 11:47:38,Seizure & Initial Storage,13
+861,7060,312,2026-11-08 21:59:43,Vault Storage,3
+862,7178,349,2026-11-09 13:56:02,Seizure & Initial Storage,12
+863,7052,367,2026-11-09 19:44:22,Seizure & Initial Storage,12
+864,7195,144,2026-11-10 14:46:19,Seizure & Initial Storage,13
+865,7280,369,2026-11-12 14:27:05,Vault Storage,1
+866,7118,353,2026-11-13 11:33:03,Seizure & Initial Storage,12
+867,7231,417,2026-11-13 22:55:31,Sent to CFSL for Examination,6
+868,7155,241,2026-11-13 23:46:01,Forensic Extraction,10

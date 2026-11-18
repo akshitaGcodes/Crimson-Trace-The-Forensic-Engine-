@@ -1,0 +1,351 @@
+Case_ID,Complaint_ID,Registration_Date,Priority_Level,Status
+5001,1063,2024-01-18,Medium,Under Investigation
+5002,1400,2024-01-09,High,Court Hearing
+5003,1275,2024-01-29,High,Closed
+5004,1354,2024-01-26,Medium,Court Hearing
+5005,1267,2024-02-17,Critical,Closed
+5006,1193,2024-02-21,Medium,Under Investigation
+5007,1017,2024-02-13,Low,Court Hearing
+5008,1279,2024-02-17,Medium,Under Investigation
+5009,1227,2024-02-21,Critical,Closed
+5010,1175,2024-03-04,Low,Under Investigation
+5011,1389,2024-02-29,Medium,Court Hearing
+5012,1035,2024-02-27,Medium,Under Investigation
+5013,1339,2024-03-16,Medium,Under Investigation
+5014,1382,2024-03-16,Medium,Closed
+5015,1261,2024-03-02,Critical,Closed
+5016,1324,2024-03-03,Low,Under Investigation
+5017,1176,2024-03-05,Low,Under Investigation
+5018,1228,2024-03-19,Medium,Under Investigation
+5019,1215,2024-03-19,Medium,Court Hearing
+5020,1321,2024-03-29,High,Closed
+5021,1291,2024-03-11,Critical,Closed
+5022,1049,2024-03-31,Medium,Under Investigation
+5023,1355,2024-03-21,Medium,Court Hearing
+5024,1316,2024-03-31,Low,Under Investigation
+5025,1048,2024-03-22,Medium,Court Hearing
+5026,1097,2024-04-14,Low,Under Investigation
+5027,1351,2024-04-05,High,Under Investigation
+5028,1046,2024-04-09,High,Closed
+5029,1009,2024-04-15,Medium,Closed
+5030,1093,2024-04-17,Low,Closed
+5031,1088,2024-04-30,High,Closed
+5032,1105,2024-04-17,Medium,Court Hearing
+5033,1110,2024-04-20,Medium,Under Investigation
+5034,1271,2024-04-23,Medium,Court Hearing
+5035,1299,2024-05-08,High,Under Investigation
+5036,1124,2024-04-24,Critical,Closed
+5037,1159,2024-04-21,Medium,Under Investigation
+5038,1191,2024-05-14,High,Closed
+5039,1342,2024-05-03,Medium,Closed
+5040,1340,2024-05-12,High,Closed
+5041,1284,2024-05-14,High,Closed
+5042,1164,2024-05-04,Medium,Court Hearing
+5043,1170,2024-05-05,Medium,Under Investigation
+5044,1385,2024-05-07,Medium,Closed
+5045,1149,2024-05-13,High,Closed
+5046,1259,2024-05-27,Low,Under Investigation
+5047,1026,2024-05-26,Medium,Court Hearing
+5048,1268,2024-06-01,High,Closed
+5049,1295,2024-05-25,Low,Under Investigation
+5050,1112,2024-06-19,Low,Closed
+5051,1045,2024-06-23,Critical,Closed
+5052,1243,2024-06-14,High,Closed
+5053,1253,2024-06-27,Low,Under Investigation
+5054,1013,2024-06-27,High,Under Investigation
+5055,1374,2024-06-23,Medium,Under Investigation
+5056,1141,2024-06-28,Medium,Closed
+5057,1298,2024-06-21,Low,Under Investigation
+5058,1244,2024-07-13,High,Closed
+5059,1145,2024-07-08,Low,Closed
+5060,1218,2024-07-17,High,Under Investigation
+5061,1260,2024-07-22,High,Court Hearing
+5062,1314,2024-07-16,High,Closed
+5063,1198,2024-07-28,Medium,Closed
+5064,1163,2024-08-08,High,Closed
+5065,1169,2024-07-29,Medium,Under Investigation
+5066,1229,2024-08-15,Medium,Closed
+5067,1067,2024-08-06,Medium,Under Investigation
+5068,1363,2024-08-05,Medium,Closed
+5069,1206,2024-08-11,Medium,Court Hearing
+5070,1041,2024-08-21,Low,Court Hearing
+5071,1055,2024-08-13,Low,Under Investigation
+5072,1274,2024-08-17,Critical,Closed
+5073,1373,2024-08-30,High,Under Investigation
+5074,1006,2024-09-01,Medium,Under Investigation
+5075,1016,2024-09-10,Medium,Under Investigation
+5076,1143,2024-09-02,High,Under Investigation
+5077,1062,2024-09-14,High,Under Investigation
+5078,1233,2024-09-10,Low,Court Hearing
+5079,1140,2024-09-26,High,Under Investigation
+5080,1011,2024-09-09,High,Court Hearing
+5081,1256,2024-09-14,Medium,Closed
+5082,1040,2024-09-15,Low,Closed
+5083,1080,2024-09-28,Medium,Under Investigation
+5084,1391,2024-09-20,Low,Closed
+5085,1109,2024-09-18,High,Closed
+5086,1043,2024-10-08,Low,Under Investigation
+5087,1056,2024-09-27,High,Court Hearing
+5088,1146,2024-10-12,Medium,Closed
+5089,1289,2024-10-03,Medium,Closed
+5090,1238,2024-09-28,High,Under Investigation
+5091,1174,2024-10-15,Medium,Court Hearing
+5092,1361,2024-10-19,High,Under Investigation
+5093,1397,2024-10-30,Medium,Under Investigation
+5094,1189,2024-10-20,Low,Closed
+5095,1200,2024-11-04,Medium,Closed
+5096,1119,2024-10-28,Medium,Closed
+5097,1100,2024-10-28,Medium,Closed
+5098,1092,2024-11-08,Medium,Closed
+5099,1330,2024-11-12,High,Court Hearing
+5100,1296,2024-11-04,High,Closed
+5101,1318,2024-11-06,Medium,Under Investigation
+5102,1343,2024-11-10,Medium,Under Investigation
+5103,1202,2024-11-09,Medium,Closed
+5104,1155,2024-11-27,Medium,Closed
+5105,1204,2024-11-26,Low,Closed
+5106,1126,2024-12-01,High,Court Hearing
+5107,1231,2024-11-16,High,Closed
+5108,1381,2024-11-28,High,Closed
+5109,1199,2024-12-02,Critical,Under Investigation
+5110,1212,2024-12-11,High,Closed
+5111,1266,2024-12-05,Critical,Closed
+5112,1104,2024-12-23,Low,Closed
+5113,1242,2024-12-16,Medium,Closed
+5114,1148,2024-12-11,Critical,Closed
+5115,1196,2024-12-17,Medium,Under Investigation
+5116,1323,2024-12-21,Medium,Court Hearing
+5117,1315,2024-12-27,Medium,Court Hearing
+5118,1161,2024-12-16,Low,Court Hearing
+5119,1365,2025-01-03,Low,Under Investigation
+5120,1303,2025-01-04,Medium,Closed
+5121,1221,2025-01-06,Low,Closed
+5122,1378,2025-01-09,Low,Closed
+5123,1005,2024-12-31,Low,Closed
+5124,1081,2025-01-23,Low,Under Investigation
+5125,1121,2025-01-20,Medium,Closed
+5126,1292,2025-01-21,Medium,Court Hearing
+5127,1278,2025-01-28,Critical,Closed
+5128,1133,2025-02-04,High,Closed
+5129,1225,2025-02-05,Medium,Closed
+5130,1180,2025-02-04,High,Closed
+5131,1122,2025-02-09,High,Closed
+5132,1320,2025-02-27,High,Closed
+5133,1240,2025-02-26,Medium,Closed
+5134,1356,2025-03-01,Low,Under Investigation
+5135,1245,2025-02-27,Medium,Court Hearing
+5136,1114,2025-03-04,Medium,Closed
+5137,1305,2025-02-24,High,Court Hearing
+5138,1078,2025-03-12,Low,Under Investigation
+5139,1018,2025-03-07,High,Under Investigation
+5140,1213,2025-03-05,High,Closed
+5141,1116,2025-03-03,Medium,Under Investigation
+5142,1333,2025-03-15,High,Closed
+5143,1258,2025-03-12,Low,Court Hearing
+5144,1022,2025-03-07,Low,Closed
+5145,1023,2025-03-29,Low,Closed
+5146,1358,2025-03-14,Medium,Closed
+5147,1144,2025-03-28,Medium,Closed
+5148,1073,2025-04-06,Medium,Court Hearing
+5149,1334,2025-04-09,Medium,Closed
+5150,1375,2025-04-08,High,Closed
+5151,1103,2025-03-25,Medium,Under Investigation
+5152,1287,2025-04-03,High,Closed
+5153,1157,2025-04-19,High,Under Investigation
+5154,1165,2025-04-16,High,Closed
+5155,1379,2025-04-21,Low,Closed
+5156,1054,2025-05-05,Medium,Under Investigation
+5157,1250,2025-04-27,Low,Under Investigation
+5158,1307,2025-04-29,Medium,Court Hearing
+5159,1302,2025-05-07,High,Closed
+5160,1246,2025-04-29,Medium,Closed
+5161,1102,2025-05-06,Critical,Closed
+5162,1106,2025-04-29,Critical,Under Investigation
+5163,1205,2025-05-05,High,Closed
+5164,1066,2025-05-08,High,Closed
+5165,1359,2025-05-08,Low,Under Investigation
+5166,1210,2025-05-13,High,Under Investigation
+5167,1069,2025-05-18,High,Closed
+5168,1032,2025-05-24,Medium,Under Investigation
+5169,1346,2025-05-22,Low,Under Investigation
+5170,1294,2025-05-13,High,Closed
+5171,1194,2025-05-26,High,Closed
+5172,1360,2025-05-17,Medium,Closed
+5173,1311,2025-06-04,Medium,Under Investigation
+5174,1224,2025-06-03,Medium,Closed
+5175,1039,2025-06-05,High,Court Hearing
+5176,1257,2025-06-01,Medium,Closed
+5177,1058,2025-06-12,High,Under Investigation
+5178,1002,2025-06-03,High,Closed
+5179,1214,2025-06-17,High,Court Hearing
+5180,1331,2025-06-15,High,Closed
+5181,1328,2025-06-15,High,Under Investigation
+5182,1160,2025-06-21,Critical,Under Investigation
+5183,1183,2025-06-20,Low,Under Investigation
+5184,1060,2025-06-16,Low,Under Investigation
+5185,1230,2025-06-27,High,Closed
+5186,1125,2025-07-05,Low,Closed
+5187,1232,2025-07-04,Low,Closed
+5188,1386,2025-07-14,Medium,Closed
+5189,1127,2025-07-17,Medium,Under Investigation
+5190,1263,2025-08-01,High,Closed
+5191,1223,2025-07-30,Low,Court Hearing
+5192,1188,2025-08-08,Medium,Closed
+5193,1186,2025-08-19,High,Under Investigation
+5194,1277,2025-08-11,Low,Under Investigation
+5195,1020,2025-08-19,Critical,Under Investigation
+5196,1392,2025-08-07,Critical,Court Hearing
+5197,1029,2025-08-29,Medium,Court Hearing
+5198,1051,2025-08-25,Medium,Closed
+5199,1192,2025-08-12,Medium,Closed
+5200,1255,2025-08-28,Medium,Under Investigation
+5201,1376,2025-08-27,Critical,Closed
+5202,1033,2025-09-05,Low,Under Investigation
+5203,1138,2025-08-31,High,Closed
+5204,1050,2025-09-10,Medium,Court Hearing
+5205,1336,2025-09-09,Medium,Closed
+5206,1241,2025-09-21,High,Closed
+5207,1064,2025-09-23,Medium,Closed
+5208,1042,2025-09-05,High,Closed
+5209,1014,2025-09-19,Medium,Closed
+5210,1030,2025-09-13,High,Under Investigation
+5211,1387,2025-09-20,Medium,Closed
+5212,1313,2025-09-27,Medium,Court Hearing
+5213,1234,2025-10-01,High,Closed
+5214,1211,2025-10-10,High,Closed
+5215,1151,2025-10-12,Medium,Under Investigation
+5216,1197,2025-10-18,Critical,Closed
+5217,1132,2025-10-06,Medium,Closed
+5218,1306,2025-10-22,Critical,Closed
+5219,1123,2025-10-31,Medium,Under Investigation
+5220,1137,2025-11-01,Low,Closed
+5221,1099,2025-10-16,Low,Under Investigation
+5222,1142,2025-11-02,High,Closed
+5223,1300,2025-11-07,Low,Under Investigation
+5224,1226,2025-11-12,Critical,Closed
+5225,1357,2025-11-02,High,Court Hearing
+5226,1384,2025-11-11,Medium,Closed
+5227,1027,2025-11-07,Medium,Closed
+5228,1034,2025-11-25,High,Closed
+5229,1319,2025-11-27,Critical,Under Investigation
+5230,1220,2025-11-22,High,Under Investigation
+5231,1024,2025-11-17,Low,Closed
+5232,1003,2025-11-28,Critical,Closed
+5233,1312,2025-12-06,High,Closed
+5234,1366,2025-11-24,Medium,Closed
+5235,1348,2025-11-24,Low,Closed
+5236,1177,2025-11-29,High,Closed
+5237,1162,2025-12-07,Medium,Under Investigation
+5238,1309,2025-12-19,High,Closed
+5239,1372,2025-12-22,Medium,Closed
+5240,1349,2025-12-24,Medium,Under Investigation
+5241,1252,2025-12-26,Medium,Closed
+5242,1118,2026-01-11,High,Under Investigation
+5243,1077,2026-01-11,Medium,Court Hearing
+5244,1128,2026-01-03,Low,Under Investigation
+5245,1399,2026-01-21,Low,Closed
+5246,1015,2026-01-23,Medium,Closed
+5247,1251,2026-01-24,Medium,Closed
+5248,1117,2026-01-15,Critical,Closed
+5249,1222,2026-01-15,Low,Under Investigation
+5250,1135,2026-02-01,Medium,Closed
+5251,1171,2026-02-08,Low,Closed
+5252,1108,2026-02-11,Low,Closed
+5253,1337,2026-02-10,Medium,Closed
+5254,1166,2026-02-23,Low,Court Hearing
+5255,1185,2026-02-13,Medium,Under Investigation
+5256,1012,2026-02-20,Medium,Under Investigation
+5257,1089,2026-02-23,Low,Under Investigation
+5258,1308,2026-02-27,Medium,Court Hearing
+5259,1368,2026-03-08,Critical,Closed
+5260,1158,2026-03-07,Medium,Under Investigation
+5261,1007,2026-03-12,Critical,Under Investigation
+5262,1156,2026-03-15,High,Under Investigation
+5263,1113,2026-03-07,High,Closed
+5264,1131,2026-03-17,Medium,Under Investigation
+5265,1134,2026-03-21,High,Under Investigation
+5266,1235,2026-03-11,High,Closed
+5267,1209,2026-03-20,High,Under Investigation
+5268,1091,2026-03-23,High,Closed
+5269,1010,2026-03-17,Low,Closed
+5270,1276,2026-03-19,Low,Under Investigation
+5271,1341,2026-03-20,Medium,Under Investigation
+5272,1301,2026-04-08,Medium,Under Investigation
+5273,1083,2026-04-07,Medium,Closed
+5274,1085,2026-04-15,Medium,Closed
+5275,1071,2026-04-03,Low,Under Investigation
+5276,1074,2026-04-04,Low,Under Investigation
+5277,1239,2026-04-15,Medium,Closed
+5278,1297,2026-04-19,Low,Closed
+5279,1264,2026-04-14,High,Court Hearing
+5280,1086,2026-04-30,High,Closed
+5281,1394,2026-05-02,Medium,Under Investigation
+5282,1237,2026-04-30,Medium,Under Investigation
+5283,1037,2026-05-10,High,Court Hearing
+5284,1317,2026-05-06,High,Under Investigation
+5285,1395,2026-05-22,High,Under Investigation
+5286,1332,2026-05-25,Critical,Closed
+5287,1061,2026-05-21,Medium,Closed
+5288,1362,2026-05-25,High,Closed
+5289,1147,2026-05-19,Low,Court Hearing
+5290,1364,2026-05-28,Low,Court Hearing
+5291,1150,2026-06-05,Medium,Closed
+5292,1249,2026-05-28,Medium,Under Investigation
+5293,1219,2026-05-26,Medium,Court Hearing
+5294,1273,2026-06-13,Medium,Under Investigation
+5295,1068,2026-06-12,Medium,Closed
+5296,1327,2026-06-22,High,Under Investigation
+5297,1082,2026-06-28,Medium,Under Investigation
+5298,1207,2026-06-25,Low,Court Hearing
+5299,1084,2026-07-06,Low,Court Hearing
+5300,1236,2026-07-03,Medium,Court Hearing
+5301,1101,2026-06-30,High,Court Hearing
+5302,1152,2026-07-01,Low,Court Hearing
+5303,1107,2026-06-30,Medium,Under Investigation
+5304,1181,2026-07-18,Critical,Under Investigation
+5305,1217,2026-07-12,High,Under Investigation
+5306,1398,2026-07-07,Medium,Under Investigation
+5307,1201,2026-07-03,Low,Closed
+5308,1390,2026-07-05,Medium,Under Investigation
+5309,1031,2026-07-27,Low,Under Investigation
+5310,1352,2026-07-23,Low,Under Investigation
+5311,1393,2026-07-20,High,Under Investigation
+5312,1053,2026-07-16,Low,Under Investigation
+5313,1095,2026-07-27,Medium,Under Investigation
+5314,1388,2026-07-26,Low,Under Investigation
+5315,1036,2026-07-31,High,Under Investigation
+5316,1371,2026-08-11,Low,Under Investigation
+5317,1377,2026-07-28,Low,Under Investigation
+5318,1367,2026-08-12,High,Under Investigation
+5319,1153,2026-08-05,Medium,Under Investigation
+5320,1136,2026-08-09,Low,Under Investigation
+5321,1098,2026-08-13,Medium,Under Investigation
+5322,1070,2026-08-29,High,Under Investigation
+5323,1353,2026-08-16,Medium,Under Investigation
+5324,1350,2026-08-24,Low,Under Investigation
+5325,1184,2026-08-17,High,Under Investigation
+5326,1094,2026-08-18,High,Under Investigation
+5327,1380,2026-08-24,Low,Under Investigation
+5328,1087,2026-08-27,Medium,Under Investigation
+5329,1044,2026-08-22,High,Under Investigation
+5330,1076,2026-08-28,Medium,Under Investigation
+5331,1369,2026-09-17,Medium,Under Investigation
+5332,1008,2026-09-15,Medium,Under Investigation
+5333,1059,2026-09-18,High,Under Investigation
+5334,1208,2026-09-27,High,Under Investigation
+5335,1285,2026-09-24,Medium,Under Investigation
+5336,1096,2026-09-28,Medium,Under Investigation
+5337,1280,2026-09-24,Low,Under Investigation
+5338,1021,2026-10-03,Medium,Under Investigation
+5339,1203,2026-10-05,Medium,Under Investigation
+5340,1173,2026-10-07,Low,Under Investigation
+5341,1347,2026-10-13,Medium,Under Investigation
+5342,1019,2026-10-08,Medium,Under Investigation
+5343,1248,2026-10-10,High,Under Investigation
+5344,1247,2026-10-25,High,Open
+5345,1383,2026-10-17,Medium,Under Investigation
+5346,1265,2026-10-16,Low,Under Investigation
+5347,1282,2026-10-24,Critical,Open
+5348,1335,2026-10-22,Medium,Under Investigation
+5349,1139,2026-10-24,Medium,Open
+5350,1304,2026-10-25,High,Open

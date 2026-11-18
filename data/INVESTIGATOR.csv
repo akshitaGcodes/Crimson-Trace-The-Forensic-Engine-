@@ -1,0 +1,351 @@
+Investigator_ID,Name,Rank,Badge_Number,Contact
+101,Ramesh Goswami,Assistant Sub-Inspector,CYB/HR/9643,7029128705
+102,Sneha Menon,Head Constable,CYB/DL/8105,7349891830
+103,Harsh Thomas,Head Constable,CYB/DL/8459,6585678315
+104,Diya Sethi,ACP,CYB/UP/5624,9653064356
+105,Aarav Singh,Head Constable,CYB/DL/4564,8263172873
+106,Gurpreet Goyal,ACP,CYB/HR/7548,9866691241
+107,Rohan Dubey,Forensic Analyst,CYB/UP/3937,7170070629
+108,Aditya Kansal,DSP,CYB/DL/6647,7876304017
+109,Faisal Nair,Forensic Analyst,CYB/UP/2226,8339504343
+110,Prakash Sandhu,Cyber Inspector,CYB/HR/2992,7087035463
+111,Faisal Verma,Sub-Inspector,CYB/UP/9234,9221973538
+112,Amit Kulkarni,Sub-Inspector,CYB/UP/3327,8298356530
+113,Myra Pandey,Inspector,CYB/UP/1145,6996022076
+114,Farhan Grewal,Sub-Inspector,CYB/HR/3504,6200037516
+115,Meena Goyal,Head Constable,CYB/DL/3453,7757072115
+116,Mohit Chauhan,Cyber Inspector,CYB/UP/9712,8125233010
+117,Gurpreet Shah,Sub-Inspector,CYB/UP/4387,9002578511
+118,Ishaan Malhotra,Forensic Analyst,CYB/DL/1419,6937234350
+119,Ayesha Gill,Sub-Inspector,CYB/UP/2716,9323067855
+120,Gurpreet Siddiqui,Sub-Inspector,CYB/DL/4573,8875468863
+121,Diya Qureshi,Head Constable,CYB/DL/3126,6220904793
+122,Hemant Patil,Forensic Analyst,CYB/DL/8367,8608689190
+123,Rajat D'Souza,Sub-Inspector,CYB/UP/1920,8111307158
+124,Srinivas Yadav,Forensic Analyst,CYB/DL/8659,7388161839
+125,Kunal Khanna,Cyber Inspector,CYB/UP/4965,8532278343
+126,Simran Thomas,Forensic Analyst,CYB/HR/5009,8495267458
+127,Karthik Shah,Cyber Inspector,CYB/HR/9539,7548984111
+128,Joseph Iyer,Forensic Analyst,CYB/DL/9776,9503389262
+129,Neha Agarwal,Sub-Inspector,CYB/HR/7729,6257233986
+130,Kabir Singh,Inspector,CYB/UP/4404,6469931199
+131,Gita Pandey,Sub-Inspector,CYB/HR/7556,6734570935
+132,Anil Sandhu,Head Constable,CYB/DL/8448,7034252292
+133,Lalit Deshpande,Cyber Inspector,CYB/UP/4348,6137388861
+134,Pari Fernandes,Forensic Analyst,CYB/HR/9610,6809261329
+135,Vikram Patil,Forensic Analyst,CYB/UP/8934,8001805626
+136,Neha Chauhan,Cyber Inspector,CYB/DL/7336,9988895866
+137,Kunal Tiwari,Cyber Inspector,CYB/HR/3998,9655601445
+138,Kunal Banerjee,Cyber Inspector,CYB/UP/3337,7968517767
+139,Thomas Singh,Inspector,CYB/UP/9997,6774336808
+140,Yash Patil,Sub-Inspector,CYB/UP/3239,7819220754
+141,Reyansh Iyer,Sub-Inspector,CYB/DL/9151,9498492966
+142,Thomas Iyer,Forensic Analyst,CYB/UP/3412,9765144969
+143,Faisal Das,Cyber Inspector,CYB/UP/6718,9354906513
+144,Manish Chauhan,Sub-Inspector,CYB/UP/2513,7625960057
+145,Thomas Rao,Sub-Inspector,CYB/HR/5231,8269253710
+146,Navya Qureshi,Forensic Analyst,CYB/DL/8539,8797331693
+147,Suresh Fernandes,Forensic Analyst,CYB/UP/6811,6844041278
+148,Harpreet Mishra,Forensic Analyst,CYB/HR/9202,9137466321
+149,Ayesha Sethi,Forensic Analyst,CYB/HR/8048,8246867533
+150,Rohan Bose,ACP,CYB/HR/1304,9369790093
+151,Gurpreet D'Souza,Forensic Analyst,CYB/UP/8402,8265539720
+152,Rajat Bansal,Cyber Inspector,CYB/HR/8746,9396846104
+153,Myra Yadav,Cyber Inspector,CYB/UP/3528,7690091681
+154,Saanvi Sharma,DSP,CYB/DL/6246,6334384890
+155,Lakshmi Goswami,Sub-Inspector,CYB/DL/1864,6836917403
+156,Myra Menon,Forensic Analyst,CYB/UP/6053,9897742426
+157,Priya Rao,Cyber Inspector,CYB/DL/8010,6323454858
+158,Payal Rao,Assistant Sub-Inspector,CYB/UP/5678,7185550649
+159,Myra Iyer,Sub-Inspector,CYB/HR/1234,8796600733
+160,Mohit Patil,Cyber Inspector,CYB/HR/5835,6604179103
+161,Ananya Srivastava,Assistant Sub-Inspector,CYB/UP/9113,6270929962
+162,Nikhil Chopra,DSP,CYB/DL/2236,6221145328
+163,Dhruv Nair,Forensic Analyst,CYB/UP/6719,7515612040
+164,Arif Banerjee,Sub-Inspector,CYB/HR/2191,7086186344
+165,Arvind Patil,Forensic Analyst,CYB/UP/7778,7023198518
+166,Lakshmi Srivastava,Inspector,CYB/DL/9304,9102512949
+167,Farhan Sethi,Inspector,CYB/UP/2722,9298250275
+168,Ramesh Mittal,Sub-Inspector,CYB/HR/8433,7129427363
+169,Rajat Tiwari,Cyber Inspector,CYB/UP/9372,7019375271
+170,Rekha Patel,Assistant Sub-Inspector,CYB/HR/9907,9999893470
+171,Meera Kumar,Sub-Inspector,CYB/HR/8738,8544867337
+172,Vikram Rao,Head Constable,CYB/HR/5587,8456651552
+173,Ananya Kapoor,Assistant Sub-Inspector,CYB/HR/9778,7547886356
+174,Reyansh Nair,Forensic Analyst,CYB/DL/6418,7366082696
+175,Gurpreet Gill,ACP,CYB/UP/6596,7565255694
+176,Rohan Patil,Cyber Inspector,CYB/HR/8379,7902861159
+177,Diya Reddy,Sub-Inspector,CYB/DL/7088,9144430136
+178,Saanvi Chauhan,Sub-Inspector,CYB/DL/2849,8160953795
+179,Anjali Malhotra,Cyber Inspector,CYB/DL/6573,8042942705
+180,Meera Yadav,Forensic Analyst,CYB/UP/2586,6330408643
+181,Lalit Nair,Cyber Inspector,CYB/HR/1634,7489912305
+182,Aadhya Patel,Assistant Sub-Inspector,CYB/UP/9417,6651623654
+183,Ramesh Menon,Cyber Inspector,CYB/UP/5121,7766475532
+184,Imran Deshpande,Sub-Inspector,CYB/HR/6668,7051138683
+185,Gita Srivastava,Sub-Inspector,CYB/DL/7879,8750091470
+186,Harsh Das,Forensic Analyst,CYB/DL/5840,8746975844
+187,Aarav Saxena,Sub-Inspector,CYB/HR/7487,9741674661
+188,Bhavna Nair,Sub-Inspector,CYB/HR/9448,9220724432
+189,Aarav Bansal,Assistant Sub-Inspector,CYB/UP/3084,7711607956
+190,Pari Mukherjee,Sub-Inspector,CYB/DL/6064,8745477283
+191,Prakash Bose,Forensic Analyst,CYB/UP/1011,7817152549
+192,Neha Rao,Head Constable,CYB/HR/5283,9144503296
+193,Ramesh D'Souza,Forensic Analyst,CYB/HR/3385,9339163994
+194,Farhan Kulkarni,Sub-Inspector,CYB/UP/6216,6249582181
+195,Rohan Goswami,Cyber Inspector,CYB/HR/4592,7689585110
+196,Kabir Goyal,Cyber Inspector,CYB/HR/4366,8784108931
+197,Neha Bose,Assistant Sub-Inspector,CYB/UP/8285,8327944061
+198,Arvind Sinha,Forensic Analyst,CYB/DL/6194,8573659264
+199,Farhan Sethi,Sub-Inspector,CYB/HR/1944,9577967632
+200,Venkat Reddy,Sub-Inspector,CYB/UP/7361,6922481859
+201,Dhruv Dubey,ACP,CYB/UP/2641,6270574059
+202,Imran Thomas,Forensic Analyst,CYB/UP/5777,9279472215
+203,Nikhil Singh,Head Constable,CYB/DL/3629,6017860638
+204,Aarav Rastogi,Cyber Inspector,CYB/DL/7413,9602613997
+205,Myra Pandey,Cyber Inspector,CYB/HR/3341,9429794842
+206,Vikram Sharma,Sub-Inspector,CYB/DL/6690,9251483939
+207,Joseph Bhatt,Forensic Analyst,CYB/DL/5608,6790977803
+208,Riya Bose,Sub-Inspector,CYB/DL/1364,7437774871
+209,Saanvi Goswami,Forensic Analyst,CYB/DL/6895,7581791840
+210,Anil Qureshi,Cyber Inspector,CYB/HR/6188,8352911131
+211,Dhruv Banerjee,Assistant Sub-Inspector,CYB/DL/4430,9785178705
+212,Lalit Grewal,Forensic Analyst,CYB/UP/3254,6662032735
+213,Anika Chopra,Assistant Sub-Inspector,CYB/HR/1066,7076194365
+214,Pari Banerjee,Assistant Sub-Inspector,CYB/DL/4905,7742067049
+215,Myra Jain,Assistant Sub-Inspector,CYB/DL/2540,6458099659
+216,Sai Kapoor,Forensic Analyst,CYB/HR/9712,7259215249
+217,Manish Saxena,Forensic Analyst,CYB/DL/4261,6718439400
+218,Anil Bhatt,Sub-Inspector,CYB/UP/6344,7925402934
+219,Divya Kapoor,Sub-Inspector,CYB/HR/1290,9867416747
+220,Diya Rastogi,ACP,CYB/UP/4827,6503612726
+221,Joseph Goyal,Cyber Inspector,CYB/UP/7868,6739146081
+222,Priya Nair,Assistant Sub-Inspector,CYB/DL/1535,9994447555
+223,Harpreet Mukherjee,Assistant Sub-Inspector,CYB/HR/6646,7082875910
+224,Faisal Chauhan,Sub-Inspector,CYB/DL/6949,6979950516
+225,Amit Bansal,Head Constable,CYB/HR/6035,7306706561
+226,Harsh Siddiqui,Sub-Inspector,CYB/HR/2517,6181682306
+227,Joseph Jain,Sub-Inspector,CYB/HR/8481,9658015836
+228,Chirag Chauhan,Cyber Inspector,CYB/HR/5832,6564535297
+229,Rekha Dubey,Forensic Analyst,CYB/DL/7781,6738369038
+230,Rahul Mehta,Assistant Sub-Inspector,CYB/UP/7038,9443902366
+231,Sanjay Iyer,Cyber Inspector,CYB/HR/4840,9777935380
+232,Aadhya Pandey,Cyber Inspector,CYB/HR/1843,6422508897
+233,Hemant Kansal,Cyber Inspector,CYB/DL/1168,6964580749
+234,Dhruv Qureshi,Inspector,CYB/HR/4526,7584705331
+235,Farhan Kulkarni,Forensic Analyst,CYB/DL/2061,9432226329
+236,Priya Bose,Inspector,CYB/DL/5570,9542336867
+237,Pooja Kulkarni,Cyber Inspector,CYB/DL/8489,7984608454
+238,Ayesha Sandhu,Cyber Inspector,CYB/HR/6780,8421691146
+239,Yash Mishra,Forensic Analyst,CYB/HR/5177,6838468279
+240,Joseph Trivedi,Cyber Inspector,CYB/DL/3586,6920328983
+241,Venkat Dubey,Forensic Analyst,CYB/DL/3499,9222293506
+242,Arvind Tiwari,DSP,CYB/DL/3711,7529908979
+243,Rahul Bose,Forensic Analyst,CYB/UP/7681,6615126098
+244,Krishna Bose,Inspector,CYB/DL/9371,9305014966
+245,Kabir Goyal,Cyber Inspector,CYB/HR/7910,7626911830
+246,Arjun Yadav,Assistant Sub-Inspector,CYB/HR/9462,6900186505
+247,Harsh Mishra,Sub-Inspector,CYB/DL/7822,7051483247
+248,Aadhya Arora,Cyber Inspector,CYB/UP/8276,6058839475
+249,Gaurav Kapoor,Cyber Inspector,CYB/UP/3783,8132406487
+250,Myra Reddy,Forensic Analyst,CYB/HR/8648,7157276925
+251,Myra Deshpande,Sub-Inspector,CYB/DL/5481,6663219358
+252,Srinivas Khanna,Forensic Analyst,CYB/UP/1440,6603561349
+253,Suresh Sharma,Sub-Inspector,CYB/DL/5356,7119816811
+254,Swati Kulkarni,Assistant Sub-Inspector,CYB/HR/6875,8283180845
+255,Ramesh Gupta,Cyber Inspector,CYB/DL/7748,8425906363
+256,Simran Khanna,Inspector,CYB/HR/7954,8258056011
+257,Ankit Grewal,Sub-Inspector,CYB/HR/3047,8333937394
+258,Kiara Verma,Sub-Inspector,CYB/UP/6203,6564391756
+259,Ankit D'Souza,Cyber Inspector,CYB/HR/6454,7629597636
+260,Diya Arora,ACP,CYB/DL/3403,9740300476
+261,Myra Tiwari,Head Constable,CYB/HR/2661,7183802108
+262,Ayesha Bhatia,Cyber Inspector,CYB/UP/7516,7656847422
+263,Joseph Chauhan,Assistant Sub-Inspector,CYB/DL/2449,7674464624
+264,Salman Deshpande,Cyber Inspector,CYB/DL/5168,7915999856
+265,Tanvi Khan,Assistant Sub-Inspector,CYB/UP/1122,9818827320
+266,Nisha Srivastava,Head Constable,CYB/UP/5368,9924450270
+267,Anjali Joshi,Sub-Inspector,CYB/DL/7093,9482385591
+268,Manish Mehta,Inspector,CYB/HR/1992,6095870106
+269,Varun Srivastava,Sub-Inspector,CYB/UP/7915,6422083371
+270,Dhruv Trivedi,Cyber Inspector,CYB/UP/4921,9147723484
+271,Aditya Fernandes,Forensic Analyst,CYB/DL/7437,6525195194
+272,Rahul Menon,Assistant Sub-Inspector,CYB/DL/2700,7402577679
+273,Aditya Kapoor,Sub-Inspector,CYB/UP/2588,8022108912
+274,Joseph Patel,ACP,CYB/HR/1608,6340193916
+275,Aarav Nair,Cyber Inspector,CYB/HR/3593,7073941459
+276,Prakash Ansari,DSP,CYB/DL/7776,6882752224
+277,Sunita Mukherjee,Sub-Inspector,CYB/UP/5719,8317056773
+278,Rekha Sethi,Cyber Inspector,CYB/DL/3950,9100269339
+279,Zoya Mishra,Forensic Analyst,CYB/HR/2134,8685264716
+280,Swati D'Souza,Sub-Inspector,CYB/HR/1615,7432225524
+281,Zoya Sharma,Sub-Inspector,CYB/DL/7248,7444760884
+282,Ankit Rao,Forensic Analyst,CYB/DL/5166,6340779133
+283,Sanjay Jain,Sub-Inspector,CYB/UP/2965,6153527840
+284,Lakshmi Verma,Cyber Inspector,CYB/UP/9430,6521579003
+285,Esha Malhotra,Sub-Inspector,CYB/DL/7401,9104440329
+286,Anika Jain,Sub-Inspector,CYB/UP/3710,9572702197
+287,Myra Kapoor,Sub-Inspector,CYB/HR/4776,6145048767
+288,Harpreet Chopra,Inspector,CYB/UP/6333,7978902476
+289,Isha Kansal,Sub-Inspector,CYB/UP/9882,6518128904
+290,Arif Khanna,Sub-Inspector,CYB/UP/1633,9780531019
+291,Priya Khanna,Forensic Analyst,CYB/UP/6403,7462781361
+292,Arif Sharma,DSP,CYB/UP/5993,7237320429
+293,Manish Qureshi,Sub-Inspector,CYB/HR/2017,7974878249
+294,Krishna Chatterjee,Sub-Inspector,CYB/DL/5636,9495726879
+295,Kabir Deshpande,Sub-Inspector,CYB/UP/6310,7795166895
+296,Meera Bose,Sub-Inspector,CYB/DL/4730,9610036435
+297,Amit Grewal,Cyber Inspector,CYB/DL/9365,7455638245
+298,Kiara Arora,Assistant Sub-Inspector,CYB/HR/3540,6214467855
+299,Ananya Pandey,DSP,CYB/HR/5151,6881743895
+300,Sai Sandhu,Assistant Sub-Inspector,CYB/UP/6580,9196846364
+301,Myra Ansari,Head Constable,CYB/UP/8106,9738502725
+302,Thomas Iyer,Sub-Inspector,CYB/DL/8026,8692759527
+303,Aadhya Verma,Assistant Sub-Inspector,CYB/DL/4351,6574142000
+304,Harsh Siddiqui,Head Constable,CYB/DL/7586,9914762531
+305,Jatin Kumar,ACP,CYB/UP/9025,9607198744
+306,Harpreet Ansari,Forensic Analyst,CYB/UP/1273,7376489530
+307,Rekha Fernandes,Sub-Inspector,CYB/DL/9767,6466971702
+308,Saanvi Bansal,Forensic Analyst,CYB/UP/6475,6765605388
+309,Harpreet Sandhu,Assistant Sub-Inspector,CYB/DL/8276,8540392059
+310,Aadhya Agarwal,Sub-Inspector,CYB/HR/6272,8971075004
+311,Divya Dubey,Assistant Sub-Inspector,CYB/HR/5323,9439205129
+312,Karan Menon,Forensic Analyst,CYB/HR/2251,8038712916
+313,Gurpreet Sinha,Assistant Sub-Inspector,CYB/UP/4132,7434685219
+314,Priya Malhotra,Cyber Inspector,CYB/DL/9964,7139035824
+315,Manish Deshpande,Sub-Inspector,CYB/DL/1959,9735262894
+316,Suresh Pandey,Forensic Analyst,CYB/UP/9328,7719248425
+317,Harpreet Mukherjee,Sub-Inspector,CYB/UP/9663,8557158754
+318,Jatin Mishra,Sub-Inspector,CYB/DL/4460,6118521370
+319,Thomas Arora,Forensic Analyst,CYB/HR/6345,8084746864
+320,Rahul Chatterjee,Inspector,CYB/HR/1034,6761661476
+321,Pooja Rao,Assistant Sub-Inspector,CYB/DL/6168,6209794565
+322,Riya Bhatt,DSP,CYB/DL/8031,7950305761
+323,Sneha Nair,Inspector,CYB/DL/8418,8952372176
+324,Sunita Rastogi,Inspector,CYB/DL/3616,8514617799
+325,Thomas Reddy,Sub-Inspector,CYB/UP/4180,6195005949
+326,Myra Khan,Cyber Inspector,CYB/HR/5785,9116338844
+327,Kunal Kumar,Sub-Inspector,CYB/UP/3385,8030384626
+328,Karan Jain,Forensic Analyst,CYB/HR/3364,9277976803
+329,Gaurav Sethi,Assistant Sub-Inspector,CYB/HR/6292,6436408088
+330,Vivaan Mehta,Sub-Inspector,CYB/DL/6667,9193864817
+331,Kiara Pillai,Assistant Sub-Inspector,CYB/HR/3261,7978746872
+332,Aarav Chatterjee,Inspector,CYB/UP/2136,6182112310
+333,Ankit Nair,Cyber Inspector,CYB/HR/4391,9923911775
+334,Karthik Nair,DSP,CYB/HR/3342,9512755130
+335,Pari Shah,Forensic Analyst,CYB/DL/5072,6736028462
+336,Aadhya Patel,Cyber Inspector,CYB/DL/6122,7667001208
+337,Meena Joshi,Cyber Inspector,CYB/UP/6626,7003330347
+338,Myra Mittal,Sub-Inspector,CYB/DL/7946,8531936390
+339,Aditya Malhotra,Head Constable,CYB/UP/9873,8631567125
+340,Pooja D'Souza,Forensic Analyst,CYB/DL/9684,9845396875
+341,Mohit Shah,Cyber Inspector,CYB/UP/8731,7057456847
+342,Anil Mukherjee,Sub-Inspector,CYB/DL/5676,7302912305
+343,Anjali Bose,Sub-Inspector,CYB/HR/1949,8417381313
+344,Sneha Jain,Inspector,CYB/DL/4762,9610411166
+345,Joseph Sinha,Inspector,CYB/UP/1621,9299822377
+346,Aditya Fernandes,Sub-Inspector,CYB/UP/5632,6067513576
+347,Rajat Saxena,Cyber Inspector,CYB/HR/2701,9012447309
+348,Kavita Fernandes,Forensic Analyst,CYB/UP/9704,9154979945
+349,Sneha Bansal,Cyber Inspector,CYB/HR/4217,7230871197
+350,Venkat Mehta,Cyber Inspector,CYB/DL/2113,9708396683
+351,Meena Trivedi,Assistant Sub-Inspector,CYB/DL/9695,9164595450
+352,Pari Trivedi,Assistant Sub-Inspector,CYB/DL/6782,7296401865
+353,Pooja Deshpande,Sub-Inspector,CYB/DL/4465,8178837037
+354,Tanvi Patel,Forensic Analyst,CYB/HR/4779,8364217294
+355,Divya Mukherjee,Sub-Inspector,CYB/UP/2281,8067223353
+356,Saanvi Siddiqui,Forensic Analyst,CYB/UP/3267,9669091622
+357,Reyansh D'Souza,Forensic Analyst,CYB/HR/4829,9989059181
+358,Farhan Pillai,Forensic Analyst,CYB/UP/8805,7821182239
+359,Kabir Bhatia,Forensic Analyst,CYB/UP/5061,7849052305
+360,Varun Ansari,Sub-Inspector,CYB/UP/5932,6279456654
+361,Gita Chopra,Sub-Inspector,CYB/HR/6787,6013134272
+362,Pooja Das,Assistant Sub-Inspector,CYB/DL/2595,9078359979
+363,Simran Iyer,Cyber Inspector,CYB/UP/2905,7755566104
+364,Karan Agarwal,Sub-Inspector,CYB/HR/7261,8692092538
+365,Joseph Iyer,Assistant Sub-Inspector,CYB/DL/8715,6710715795
+366,Sanjay Patel,Cyber Inspector,CYB/HR/6353,7303066671
+367,Dhruv Thomas,Sub-Inspector,CYB/UP/3761,6217870883
+368,Kavita Verma,Sub-Inspector,CYB/DL/6610,9437564323
+369,Kunal Patel,Head Constable,CYB/HR/1618,8129412413
+370,Sunita Mehta,Sub-Inspector,CYB/HR/5864,6491790652
+371,Joseph Iyer,Forensic Analyst,CYB/HR/6625,8703508670
+372,Gurpreet Malhotra,Sub-Inspector,CYB/HR/8103,9350358126
+373,Anika Nair,Forensic Analyst,CYB/DL/9944,8640425648
+374,Sunita Jain,Sub-Inspector,CYB/DL/6306,8991965474
+375,Amit Siddiqui,Assistant Sub-Inspector,CYB/UP/3430,9982986616
+376,Farhan Patel,Assistant Sub-Inspector,CYB/DL/9682,6911763368
+377,Dhruv Rao,Assistant Sub-Inspector,CYB/UP/9721,9014389597
+378,Mohit Verma,Forensic Analyst,CYB/HR/5786,8853339767
+379,Ankit Sethi,Forensic Analyst,CYB/UP/7260,6829559680
+380,Gaurav Mittal,Sub-Inspector,CYB/DL/7635,8391616382
+381,Shreya Jain,Forensic Analyst,CYB/UP/1021,8141684815
+382,Prakash Deshpande,Forensic Analyst,CYB/UP/3249,7097043352
+383,Anjali Singh,Sub-Inspector,CYB/HR/6501,9741434618
+384,Anil Banerjee,Forensic Analyst,CYB/HR/3733,9578157634
+385,Imran Sethi,Inspector,CYB/UP/4786,9075147321
+386,Faisal Ansari,Inspector,CYB/UP/9795,7156380893
+387,Shreya Singh,Forensic Analyst,CYB/HR/2030,8355053414
+388,Lakshmi Patil,Assistant Sub-Inspector,CYB/UP/8851,8539391395
+389,Isha Rao,Inspector,CYB/UP/1766,8598537982
+390,Gita Gupta,Inspector,CYB/UP/2514,8989456959
+391,Ishaan Yadav,Forensic Analyst,CYB/UP/6401,7406038021
+392,Kavita Saxena,Assistant Sub-Inspector,CYB/DL/3810,8291282358
+393,Prakash Khan,Sub-Inspector,CYB/UP/9342,7006751071
+394,Prakash Bose,Head Constable,CYB/DL/9152,7882871332
+395,Riya Pandey,Sub-Inspector,CYB/UP/2404,6401065083
+396,Faisal Thomas,Cyber Inspector,CYB/HR/6388,7082355273
+397,Rajat Dubey,Sub-Inspector,CYB/HR/6670,9406280274
+398,Tanvi Reddy,Sub-Inspector,CYB/UP/5031,6950594063
+399,Thomas Kumar,Inspector,CYB/UP/5520,8004996061
+400,Ishaan Grewal,Forensic Analyst,CYB/UP/9519,9540113137
+401,Rajat Das,Forensic Analyst,CYB/HR/2678,6578522246
+402,Sneha Sharma,Sub-Inspector,CYB/HR/2083,8343309949
+403,Meera Srivastava,Forensic Analyst,CYB/DL/1143,6767710068
+404,Anika Srivastava,Assistant Sub-Inspector,CYB/UP/3014,7232519309
+405,Riya Singh,Cyber Inspector,CYB/DL/1800,8613060731
+406,Joseph Mishra,Sub-Inspector,CYB/DL/7564,9156916578
+407,Pari Patel,Assistant Sub-Inspector,CYB/HR/1452,7410703907
+408,Meera Reddy,DSP,CYB/DL/9440,8459879767
+409,Sai Patil,Forensic Analyst,CYB/HR/7414,8032258855
+410,Riya Mittal,Cyber Inspector,CYB/DL/7878,7997045235
+411,Sneha Patel,Sub-Inspector,CYB/DL/9577,6432588824
+412,Neha Bose,Sub-Inspector,CYB/UP/3100,9088873048
+413,Nikhil Fernandes,Sub-Inspector,CYB/HR/1927,9088232642
+414,Sunita Patil,Forensic Analyst,CYB/UP/9826,6113444094
+415,Faisal Shah,Cyber Inspector,CYB/DL/3128,8826041264
+416,Suresh Chopra,Sub-Inspector,CYB/DL/1392,6130957399
+417,Bhavna Bhatt,Forensic Analyst,CYB/HR/7572,6790236415
+418,Kunal Dubey,Sub-Inspector,CYB/HR/9787,6347603405
+419,Chirag Nair,Sub-Inspector,CYB/HR/2846,6843067209
+420,Vikram Rastogi,Cyber Inspector,CYB/UP/8581,6120124097
+421,Lakshmi Qureshi,Sub-Inspector,CYB/DL/4989,9428621434
+422,Priya Patel,Sub-Inspector,CYB/UP/1262,8161002069
+423,Neha Mittal,Assistant Sub-Inspector,CYB/DL/5841,8648232214
+424,Navya Sandhu,Forensic Analyst,CYB/UP/4126,9145086862
+425,Riya Sandhu,Cyber Inspector,CYB/DL/9255,6825124430
+426,Ishaan Qureshi,Sub-Inspector,CYB/HR/1201,9043817622
+427,Pari Mehta,Sub-Inspector,CYB/DL/6296,7783843345
+428,Meera Menon,Cyber Inspector,CYB/DL/3825,7318813125
+429,Prakash Chatterjee,Assistant Sub-Inspector,CYB/HR/9266,9653625069
+430,Arjun Tiwari,Assistant Sub-Inspector,CYB/DL/2378,9125288405
+431,Lakshmi Reddy,ACP,CYB/UP/3348,8159244044
+432,Vivaan Bose,Head Constable,CYB/DL/4824,7508395399
+433,Chirag Mittal,Forensic Analyst,CYB/DL/4999,9810508866
+434,Amit Bhatia,Sub-Inspector,CYB/DL/2362,7908542844
+435,Zoya Singh,Sub-Inspector,CYB/DL/3630,8974399427
+436,Kabir Mittal,Forensic Analyst,CYB/DL/4523,8100792916
+437,Myra Iyer,Cyber Inspector,CYB/DL/7651,9083484115
+438,Prakash Gill,Sub-Inspector,CYB/UP/4739,8458023851
+439,Yash Joshi,Forensic Analyst,CYB/HR/4518,9759554823
+440,Payal Nair,Forensic Analyst,CYB/UP/9423,7263427937
+441,Sai Shah,DSP,CYB/DL/1099,6820516130
+442,Vivaan Grewal,Cyber Inspector,CYB/DL/4423,8937374495
+443,Hemant Yadav,Forensic Analyst,CYB/UP/9773,9514118435
+444,Sai Khan,Cyber Inspector,CYB/UP/3646,9896756010
+445,Aadhya Malhotra,Assistant Sub-Inspector,CYB/UP/1759,7253918312
+446,Rahul Chatterjee,Forensic Analyst,CYB/UP/6637,9775508680
+447,Ananya Srivastava,Inspector,CYB/HR/9571,7153410408
+448,Hemant Iyer,Cyber Inspector,CYB/UP/1276,7075931738
+449,Yash Chopra,Head Constable,CYB/DL/4583,8034606278
+450,Ramesh Trivedi,Cyber Inspector,CYB/UP/6416,7421399129
