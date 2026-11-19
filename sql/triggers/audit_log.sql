@@ -1,0 +1,13 @@
+USE crimson_trace_normalized;
+
+CREATE TABLE IF NOT EXISTS AUDIT_LOG
+(
+    Audit_ID INT AUTO_INCREMENT PRIMARY KEY,
+    Table_Name VARCHAR(100) NOT NULL,
+    Record_ID VARCHAR(50) NOT NULL,
+    Action_Type VARCHAR(20) NOT NULL,
+    Old_Value VARCHAR(500),
+    New_Value VARCHAR(500),
+    Action_Time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
