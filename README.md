@@ -1,6 +1,18 @@
-# 🔍 Crimson Trace – The Forensic Engine
+<div align="center">
 
-> A MySQL-based digital forensics case management system with a Streamlit dashboard, built to keep evidence tamper-proof and every action traceable.
+# 🔍 Crimson Trace — The Forensic Engine
+
+[![Database](https://img.shields.io/badge/Database-MySQL_8.0+-00758F?style=for-the-badge&logo=mysql&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![Dashboard](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](#)
+[![Schema](https://img.shields.io/badge/Architecture-3NF_24_Tables-2E7D32?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](#)
+
+*An end-to-end relational database solution for chain-of-custody tracking, evidence hash verification, automated auditing, and forensic case management.*
+
+</div>
+
+---
 
 > ⚠️ **Disclaimer:** All data in this project is AI-generated and fictional. It was created only for academic demonstration. See [`data/Disclaimer.txt`](data/Disclaimer.txt).
 
