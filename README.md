@@ -1,5 +1,3 @@
-# Crimson-Trace-The-Forensic-Engine-
-DBMS PBL 
 # 🔍 Crimson Trace – The Forensic Engine
 
 > A MySQL-based digital forensics case management system with a Streamlit dashboard, built to keep evidence tamper-proof and every action traceable.
@@ -195,7 +193,7 @@ Crimson Trace shows that a forensic investigation's integrity rules can live **i
 
 ## 8. Real World Application
 
-- **Full-fledged application:** The current Streamlit dashboard is a demonstration layer over the database. In the future, Crimson Trace can grow into a complete production application for law enforcement and forensic labs. This would have a secure login system with role-based access (investigator, supervisor, forensic analyst, judge, admin) and a proper backend REST API (for example Flask, FastAPI or Node.js) between the interface and MySQL. The front end could be a responsive web app, or a mobile app for field officers to log evidence on-site by scanning QR codes or barcodes on evidence bags. Key features would include guided forms for registering cases and transferring evidence, automatic file hashing on upload, real-time notifications, and printable court-ready custody and evidence reports. Deploying it on a cloud-hosted database with encrypted connections, regular backups and activity monitoring would make it secure and scalable for real-world use.
+- The current Streamlit dashboard is a demonstration layer over the database. In the future, Crimson Trace can grow into a complete production application for law enforcement and forensic labs. This would have a secure login system with role-based access (investigator, supervisor, forensic analyst, judge, admin) and a proper backend REST API (for example Flask, FastAPI or Node.js) between the interface and MySQL. The front end could be a responsive web app, or a mobile app for field officers to log evidence on-site by scanning QR codes or barcodes on evidence bags. Key features would include guided forms for registering cases and transferring evidence, automatic file hashing on upload, real-time notifications, and printable court-ready custody and evidence reports. Deploying it on a cloud-hosted database with encrypted connections, regular backups and activity monitoring would make it secure and scalable for real-world use.
 ---
 
 ## 9. Acknowledgements
